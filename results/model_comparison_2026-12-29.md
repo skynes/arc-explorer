@@ -1,6 +1,6 @@
 # Sol, Astra and Claude Opus: routing decision · 2026-12-29
 
-Keep DeepSeek V4.1 Flash as `default` (not re-evaluated here). Use GPT-6.1 Sol High for `thinking-efficient` and Max for `thinking`. Both beat GPT-6.3 Astra Medium on ARC-AGI-2 at lower cost. Reserve Astra Max for `frontier`: versus Sol Max, +1.67 percentage points at 2.60× the task cost.
+Use DeepSeek V4.1 Flash 1214 High by default. [DeepSeek · ARC-AGI-2](deepseek_flash_2026-12-29.ru.md). Use GPT-6.1 Sol High for `thinking-efficient` and Max for `thinking`. Both beat GPT-6.3 Astra Medium on ARC-AGI-2 at lower cost. Reserve Astra Max for `frontier`: versus Sol Max, +1.67 percentage points at 2.60× the task cost.
 
 **The strongest challenger is Claude Opus 5.6 Low.** On ARC-AGI-2 it scores 95.00% vs Sol Max’s 94.17% and costs 15.8% less per task. It also beats Opus 5.5 High (93.33%, $0.408). Low outscored Medium, High and XHigh on this run; do not assume the ordering generalizes. Test Low against Sol Max on the same production tasks, including tool reliability, latency and total spend, before switching providers.
 

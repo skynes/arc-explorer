@@ -86,6 +86,7 @@ cost = input_tokens / 1,000,000 * input_price
 ### Роли маршрутизации
 
 - `default` — самая дешёвая эффективная модель, а не любой самый дешёвый endpoint. В текущем срезе эффективность означает `Σ ARC median ≥ 65%` и хотя бы official или independent evidence; community-only/free-preview строки не проходят в production default. Кандидат также должен пройти базовые operational checks. Выбирается минимальная оценочная стоимость для стандартного профиля `20k input / 4k output`, затем проверяются tool calling, structured output, latency, стабильность provider и актуальная цена.
+- [DeepSeek · 2026-12-29](deepseek_flash_2026-12-29.ru.md): `economy` → 0731 Max; `default-efficient` → 1214 Low; `default` → 1214 High. 0731 Max даёт самое дешёвое решение ARC среди этих маршрутов, но не обязательно самый низкий счёт API.
 - [2026-12-29](model_comparison_2026-12-29.ru.md): `thinking-efficient` → GPT-6.1 Sol High; `thinking` → GPT-6.1 Sol Max; `frontier` → GPT-6.3 Astra Max. Sol Max остаётся в `thinking` до проверки Opus 5.6 Low на рабочих задачах. На ARC-AGI-2 Opus Low оказался дешевле и точнее.
 - Сравниваем режимы отдельно. Не смешиваем баллы и цену задачи ARC-AGI-2 с баллами и ценой полного прогона ARC-AGI-3 Standard. Исключаем Provider Adapter.
 - Условные маршруты хранятся отдельно: модель может быть дешевле для длинного input и короткого output, но не подходить как default для output-heavy вызовов. Free и community-only модели остаются экспериментальными до проверки availability, privacy и воспроизводимости.

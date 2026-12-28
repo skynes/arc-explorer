@@ -76,6 +76,7 @@ README 的 `Σ ARC median (%)` 是 official 和 community 分数都存在时的�
 ### 路由角色
 
 - `default` 表示最便宜的有效模型，而不是任何情况下绝对价格最低的 endpoint。本快照中，有效性定义为 `Σ ARC median ≥ 65%`，并且至少有 official 或 independent evidence；community-only/free-preview 结果不进入 production default。候选还必须通过基本运行检查。先按标准 `20k input / 4k output` 画像最小化估算成本，再检查 tool calling、structured output、latency、provider 稳定性和当前价格。
+- [DeepSeek · 2026-12-29](deepseek_flash_2026-12-29.ru.md): `economy` → 0731 Max; `default-efficient` → 1214 Low; `default` → 1214 High. 0731 Max 在这些路由中的 ARC 单次成功成本最低，但 API 账单不一定最低。
 - [2026-12-29](model_comparison_2026-12-29.md): `thinking-efficient` → GPT-6.1 Sol High; `thinking` → GPT-6.1 Sol Max; `frontier` → GPT-6.3 Astra Max. `thinking` 暂时保留 Sol Max。Opus 5.6 Low 在 ARC-AGI-2 上更便宜且得分更高，切换前需验证实际工作负载。
 - 按推理档位分别比较。ARC-AGI-2 的得分和单任务成本与 ARC-AGI-3 Standard 的得分和整轮成本分开记录，不纳入 Provider Adapter。
 - 条件性路由单独保存：模型可能在长 input/短 output 时更便宜，但不适合作为高 output 调用的 default。Free 和 community-only 模型在完成 availability、privacy 和可重复性验证前保持实验状态。

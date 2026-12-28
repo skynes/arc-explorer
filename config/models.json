@@ -3,21 +3,43 @@
   "dataset_id": "v2_Semi_Private",
   "targets": [
     {
+      "key": "deepseek-v4-1-flash-1214",
+      "name": "DeepSeek V4.1 Flash 1214",
+      "aliases": [
+        "DeepSeek V4.1 Flash 1214",
+        "deepseek/deepseek-v4.1-flash-1214",
+        "deepseek/deepseek-v4.1-flash-20261214"
+      ],
+      "official_result_slug": "deepseek-v4-1-flash-1214",
+      "openrouter_ids": [
+        "deepseek/deepseek-v4.1-flash-1214"
+      ]
+    },
+    {
+      "key": "deepseek-v4-1-flash-1017",
+      "name": "DeepSeek V4.1 Flash 1017",
+      "aliases": [
+        "DeepSeek V4.1 Flash 1017",
+        "deepseek/deepseek-v4.1-flash-1017",
+        "deepseek/deepseek-v4.1-flash-20261017"
+      ],
+      "official_result_slug": "deepseek-v4-1-flash-1017",
+      "openrouter_ids": [
+        "deepseek/deepseek-v4.1-flash-1017"
+      ]
+    },
+    {
       "key": "deepseek-v4-1-flash",
       "name": "DeepSeek V4.1 Flash",
       "aliases": [
         "DeepSeek V4.1 Flash",
         "DeepSeek V4 1 Flash",
         "deepseek-v4.1-flash",
-        "deepseek/deepseek-v4.1-flash",
-        "DeepSeek V4.1 Flash 1214",
-        "deepseek-v4.1-flash-1214",
-        "deepseek/deepseek-v4.1-flash-1214"
+        "deepseek/deepseek-v4.1-flash"
       ],
       "official_result_slug": "deepseek-v4-1-flash",
       "openrouter_ids": [
-        "deepseek/deepseek-v4.1-flash",
-        "deepseek/deepseek-v4.1-flash-1214"
+        "deepseek/deepseek-v4.1-flash"
       ]
     },
     {
@@ -30,8 +52,8 @@
       ],
       "official_result_slug": "deepseek-v4-flash-0731",
       "openrouter_ids": [
-        "deepseek/deepseek-v4-flash-20260731",
-        "deepseek/deepseek-v4-flash"
+        "deepseek/deepseek-v4-flash-0731",
+        "deepseek/deepseek-v4-flash-20260731"
       ]
     },
     {

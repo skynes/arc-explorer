@@ -2,15 +2,22 @@
 
 ## 路由与 ARC 结果 · 2026-12-29
 
-`default` 仍为 DeepSeek V4.1 Flash。[各推理档位及价格](results/model_comparison_2026-12-29.md) · [JSON](config/recommended_models.json)
+默认使用 DeepSeek V4.1 Flash 1214 High。 [Sol / Astra / Opus](results/model_comparison_2026-12-29.md) · [JSON](config/recommended_models.json)
+
+DeepSeek 研究（俄文）: [ARC 成本](results/deepseek_flash_2026-12-29.ru.md) · [Public Eval](results/deepseek_public_2026-12-29.ru.md) · [供应商与用户反馈](results/deepseek_providers_2026-12-29.ru.md)
 
 | 路由 | 模型 | 推理档位 | ARC-AGI-2 | USD/任务 | ARC-AGI-3 Standard |
 |---|---|---|---:|---:|---:|
+| `economy` | DeepSeek V4 Flash 0731 | Max | 61.39% | $0.042 | — |
+| `default-efficient` | DeepSeek V4.1 Flash 1214 | Low | 73.19% | $0.061 | — |
+| `default` | DeepSeek V4.1 Flash 1214 | High | 78.89% | $0.075 | — |
 | `thinking-efficient` | GPT-6.1 Sol | High | 91.67% | $0.135 | 26.72% |
 | `thinking` | GPT-6.1 Sol | Max | 94.17% | $0.254 | 52.73% |
 | `frontier` | GPT-6.3 Astra | Max | 95.83% | $0.660 | 82.96% |
 | 候选 · ARC-AGI-2 | Claude Opus 5.6 | Low | 95.00% | $0.214 | 76.64% |
 | 候选 · ARC-AGI-3 | Claude Opus 5.6 | XHigh | 93.75% | $0.275 | 86.56% |
+
+`last.json` 只包含默认及推理模型 ID。推理档位见完整配置。破折号表示没有对应的 Standard 结果。
 
 `thinking` 暂时保留 Sol Max。Opus 5.6 Low 在 ARC-AGI-2 上更便宜且得分更高，切换前需验证实际工作负载。
 
@@ -76,9 +83,9 @@ python -m pytest -q
 ## 当前结论
 
 - GPT-6.1 Sol：本表 ARC 质量最高，作为 thinking 升级，但价格较高。
-- DeepSeek V4.1 Flash：现在作为 `default`，是当前标准画像下最便宜的有效模型，官方 72.9%、独立结果 69.0%，当前 OpenRouter 价格低于 Luna。
+- 默认使用 DeepSeek V4.1 Flash 1214 High。 `default-efficient` → 1214 Low.
 - GPT-6 Luna：保留为通用 agent 兼容性 fallback，适用于更看重可预测 tool workflow 或高 output 经济性的场景。
-- DeepSeek V4 Flash 0731：长 input、短 output 的替代方案；input 极便宜，但 output 昂贵。
+- `economy` → 0731 Max 在这些路由中的 ARC 单次成功成本最低，但 API 账单不一定最低。
 - MiMo-V2.6-Flash：没有 official 结果的 community 候选；估算价格低，但只有一个 independent 观察值。
 - Space Bunny Alpha：匿名 provider 的实验性 free-preview，不推荐用于 production。
 - GLM-5.3-Flash：更重视质量时的候选模型。
@@ -87,7 +94,7 @@ python -m pytest -q
 - GPT-OSS-120B：主要的 hosted open-weight 测试候选。
 - Qwen3.8-27B：最实际的 self-host pilot 候选。
 
-对 DeepSeek 来说，provider 选择会明显影响价格。当前计算中，当 output 超过 input 的约 4.74% 时，DeepInfra 可能比 OpenRouter default route 更便宜。如果在 OpenRouter 中固定使用 DeepInfra，则 token 价格大致相同，差别主要是 routing、fallback、billing 和 platform overhead。
+DeepSeek 研究（俄文）: [ARC 成本](results/deepseek_flash_2026-12-29.ru.md) · [Public Eval](results/deepseek_public_2026-12-29.ru.md) · [供应商与用户反馈](results/deepseek_providers_2026-12-29.ru.md)
 
 ## 模型选择方法
 
@@ -95,7 +102,7 @@ python -m pytest -q
 
 - **Default = 最便宜的有效模型。** 本快照的有效性门槛是 `Σ ARC median ≥ 65%`，并且至少有 official 或 independent evidence；community-only/free-preview 结果不进入 production default。在达到门槛的候选中，按标准 `20k input / 4k output` 画像选择估算成本最低者。生产使用前还要重新检查 tool calling、structured output、latency、provider 稳定性和当前价格。
 - 按推理档位分别比较。ARC-AGI-2 的得分和单任务成本与 ARC-AGI-3 Standard 的得分和整轮成本分开记录，不纳入 Provider Adapter。
-- **条件性路由单独标记。** DeepSeek V4 Flash 0731 在超长 input、极短 output 时可能凭借低 input 价格胜出。Free/community-only 模型在完成 availability、privacy 和可重复性验证前只作为实验选项。
+- 使用经济路由前先比较实际供应商价格。
 
 ## 研究报告
 

@@ -2,15 +2,22 @@
 
 ## Маршруты и результаты ARC · 2026-12-29
 
-Для `default` оставляем DeepSeek V4.1 Flash. [Все режимы и цены](results/model_comparison_2026-12-29.ru.md) · [JSON](config/recommended_models.json)
+Основной маршрут — DeepSeek V4.1 Flash 1214 High. [Sol / Astra / Opus](results/model_comparison_2026-12-29.ru.md) · [JSON](config/recommended_models.json)
+
+Исследования DeepSeek: [экономика ARC](results/deepseek_flash_2026-12-29.ru.md) · [Public Eval](results/deepseek_public_2026-12-29.ru.md) · [провайдеры и пользовательские замеры](results/deepseek_providers_2026-12-29.ru.md)
 
 | Маршрут | Модель | Режим | ARC-AGI-2 | USD/задачу | ARC-AGI-3 Standard |
 |---|---|---|---:|---:|---:|
+| `economy` | DeepSeek V4 Flash 0731 | Max | 61.39% | $0.042 | — |
+| `default-efficient` | DeepSeek V4.1 Flash 1214 | Low | 73.19% | $0.061 | — |
+| `default` | DeepSeek V4.1 Flash 1214 | High | 78.89% | $0.075 | — |
 | `thinking-efficient` | GPT-6.1 Sol | High | 91.67% | $0.135 | 26.72% |
 | `thinking` | GPT-6.1 Sol | Max | 94.17% | $0.254 | 52.73% |
 | `frontier` | GPT-6.3 Astra | Max | 95.83% | $0.660 | 82.96% |
 | Кандидат · ARC-AGI-2 | Claude Opus 5.6 | Low | 95.00% | $0.214 | 76.64% |
 | Кандидат · ARC-AGI-3 | Claude Opus 5.6 | XHigh | 93.75% | $0.275 | 86.56% |
+
+В `last.json` только ID для `default` и `thinking`. Режимы рассуждения указаны в полной конфигурации. Прочерк означает отсутствие результата Standard для этого режима.
 
 Sol Max остаётся в `thinking` до проверки Opus 5.6 Low на рабочих задачах. На ARC-AGI-2 Opus Low оказался дешевле и точнее.
 
@@ -78,9 +85,9 @@ python -m pytest -q
 ## Текущий вывод
 
 - GPT-6.1 Sol — самое высокое качество в этой таблице и thinking-эскалация, но модель дорогая.
-- DeepSeek V4.1 Flash теперь `default`: самая дешёвая эффективная модель по текущему стандартному профилю, с 72,9% official, 69,0% independent и ценой OpenRouter ниже Luna.
+- Основной маршрут — DeepSeek V4.1 Flash 1214 High. `default-efficient` → 1214 Low.
 - GPT-6 Luna сохранён как fallback для совместимости общего агента, когда важнее предсказуемые tool workflows или экономика большого output, чем текущий ARC/value-рейтинг.
-- DeepSeek V4 Flash 0731 — альтернатива для длинного input и короткого output: input очень дешёвый, output дорогой.
+- `economy` → 0731 Max даёт самое дешёвое решение ARC среди этих маршрутов, но не обязательно самый низкий счёт API.
 - MiMo-V2.6-Flash — community-кандидат без official-подтверждения; цена привлекательна, но есть только одно independent-наблюдение.
 - Space Bunny Alpha — экспериментальный free-preview от анонимного provider, не production-рекомендация.
 - GLM-5.3-Flash — кандидат с приоритетом качества.
@@ -89,7 +96,7 @@ python -m pytest -q
 - GPT-OSS-120B — главный hosted open-weight кандидат.
 - Qwen3.8-27B — практичный self-host pilot.
 
-Для DeepSeek provider selection существенно влияет на цену. DeepInfra может быть дешевле текущего default-route OpenRouter, если output превышает примерно 4.74% от input. Если OpenRouter закреплён именно на DeepInfra, token-cost примерно одинаков; различаются routing, fallback, billing и platform overhead.
+Исследования DeepSeek: [экономика ARC](results/deepseek_flash_2026-12-29.ru.md) · [Public Eval](results/deepseek_public_2026-12-29.ru.md) · [провайдеры и пользовательские замеры](results/deepseek_providers_2026-12-29.ru.md)
 
 ## Методика выбора моделей
 
@@ -97,7 +104,7 @@ python -m pytest -q
 
 - **Default = самая дешёвая эффективная модель.** В этом срезе порог эффективности — `Σ ARC median ≥ 65%` и хотя бы official или independent evidence; community-only/free-preview строки не подходят для production default. `Σ ARC median` — медиана official и community, если доступны обе оценки, иначе доступная оценка. Среди прошедших порог кандидатов выбирается минимальная оценочная стоимость для профиля `20k input / 4k output`. Перед production нужно перепроверить tool calling, structured output, latency, стабильность provider и цену.
 - Сравниваем режимы отдельно. Не смешиваем баллы и цену задачи ARC-AGI-2 с баллами и ценой полного прогона ARC-AGI-3 Standard. Исключаем Provider Adapter.
-- **Условные маршруты указываются отдельно.** DeepSeek V4 Flash 0731 может выигрывать на очень длинном input и очень коротком output из-за дешёвого input. Free/community-only модели остаются экспериментальными до проверки availability, privacy и воспроизводимости.
+- Перед выбором бюджетного маршрута сравните фактические тарифы провайдеров.
 
 ## Отчёты
 

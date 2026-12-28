@@ -12,7 +12,6 @@ from common import DATA, PROCESSED, ROOT, load_config, read_json, write_json
 
 
 MODELS = [
-    ("DeepSeek V4 Flash 0731", "deepseek/deepseek-v4-flash-0731"),
     ("GLM-5.3-Flash", "z-ai/glm-5.3-flash"),
     ("GPT-6 Luna", "openai/gpt-6-luna"),
     ("GPT-5.6 Luna", "openai/gpt-5.6-luna"),
@@ -25,7 +24,9 @@ MODELS.extend(
     (target["name"], model_id)
     for target in load_config()["targets"]
     for model_id in target["openrouter_ids"]
-    if model_id.startswith("anthropic/claude-opus-") or model_id in {"openai/gpt-6.2-sol", "openai/gpt-6.3-astra"}
+    if model_id.startswith("anthropic/claude-opus-")
+    or model_id in {"openai/gpt-6.2-sol", "openai/gpt-6.3-astra"}
+    or (target["key"].startswith("deepseek-") and model_id == target["openrouter_ids"][0])
 )
 
 SCENARIOS = {

@@ -8,21 +8,48 @@
     "source": "https://arcprize.org/leaderboard",
     "note": "Escalation scores are effort-specific. ARC-AGI-3 Standard is reported separately, never averaged with ARC-AGI-2."
   },
-  "default": {
-    "name": "DeepSeek V4.1 Flash",
-    "openrouter_id": "deepseek/deepseek-v4.1-flash",
-    "research_date": "2026-10-16",
-    "reason": "Retained cost-efficient default. Scores and prices are historical, not measurements of the 1214 revision.",
-    "official_arc_score_pct": 72.9,
-    "community_arc_score_pct": 69.0,
-    "arc_median_pct": 70.95,
+  "deepseek_comparison": "results/deepseek_flash_2026-12-29.ru.md",
+  "economy": {
+    "name": "DeepSeek V4 Flash 0731",
+    "openrouter_id": "deepseek/deepseek-v4-flash-0731",
+    "reasoning_effort": "max",
+    "official_arc_score_pct": 61.39,
+    "official_arc_cost_usd_per_task": 0.04163,
     "openrouter": {
-      "input_usd_per_million_tokens": 0.0357,
-      "output_usd_per_million_tokens": 0.1428,
-      "model_page": "https://openrouter.ai/deepseek/deepseek-v4.1-flash",
-      "price_note": "October listing/discount; recheck before production use."
+      "input_usd_per_million_tokens": 0.06,
+      "output_usd_per_million_tokens": 0.18,
+      "model_page": "https://openrouter.ai/deepseek/deepseek-v4-flash-0731"
     },
-    "route_hint": "Use as the normal cost-efficient agent model; recheck provider reliability, tool calling, structured output, and current price before production rollout."
+    "route_hint": "Lowest ARC cost per solve among these reasoning routes; check provider rates first."
+  },
+  "default-efficient": {
+    "name": "DeepSeek V4.1 Flash 1214",
+    "openrouter_id": "deepseek/deepseek-v4.1-flash-1214",
+    "reasoning_effort": "low",
+    "official_arc_score_pct": 73.19,
+    "official_arc_cost_usd_per_task": 0.061219,
+    "openrouter": {
+      "input_usd_per_million_tokens": 0.02,
+      "output_usd_per_million_tokens": 0.1,
+      "model_page": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214"
+    },
+    "route_hint": "Use for well-defined tasks with a smaller reasoning budget."
+  },
+  "default": {
+    "name": "DeepSeek V4.1 Flash 1214",
+    "openrouter_id": "deepseek/deepseek-v4.1-flash-1214",
+    "reasoning_effort": "high",
+    "official_arc_score_pct": 78.89,
+    "official_arc_cost_usd_per_task": 0.07524,
+    "openrouter": {
+      "input_usd_per_million_tokens": 0.02,
+      "output_usd_per_million_tokens": 0.1,
+      "model_page": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214"
+    },
+    "route_hint": "Use for general tasks. Check tool reliability, latency and provider pricing before deployment.",
+    "reason": "Higher ARC-AGI-2 score than 1214 Low at lower task cost than 1214 Max.",
+    "community_arc_score_pct": null,
+    "arc_median_pct": 78.89
   },
   "thinking-efficient": {
     "name": "GPT-6.1 Sol",
@@ -51,7 +78,7 @@
     "openrouter_id": "openai/gpt-6.3-astra",
     "reasoning_effort": "max",
     "official_arc_score_pct": 95.8,
-    "official_arc_cost_usd_per_task": 0.660,
+    "official_arc_cost_usd_per_task": 0.66,
     "route_hint": "Highest ARC-AGI-2 score in the selected comparison, not the ARC-AGI-3 leader."
   },
   "secondary_escalation": {
@@ -59,7 +86,7 @@
     "openrouter_id": "openai/gpt-6.3-astra",
     "reasoning_effort": "max",
     "official_arc_score_pct": 95.8,
-    "official_arc_cost_usd_per_task": 0.660,
+    "official_arc_cost_usd_per_task": 0.66,
     "route_hint": "Compatibility alias for frontier."
   }
 }

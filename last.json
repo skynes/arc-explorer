@@ -1,4 +1,4 @@
 {
-  "default": "deepseek/deepseek-v4.1-flash",
+  "default": "deepseek/deepseek-v4.1-flash-1214",
   "thinking": "openai/gpt-6.1-sol"
 }

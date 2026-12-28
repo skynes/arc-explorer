@@ -1,0 +1,136 @@
+{
+  "date": "2026-12-29",
+  "pricing_source": "https://openrouter.ai/api/v1/models",
+  "models": {
+    "deepseek/deepseek-v4-flash-0731": {
+      "source": "https://arcprize.org/results/deepseek-v4-flash-0731",
+      "input_output_usd_per_million": [
+        0.06,
+        0.18
+      ],
+      "v2_Semi_Private": {
+        "max": {
+          "score": 0.6138888888888889,
+          "task_usd": 0.041630344166666666
+        },
+        "high": {
+          "score": 0.5722222222222222,
+          "task_usd": 0.0460376475
+        },
+        "low": {
+          "score": 0.4597222222222222,
+          "task_usd": 0.0206284715
+        },
+        "none": {
+          "score": 0.020833333333333332,
+          "task_usd": 0.003760936833333333
+        }
+      },
+      "endpoint_source": "https://openrouter.ai/api/v1/models/deepseek/deepseek-v4-flash-0731/endpoints",
+      "selected_endpoints_usd_per_million": {
+        "Wafer | deepseek/deepseek-v4-flash-20260731": [
+          0.13,
+          0.23
+        ],
+        "DeepInfra | deepseek/deepseek-v4-flash-20260731": [
+          0.09,
+          0.27
+        ],
+        "CoreWeave | deepseek/deepseek-v4-flash-20260731": [
+          0.06,
+          0.18
+        ]
+      }
+    },
+    "deepseek/deepseek-v4.1-flash": {
+      "source": "https://arcprize.org/results/deepseek-v4-1-flash",
+      "input_output_usd_per_million": [
+        0.05,
+        0.24
+      ],
+      "v2_Semi_Private": {
+        "max": {
+          "score": 0.7291666666666666,
+          "task_usd": 0.129383785
+        },
+        "high": {
+          "score": 0.675,
+          "task_usd": 0.1334164925
+        },
+        "low": {
+          "score": 0.6055555555555555,
+          "task_usd": 0.119041625
+        },
+        "none": {
+          "score": 0.0125,
+          "task_usd": 0.010176125
+        }
+      }
+    },
+    "deepseek/deepseek-v4.1-flash-1017": {
+      "source": "https://arcprize.org/results/deepseek-v4-1-flash-1017",
+      "input_output_usd_per_million": [
+        0.04,
+        0.3
+      ],
+      "v2_Semi_Private": {
+        "max": {
+          "score": 0.7805555555555556,
+          "task_usd": 0.163116895
+        },
+        "high": {
+          "score": 0.6861111111111111,
+          "task_usd": 0.146937565
+        },
+        "low": {
+          "score": 0.7361111111111112,
+          "task_usd": 0.133540355
+        },
+        "none": {
+          "score": 0.020833333333333332,
+          "task_usd": 0.010167875
+        }
+      }
+    },
+    "deepseek/deepseek-v4.1-flash-1214": {
+      "source": "https://arcprize.org/results/deepseek-v4-1-flash-1214",
+      "input_output_usd_per_million": [
+        0.02,
+        0.1
+      ],
+      "v2_Semi_Private": {
+        "max": {
+          "score": 0.8083333333333333,
+          "task_usd": 0.1054102875
+        },
+        "high": {
+          "score": 0.788888888888889,
+          "task_usd": 0.07523961250000001
+        },
+        "low": {
+          "score": 0.7319444444444445,
+          "task_usd": 0.0612193625
+        },
+        "none": {
+          "score": 0.016666666666666666,
+          "task_usd": 0.008406629166666667
+        }
+      },
+      "endpoint_source": "https://openrouter.ai/api/v1/models/deepseek/deepseek-v4.1-flash-1214/endpoints",
+      "selected_endpoints_usd_per_million": {
+        "Wafer | deepseek/deepseek-v4.1-flash-20261214": [
+          0.066,
+          0.5
+        ],
+        "DeepInfra | deepseek/deepseek-v4.1-flash-20261214": [
+          0.098,
+          0.294
+        ],
+        "CoreWeave | deepseek/deepseek-v4.1-flash-20261214": [
+          0.15,
+          0.6
+        ]
+      }
+    }
+  }
+}
