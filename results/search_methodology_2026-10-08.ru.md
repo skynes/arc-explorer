@@ -86,7 +86,8 @@ cost = input_tokens / 1,000,000 * input_price
 ### Роли маршрутизации
 
 - `default` — самая дешёвая эффективная модель, а не любой самый дешёвый endpoint. В текущем срезе эффективность означает `Σ ARC median ≥ 65%` и хотя бы official или independent evidence; community-only/free-preview строки не проходят в production default. Кандидат также должен пройти базовые operational checks. Выбирается минимальная оценочная стоимость для стандартного профиля `20k input / 4k output`, затем проверяются tool calling, structured output, latency, стабильность provider и актуальная цена.
-- `thinking` — самая дешёвая модель в высшем практическом quality-tier. Приоритет у official quality; если почти максимальная по качеству модель заметно дешевле абсолютного лидера, выбирается она. Поэтому сейчас используется GPT-6.1 Sol, а не GPT-6 Astra.
+- [2026-12-29](model_comparison_2026-12-29.ru.md): `thinking-efficient` → GPT-6.1 Sol High; `thinking` → GPT-6.1 Sol Max; `frontier` → GPT-6.3 Astra Max. Sol Max остаётся в `thinking` до проверки Opus 5.6 Low на рабочих задачах. На ARC-AGI-2 Opus Low оказался дешевле и точнее.
+- Сравниваем режимы отдельно. Не смешиваем баллы и цену задачи ARC-AGI-2 с баллами и ценой полного прогона ARC-AGI-3 Standard. Исключаем Provider Adapter.
 - Условные маршруты хранятся отдельно: модель может быть дешевле для длинного input и короткого output, но не подходить как default для output-heavy вызовов. Free и community-only модели остаются экспериментальными до проверки availability, privacy и воспроизводимости.
 
 ## 8. Обновление результата
@@ -105,4 +106,4 @@ python -m pytest -q
 
 Независимый ARC score выше Luna не доказывает общее превосходство: prompt, split, snapshot, reasoning budget, tools, retries и ensemble могли отличаться. Поэтому в таблицах всегда сохраняются слова **official**, **independent**, **conditional**, **estimated** и **measured**.
 
-Источники: [ARC Prize](https://arcprize.org/leaderboard), [Community policy](https://arcprize.org/leaderboard/community), [TrustTheBench](https://www.trustthebench.com/benchmarks/arc-agi-2), [Kaggle](https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-2/leaderboard), [OpenRouter Models API](https://openrouter.ai/docs/api/api-reference/models/get-models).
+Источники: [ARC Prize](https://arcprize.org/leaderboard), [Community policy](https://arcprize.org/leaderboard/community), [TrustTheBench](https://www.trustthebench.com/benchmarks/arc-agi-2), [Kaggle](https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-2/leaderboard), [OpenRouter Models API](https://openrouter.ai/docs/api/api-reference/models/get-models), [Slopalytics benchmark](https://slopalytics.com/), [Slopalytics usage](https://slopalytics.com/usage), [Artificial Analysis leaderboard](https://artificialanalysis.ai/leaderboards/models), [Artificial Analysis methodology](https://artificialanalysis.ai/methodology), [Artificial Analysis Slop Index](https://artificialanalysis.ai/evaluations/aa-personalitybench/indexes/slop).

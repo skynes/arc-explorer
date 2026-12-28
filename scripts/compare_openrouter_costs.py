@@ -8,7 +8,7 @@ from decimal import Decimal, InvalidOperation
 from pathlib import Path
 from typing import Any
 
-from common import DATA, PROCESSED, ROOT, read_json, write_json
+from common import DATA, PROCESSED, ROOT, load_config, read_json, write_json
 
 
 MODELS = [
@@ -21,6 +21,12 @@ MODELS = [
     ("GPT-6 Astra", "openai/gpt-6-astra"),
     ("Dots3-Note Preview free", "dots-studio/dots-3-note-preview:free"),
 ]
+MODELS.extend(
+    (target["name"], model_id)
+    for target in load_config()["targets"]
+    for model_id in target["openrouter_ids"]
+    if model_id.startswith("anthropic/claude-opus-") or model_id in {"openai/gpt-6.2-sol", "openai/gpt-6.3-astra"}
+)
 
 SCENARIOS = {
     "arc_short": {"label": "ARC-like short answer", "input_tokens": 12000, "output_tokens": 1000},

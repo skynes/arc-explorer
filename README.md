@@ -1,6 +1,33 @@
 # ARC-explorer
 
+## Routing and ARC results · 2026-12-29
+
+DeepSeek V4.1 Flash remains `default`. Compare [all efforts and prices](results/model_comparison_2026-12-29.md) · [JSON](config/recommended_models.json)
+
+| Route | Model | Effort | ARC-AGI-2 | USD/task | ARC-AGI-3 Standard |
+|---|---|---|---:|---:|---:|
+| `thinking-efficient` | GPT-6.1 Sol | High | 91.67% | $0.135 | 26.72% |
+| `thinking` | GPT-6.1 Sol | Max | 94.17% | $0.254 | 52.73% |
+| `frontier` | GPT-6.3 Astra | Max | 95.83% | $0.660 | 82.96% |
+| Candidate · ARC-AGI-2 | Claude Opus 5.6 | Low | 95.00% | $0.214 | 76.64% |
+| Candidate · ARC-AGI-3 | Claude Opus 5.6 | XHigh | 93.75% | $0.275 | 86.56% |
+
+Sol Max stays `thinking` pending a workload check of Opus 5.6 Low, which was cheaper and more accurate on ARC-AGI-2.
+
+## Historical comparisons
+
 ![ARC-AGI-2 leaderboard chart](results/chart_06_10_26.png)
+
+### External benchmarks - 2026-12-14
+
+The previous external comparison was [GPT-6.3 Astra vs DeepSeek V4.1 Flash 1214](results/model_comparison_2026-12-14.md). The December snapshot is not an ARC replacement: it combines OpenAI/Artificial Analysis signals for Astra with DeepSeek's 1214 model-card results and keeps the historical ARC rows below versioned.
+
+| Model | Release | Current standard price | Fresh headline signals |
+|---|---|---:|---|
+| GPT-6.3 Astra | 2026-12-11 | $8/M input; $40/M output | AA Intelligence Index 64 (max); Terminal-Bench 4.1 67.3%; Vals Code Migration 89.6% |
+| DeepSeek V4.1 Flash 1214 | 2026-12-14 | $0.10/M input; $0.40/M output | Terminal-Bench 4.1 61.1; OSWorld V2.1 offline 83.3; SWE-sweep 13.1 |
+
+For 20k input / 4k output at listed OpenRouter rates and without cache, the token-only estimate is approximately **$0.32 for Astra** versus **$0.0036 for Flash 1214**. The benchmark protocols and task costs are not directly interchangeable.
 
 | Recommendation | Verification | Model | ARC official / Verified | ARC community average | ARC cost/task | OpenRouter catalog price | Research date | Σ ARC median (%) |
 |---|---|---|---:|---:|---:|---:|---:|---:|
@@ -15,6 +42,8 @@
 `*` MiMo has no reported ARC cost/task in the unofficial result. The displayed range is an OpenRouter one-request estimate from `$0.10/M` input and `$0.28/M` output: 20k/4k tokens ≈ `$0.0031`, 20k/10k ≈ `$0.0048`, and 100k/4k ≈ `$0.0111` per task ([OpenRouter pricing](https://openrouter.ai/xiaomi/mimo-v2.6-flash-20260921)). It is not an official ARC Prize cost and excludes retries, tools, ensembles, and provider overhead.
 
 `Σ ARC median` is the median of the official and community scores when both exist; with two values this is the same midpoint as their arithmetic mean. If only one exists, it uses the available score. It is an ARC quality indicator, not a cost-quality score; prices remain separate so recommendations can distinguish quality from operating cost. ARC cost/task is excluded when unavailable or not comparable. V4.1's `†` price is a current OpenRouter listing/discount and may change.
+
+External cross-check: [Slopalytics](https://slopalytics.com/) and [Artificial Analysis](https://artificialanalysis.ai/) provide secondary intelligence, speed, token, cost/task and writing-style signals. They use different tasks, variants and price definitions, so they do not overwrite the repository's ARC official/community fields. See the [2026-12-14 model snapshot](results/model_comparison_2026-12-14.md) and the [2026-10-29 source cross-check](results/external_benchmark_sources_2026-10-29.md).
 
 Machine-readable routing configuration: [GitHub last.json](https://github.com/skynes/arc-explorer/blob/main/last.json) · [raw last.json](https://raw.githubusercontent.com/skynes/arc-explorer/main/last.json)
 
@@ -70,9 +99,9 @@ Each run can record score, token usage, reported cost, provider, retries, errors
 ## Current research conclusion
 
 - **GPT-6.1 Sol** is the highest-quality option in this table and remains the `thinking` escalation model, but it is expensive.
-- **DeepSeek V4.1 Flash** is now the `default`: the cheapest effective model under the current standard profile, with 72.9% official, 69.0% independent, and a lower current OpenRouter price than Luna.
+- **DeepSeek V4.1 Flash 1214** is the current December snapshot behind the `deepseek-flash` alias and remains the cost-efficient default candidate; its historical ARC score below belongs to the pre-1214 record.
 - **GPT-6 Luna** is retained as a general-agent compatibility fallback when predictable behavior, tool workflows, or output-heavy economics matter more than the current ARC/value ranking.
-- **GPT-6 Astra** remains the absolute ARC-AGI-2 Verified score leader, but is reserved for maximum-quality runs because it is much more expensive.
+- **GPT-6.3 Astra** is the current frontier escalation in the 2026-12-14 external snapshot; the historical ARC table still records the older GPT-6 Astra row separately.
 - **DeepSeek V4 Flash 0731** remains the long-input/short-output alternative: input is exceptionally cheap, but output is expensive.
 - **MiMo-V2.6-Flash** remains an unverified community candidate; its low estimated cost is attractive but its evidence is only one independent observation.
 - **Space Bunny Alpha** is an experimental free-preview candidate from an anonymous provider and is not a production recommendation.
@@ -89,10 +118,12 @@ For DeepSeek, provider selection matters substantially. DeepInfra can be cheaper
 `default` and `thinking` are role-based routes, not a claim that one model wins every workload.
 
 - **Default = cheapest effective model.** For this snapshot, the effectiveness floor is `Σ ARC median ≥ 65%` plus at least official or independent evidence; community-only/free-preview rows do not qualify for the production default. Compute `Σ ARC median` as the median of official and community scores when both exist, or the available score otherwise. Among qualifying models, choose the lowest estimated cost for the standard `20k input / 4k output` profile. Re-check tool calling, structured output, latency, provider reliability, and current price before production use.
-- **Thinking = cheapest high-effectiveness escalation.** Select the strongest practical quality tier using official evidence first; when a near-top model is materially cheaper than the absolute maximum, choose the cheaper one. This is why GPT-6.1 Sol remains `thinking`: 94.2% official at a much lower ARC cost than GPT-6 Astra.
+- Keep effort-specific ARC-AGI-2 scores and task costs separate from ARC-AGI-3 Standard scores and total run costs. Exclude Provider Adapter results.
 - **Conditional routes remain explicit.** DeepSeek V4 Flash 0731 can win for very long input and very short output because of its low input price. A free or community-only model is experimental until availability, privacy, and repeatability are measured.
 
 ## Research snapshots
+
+- [Fresh model comparison - 2026-12-14](results/model_comparison_2026-12-14.md)
 
 - [Full research snapshot — English primary](results/research_snapshot_all_2026-10-06.en.md)
 - [Русский full snapshot](results/research_snapshot_all_2026-10-06.md)
@@ -100,6 +131,7 @@ For DeepSeek, provider selection matters substantially. DeepInfra can be cheaper
 - [ARC-AGI-2 official and community results](results/arc_agi2_results_2026-10-06.md)
 - [Independent ARC candidates vs GPT-6 Luna](results/community_arc_candidates_vs_gpt6_luna_2026-10-08.md)
 - [ARC official versus community averages — 2026-10-16](results/arc_agi2_dual_status_2026-10-16.md)
+- [External benchmark source cross-check — 2026-10-29](results/external_benchmark_sources_2026-10-29.md)
 - [Search and comparison methodology](results/search_methodology_2026-10-08.md)
 - [OpenRouter catalog snapshot](results/openrouter_snapshot_2026-10-06.md)
 - [OpenRouter cost test](results/openrouter_cost_test_2026-10-06.md)
@@ -109,7 +141,7 @@ For DeepSeek, provider selection matters substantially. DeepInfra can be cheaper
 - [DeepSeek: DeepInfra vs OpenRouter economics](results/deepseek_deepinfra_vs_openrouter_economics_2026-10-06.md)
 - [OpenRouter providers: GPT-6 Luna vs DeepSeek](results/openrouter_provider_comparison_gpt6_luna_deepseek_2026-10-06.md)
 - [Default model decision rationale — English](results/default_model_decision_2026-10-06.en.md)
-- [Current routing decision — 2026-10-16](results/default_model_decision_2026-10-16.md)
+- [Historical routing decision — 2026-10-16](results/default_model_decision_2026-10-16.md)
 
 ## Repository layout
 
@@ -137,6 +169,8 @@ Live downloads and generated processed data are ignored by Git; dated snapshots 
 - [ARC Prize community leaderboard](https://arcprize.org/leaderboard/community)
 - [OpenRouter Models API](https://openrouter.ai/docs/api/api-reference/models/get-models)
 - [OpenRouter provider routing](https://openrouter.ai/docs/guides/routing/provider-selection)
+- [Slopalytics](https://slopalytics.com/)
+- [Artificial Analysis](https://artificialanalysis.ai/)
 - [Hugging Face Inference Providers](https://huggingface.co/docs/inference-providers/pricing)
 
 ## License

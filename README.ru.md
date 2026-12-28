@@ -1,5 +1,27 @@
 # ARC-explorer
 
+## Маршруты и результаты ARC · 2026-12-29
+
+Для `default` оставляем DeepSeek V4.1 Flash. [Все режимы и цены](results/model_comparison_2026-12-29.ru.md) · [JSON](config/recommended_models.json)
+
+| Маршрут | Модель | Режим | ARC-AGI-2 | USD/задачу | ARC-AGI-3 Standard |
+|---|---|---|---:|---:|---:|
+| `thinking-efficient` | GPT-6.1 Sol | High | 91.67% | $0.135 | 26.72% |
+| `thinking` | GPT-6.1 Sol | Max | 94.17% | $0.254 | 52.73% |
+| `frontier` | GPT-6.3 Astra | Max | 95.83% | $0.660 | 82.96% |
+| Кандидат · ARC-AGI-2 | Claude Opus 5.6 | Low | 95.00% | $0.214 | 76.64% |
+| Кандидат · ARC-AGI-3 | Claude Opus 5.6 | XHigh | 93.75% | $0.275 | 86.56% |
+
+Sol Max остаётся в `thinking` до проверки Opus 5.6 Low на рабочих задачах. На ARC-AGI-2 Opus Low оказался дешевле и точнее.
+
+Парная проверка: [Sol Max и Opus Low на 120 задачах Public Eval](results/opus_sol_public_2026-12-29.ru.md). Это анализ данных ARC Prize, не новый API-прогон.
+
+## Архив сравнений
+
+### Внешние тесты - 2026-12-14
+
+See the [Russian comparison report](results/model_comparison_2026-12-14.ru.md) for GPT-6.3 Astra and DeepSeek V4.1 Flash 1214.
+
 ![График ARC-AGI-2](results/chart_06_10_26.png)
 
 | Рекомендация | Статус | Модель | ARC official / Verified | Среднее ARC community | Стоимость ARC/задачу | Цена в каталоге OpenRouter | Дата исследования | Σ ARC median (%) |
@@ -15,6 +37,8 @@
 `*` В неофициальном результате для MiMo стоимость ARC-задачи не указана. Диапазон выше — оценка OpenRouter для одного запроса на задачу по `$0,10/M` input и `$0,28/M` output: 20k/4k токенов ≈ `$0,0031`, 20k/10k ≈ `$0,0048`, 100k/4k ≈ `$0,0111` за задачу ([цены OpenRouter](https://openrouter.ai/xiaomi/mimo-v2.6-flash-20260921)). Это не официальная стоимость ARC Prize; retries, tools, ensemble и overhead провайдера не включены.
 
 `Σ ARC median` — медиана official и community score, если доступны обе оценки; при двух значениях она совпадает с их средним арифметическим. Если есть только одна, используется доступная оценка. Это показатель качества ARC, а не цена/качество; цены остаются отдельными, чтобы рекомендации различали качество и эксплуатационные расходы. Стоимость ARC-задачи исключается, если она отсутствует или несопоставима. Цена V4.1 со знаком `†` — текущая скидочная цена OpenRouter и может измениться.
+
+Внешняя перепроверка: [Slopalytics](https://slopalytics.com/) и [Artificial Analysis](https://artificialanalysis.ai/) дают вторичные сигналы по intelligence, скорости, токенам, cost/task и стилю текста. У них другие задачи, варианты моделей и определения цены, поэтому они не переписывают поля ARC official/community. Подробности: [dated cross-check источников](results/external_benchmark_sources_2026-10-29.ru.md).
 
 Машиночитаемая конфигурация маршрутизации: [GitHub last.json](https://github.com/skynes/arc-explorer/blob/main/last.json) · [raw last.json](https://raw.githubusercontent.com/skynes/arc-explorer/main/last.json)
 
@@ -72,7 +96,7 @@ python -m pytest -q
 `default` и `thinking` — это роли маршрутизации, а не утверждение, что одна модель выигрывает любую нагрузку.
 
 - **Default = самая дешёвая эффективная модель.** В этом срезе порог эффективности — `Σ ARC median ≥ 65%` и хотя бы official или independent evidence; community-only/free-preview строки не подходят для production default. `Σ ARC median` — медиана official и community, если доступны обе оценки, иначе доступная оценка. Среди прошедших порог кандидатов выбирается минимальная оценочная стоимость для профиля `20k input / 4k output`. Перед production нужно перепроверить tool calling, structured output, latency, стабильность provider и цену.
-- **Thinking = самая дешёвая модель высокого качества для эскалации.** Сначала выбирается сильный quality-tier по official evidence; если модель почти максимального качества заметно дешевле абсолютного лидера, выбирается она. Поэтому `thinking` остаётся GPT-6.1 Sol: 94,2% official при существенно меньшей ARC-стоимости, чем GPT-6 Astra.
+- Сравниваем режимы отдельно. Не смешиваем баллы и цену задачи ARC-AGI-2 с баллами и ценой полного прогона ARC-AGI-3 Standard. Исключаем Provider Adapter.
 - **Условные маршруты указываются отдельно.** DeepSeek V4 Flash 0731 может выигрывать на очень длинном input и очень коротком output из-за дешёвого input. Free/community-only модели остаются экспериментальными до проверки availability, privacy и воспроизводимости.
 
 ## Отчёты
@@ -81,6 +105,7 @@ python -m pytest -q
 - [ARC official и community](results/arc_agi2_results_2026-10-06.md)
 - [Независимые ARC-кандидаты против GPT-6 Luna](results/community_arc_candidates_vs_gpt6_luna_2026-10-08.ru.md)
 - [ARC official против community averages — 2026-10-16](results/arc_agi2_dual_status_2026-10-16.ru.md)
+- [Внешняя проверка benchmark-источников — 2026-10-29](results/external_benchmark_sources_2026-10-29.ru.md)
 - [Методика поиска и сравнения](results/search_methodology_2026-10-08.ru.md)
 - [OpenRouter snapshot](results/openrouter_snapshot_2026-10-06.md)
 - [OpenRouter cost test](results/openrouter_cost_test_2026-10-06.md)
@@ -90,7 +115,7 @@ python -m pytest -q
 - [DeepInfra vs OpenRouter economics](results/deepseek_deepinfra_vs_openrouter_economics_2026-10-06.md)
 - [GPT-6 Luna vs DeepSeek providers](results/openrouter_provider_comparison_gpt6_luna_deepseek_2026-10-06.md)
 - [Default model decision rationale — English](results/default_model_decision_2026-10-06.en.md)
-- [Текущее решение по маршрутизации — 2026-10-16](results/default_model_decision_2026-10-16.ru.md)
+- [Историческое решение по маршрутизации — 2026-10-16](results/default_model_decision_2026-10-16.ru.md)
 
 ## Структура
 

@@ -1,0 +1,561 @@
+{
+  "date": "2026-12-29",
+  "arc_source": "https://arcprize.org/results/anthropic-claude-opus-5-6",
+  "pricing_source": "https://openrouter.ai/api/v1/models",
+  "models": {
+    "GPT-6.1 Sol": {
+      "openrouter_id": "openai/gpt-6.1-sol",
+      "input_usd_per_million": 2,
+      "output_usd_per_million": 10
+    },
+    "GPT-6.3 Astra": {
+      "openrouter_id": "openai/gpt-6.3-astra",
+      "input_usd_per_million": 8,
+      "output_usd_per_million": 40
+    },
+    "GPT-6.2 Sol": {
+      "openrouter_id": "openai/gpt-6.2-sol",
+      "input_usd_per_million": 2,
+      "output_usd_per_million": 10
+    },
+    "Claude Opus 5.6": {
+      "openrouter_id": "anthropic/claude-opus-5.6",
+      "input_usd_per_million": 4,
+      "output_usd_per_million": 20
+    },
+    "Claude Opus 5.5": {
+      "openrouter_id": "anthropic/claude-opus-5.5",
+      "input_usd_per_million": 4,
+      "output_usd_per_million": 20
+    },
+    "Claude Opus 5": {
+      "openrouter_id": "anthropic/claude-opus-5",
+      "input_usd_per_million": 5,
+      "output_usd_per_million": 25
+    },
+    "Claude Opus 4.8": {
+      "openrouter_id": "anthropic/claude-opus-4.8",
+      "input_usd_per_million": 5,
+      "output_usd_per_million": 25
+    },
+    "Claude Opus 4.7": {
+      "openrouter_id": "anthropic/claude-opus-4.7",
+      "input_usd_per_million": 5,
+      "output_usd_per_million": 25
+    },
+    "Claude Opus 4.6": {
+      "openrouter_id": "anthropic/claude-opus-4.6",
+      "input_usd_per_million": 5,
+      "output_usd_per_million": 25
+    },
+    "Claude Opus 4.5": {
+      "openrouter_id": "anthropic/claude-opus-4.5",
+      "input_usd_per_million": 5,
+      "output_usd_per_million": 25
+    },
+    "Claude Opus 4.1": {
+      "openrouter_id": "anthropic/claude-opus-4.1",
+      "input_usd_per_million": 15,
+      "output_usd_per_million": 75
+    },
+    "Claude Opus 4": {
+      "openrouter_id": null,
+      "input_usd_per_million": null,
+      "output_usd_per_million": null
+    }
+  },
+  "v2_Semi_Private": [
+    {
+      "model": "Claude Opus 5.6",
+      "model_id": "anthropic-claude-opus-5-6-max",
+      "effort": "Max",
+      "score": 0.9541666666666668,
+      "task_usd": 0.7438952999999999
+    },
+    {
+      "model": "Claude Opus 5.6",
+      "model_id": "anthropic-claude-opus-5-6-xhigh",
+      "effort": "XHigh",
+      "score": 0.9375,
+      "task_usd": 0.2754383000000001
+    },
+    {
+      "model": "Claude Opus 5.6",
+      "model_id": "anthropic-claude-opus-5-6-high",
+      "effort": "High",
+      "score": 0.9333333333333332,
+      "task_usd": 0.2329679666666668
+    },
+    {
+      "model": "Claude Opus 5.6",
+      "model_id": "anthropic-claude-opus-5-6-medium",
+      "effort": "Medium",
+      "score": 0.925,
+      "task_usd": 0.2181861333333334
+    },
+    {
+      "model": "Claude Opus 5.6",
+      "model_id": "anthropic-claude-opus-5-6-low",
+      "effort": "Low",
+      "score": 0.95,
+      "task_usd": 0.2135303666666667
+    },
+    {
+      "model": "GPT-6.3 Astra",
+      "model_id": "openai-gpt-6-3-astra-max",
+      "effort": "Max",
+      "score": 0.9583333333333334,
+      "task_usd": 0.6603951333333337
+    },
+    {
+      "model": "GPT-6.3 Astra",
+      "model_id": "openai-gpt-6-3-astra-xhigh",
+      "effort": "XHigh",
+      "score": 0.9416666666666668,
+      "task_usd": 0.4155381333333333
+    },
+    {
+      "model": "GPT-6.3 Astra",
+      "model_id": "openai-gpt-6-3-astra-high",
+      "effort": "High",
+      "score": 0.9333333333333332,
+      "task_usd": 0.34702499999999986
+    },
+    {
+      "model": "GPT-6.3 Astra",
+      "model_id": "openai-gpt-6-3-astra-medium",
+      "effort": "Medium",
+      "score": 0.8958333333333334,
+      "task_usd": 0.3088864666666665
+    },
+    {
+      "model": "GPT-6.3 Astra",
+      "model_id": "openai-gpt-6-3-astra-low",
+      "effort": "Low",
+      "score": 0.8625,
+      "task_usd": 0.2992461333333331
+    },
+    {
+      "model": "GPT-6.2 Sol",
+      "model_id": "openai-gpt-6-2-sol-max",
+      "effort": "Max",
+      "score": 0.8583333333333333,
+      "task_usd": 0.26108628333333334
+    },
+    {
+      "model": "GPT-6.2 Sol",
+      "model_id": "openai-gpt-6-2-sol-xhigh",
+      "effort": "XHigh",
+      "score": 0.8583333333333333,
+      "task_usd": 0.17421611666666667
+    },
+    {
+      "model": "GPT-6.2 Sol",
+      "model_id": "openai-gpt-6-2-sol-high",
+      "effort": "High",
+      "score": 0.8583333333333333,
+      "task_usd": 0.1325532
+    },
+    {
+      "model": "GPT-6.2 Sol",
+      "model_id": "openai-gpt-6-2-sol-medium",
+      "effort": "Medium",
+      "score": 0.8291666666666667,
+      "task_usd": 0.10316451666666666
+    },
+    {
+      "model": "GPT-6.2 Sol",
+      "model_id": "openai-gpt-6-2-sol-low",
+      "effort": "Low",
+      "score": 0.5791666666666667,
+      "task_usd": 0.07575845
+    },
+    {
+      "model": "GPT-6.1 Sol",
+      "model_id": "openai-gpt-6-1-sol-max",
+      "effort": "Max",
+      "score": 0.9416666666666668,
+      "task_usd": 0.2537497833333333
+    },
+    {
+      "model": "GPT-6.1 Sol",
+      "model_id": "openai-gpt-6-1-sol-xhigh",
+      "effort": "XHigh",
+      "score": 0.9166666666666666,
+      "task_usd": 0.1780897
+    },
+    {
+      "model": "GPT-6.1 Sol",
+      "model_id": "openai-gpt-6-1-sol-high",
+      "effort": "High",
+      "score": 0.9166666666666666,
+      "task_usd": 0.1346867
+    },
+    {
+      "model": "GPT-6.1 Sol",
+      "model_id": "openai-gpt-6-1-sol-medium",
+      "effort": "Medium",
+      "score": 0.8666666666666667,
+      "task_usd": 0.10037736666666666
+    },
+    {
+      "model": "GPT-6.1 Sol",
+      "model_id": "openai-gpt-6-1-sol-low",
+      "effort": "Low",
+      "score": 0.7666666666666667,
+      "task_usd": 0.08553803333333333
+    },
+    {
+      "model": "Claude Opus 5.5",
+      "model_id": "anthropic-claude-opus-5-5-max",
+      "effort": "Max",
+      "score": 0.9166666666666666,
+      "task_usd": 1.8517409666666669
+    },
+    {
+      "model": "Claude Opus 5.5",
+      "model_id": "anthropic-claude-opus-5-5-xhigh",
+      "effort": "XHigh",
+      "score": 0.925,
+      "task_usd": 0.6709066333333333
+    },
+    {
+      "model": "Claude Opus 5.5",
+      "model_id": "anthropic-claude-opus-5-5-high",
+      "effort": "High",
+      "score": 0.9333333333333332,
+      "task_usd": 0.4078964666666667
+    },
+    {
+      "model": "Claude Opus 5.5",
+      "model_id": "anthropic-claude-opus-5-5-medium",
+      "effort": "Medium",
+      "score": 0.875,
+      "task_usd": 0.3369188
+    },
+    {
+      "model": "Claude Opus 5.5",
+      "model_id": "anthropic-claude-opus-5-5-low",
+      "effort": "Low",
+      "score": 0.7013888888888888,
+      "task_usd": 0.2412718
+    },
+    {
+      "model": "Claude Opus 5",
+      "model_id": "anthropic-claude-opus-5-max",
+      "effort": "Max",
+      "score": 0.9042,
+      "task_usd": 2.06
+    },
+    {
+      "model": "Claude Opus 5",
+      "model_id": "anthropic-claude-opus-5-high",
+      "effort": "High",
+      "score": 0.8833,
+      "task_usd": 1.45
+    },
+    {
+      "model": "Claude Opus 4.8",
+      "model_id": "anthropic-opus-4-8-high",
+      "effort": "High",
+      "score": 0.7208333333333333,
+      "task_usd": 2.742477
+    },
+    {
+      "model": "Claude Opus 4.8",
+      "model_id": "anthropic-opus-4-8-medium",
+      "effort": "Medium",
+      "score": 0.7166666666666667,
+      "task_usd": 2.389620125
+    },
+    {
+      "model": "Claude Opus 4.8",
+      "model_id": "anthropic-opus-4-8-low",
+      "effort": "Low",
+      "score": 0.6222222222222222,
+      "task_usd": 1.6817550833333332
+    },
+    {
+      "model": "Claude Opus 4.7",
+      "model_id": "claude-4-7-max",
+      "effort": "Max",
+      "score": 0.7583,
+      "task_usd": 7.43
+    },
+    {
+      "model": "Claude Opus 4.7",
+      "model_id": "claude-4-7-high",
+      "effort": "High",
+      "score": 0.6833,
+      "task_usd": 3.17
+    },
+    {
+      "model": "Claude Opus 4.7",
+      "model_id": "claude-4-7-medium",
+      "effort": "Medium",
+      "score": 0.675,
+      "task_usd": 2.96
+    },
+    {
+      "model": "Claude Opus 4.7",
+      "model_id": "claude-4-7-low",
+      "effort": "Low",
+      "score": 0.6208,
+      "task_usd": 2.38
+    },
+    {
+      "model": "Claude Opus 4.6",
+      "model_id": "claude-opus-4-6-thinking-120K-max",
+      "effort": "120K Max",
+      "score": 0.6875,
+      "task_usd": 3.6409827916666666
+    },
+    {
+      "model": "Claude Opus 4.6",
+      "model_id": "claude-opus-4-6-thinking-120K-high",
+      "effort": "120K High",
+      "score": 0.6916666666666667,
+      "task_usd": 3.471947375
+    },
+    {
+      "model": "Claude Opus 4.6",
+      "model_id": "claude-opus-4-6-thinking-120K-medium",
+      "effort": "120K Medium",
+      "score": 0.6625,
+      "task_usd": 2.6755115833333334
+    },
+    {
+      "model": "Claude Opus 4.6",
+      "model_id": "claude-opus-4-6-thinking-120K-low",
+      "effort": "120K Low",
+      "score": 0.6458333333333334,
+      "task_usd": 2.2507308333333333
+    },
+    {
+      "model": "Claude Opus 4.5",
+      "model_id": "claude-opus-4-5-20251101-thinking-64k",
+      "effort": "64K",
+      "score": 0.3763888888888889,
+      "task_usd": 2.4023670416666665
+    },
+    {
+      "model": "Claude Opus 4.5",
+      "model_id": "claude-opus-4-5-20251101-thinking-16k",
+      "effort": "16K",
+      "score": 0.22777777777777777,
+      "task_usd": 0.786674875
+    },
+    {
+      "model": "Claude Opus 4.5",
+      "model_id": "claude-opus-4-5-20251101-thinking-8k",
+      "effort": "8K",
+      "score": 0.1388888888888889,
+      "task_usd": 0.47843545833333334
+    },
+    {
+      "model": "Claude Opus 4.5",
+      "model_id": "claude-opus-4-5-20251101-thinking-none",
+      "effort": "None",
+      "score": 0.07777777777777778,
+      "task_usd": 0.21516408333333337
+    },
+    {
+      "model": "Claude Opus 4",
+      "model_id": "claude-opus-4-20250514-thinking-16k",
+      "effort": "16K",
+      "score": 0.08611111111111111,
+      "task_usd": 1.928428875
+    },
+    {
+      "model": "Claude Opus 4",
+      "model_id": "claude-opus-4-20250514-thinking-8k",
+      "effort": "8K",
+      "score": 0.044444444444444446,
+      "task_usd": 1.137629125
+    },
+    {
+      "model": "Claude Opus 4",
+      "model_id": "claude-opus-4-20250514-thinking-1k",
+      "effort": "1K",
+      "score": 0,
+      "task_usd": 0.7315285
+    },
+    {
+      "model": "Claude Opus 4",
+      "model_id": "claude-opus-4-20250514",
+      "effort": "Base",
+      "score": 0.0125,
+      "task_usd": 0.628158875
+    }
+  ],
+  "v3_Semi_Private_standard": [
+    {
+      "model": "Claude Opus 5.6",
+      "model_id": "anthropic-claude-opus-5-6-max",
+      "effort": "Max",
+      "score": 0.8141677989549532,
+      "run_usd": 9104.567808
+    },
+    {
+      "model": "Claude Opus 5.6",
+      "model_id": "anthropic-claude-opus-5-6-xhigh",
+      "effort": "XHigh",
+      "score": 0.8656391176999826,
+      "run_usd": 12008.189452
+    },
+    {
+      "model": "Claude Opus 5.6",
+      "model_id": "anthropic-claude-opus-5-6-high",
+      "effort": "High",
+      "score": 0.808102745242983,
+      "run_usd": 12190.1192
+    },
+    {
+      "model": "Claude Opus 5.6",
+      "model_id": "anthropic-claude-opus-5-6-medium",
+      "effort": "Medium",
+      "score": 0.7931214766519133,
+      "run_usd": 12181.872632
+    },
+    {
+      "model": "Claude Opus 5.6",
+      "model_id": "anthropic-claude-opus-5-6-low",
+      "effort": "Low",
+      "score": 0.7663845048006752,
+      "run_usd": 15108.565348
+    },
+    {
+      "model": "GPT-6.3 Astra",
+      "model_id": "openai-gpt-6-3-astra-max",
+      "effort": "Max",
+      "score": 0.8295811178325334,
+      "run_usd": 22137.868216
+    },
+    {
+      "model": "GPT-6.3 Astra",
+      "model_id": "openai-gpt-6-3-astra-xhigh",
+      "effort": "XHigh",
+      "score": 0.7340443956268825,
+      "run_usd": 32541.768128
+    },
+    {
+      "model": "GPT-6.3 Astra",
+      "model_id": "openai-gpt-6-3-astra-high",
+      "effort": "High",
+      "score": 0.7067588595362526,
+      "run_usd": 29788.173728
+    },
+    {
+      "model": "GPT-6.3 Astra",
+      "model_id": "openai-gpt-6-3-astra-medium",
+      "effort": "Medium",
+      "score": 0.613780402654342,
+      "run_usd": 33314.235568
+    },
+    {
+      "model": "GPT-6.3 Astra",
+      "model_id": "openai-gpt-6-3-astra-low",
+      "effort": "Low",
+      "score": 0.46420054558995977,
+      "run_usd": 41242.703056
+    },
+    {
+      "model": "GPT-6.2 Sol",
+      "model_id": "openai-gpt-6-2-sol-max",
+      "effort": "Max",
+      "score": 0.5492668909755776,
+      "run_usd": 6597.556282
+    },
+    {
+      "model": "GPT-6.2 Sol",
+      "model_id": "openai-gpt-6-2-sol-xhigh",
+      "effort": "XHigh",
+      "score": 0.40122897675400504,
+      "run_usd": 8884.875094
+    },
+    {
+      "model": "GPT-6.2 Sol",
+      "model_id": "openai-gpt-6-2-sol-high",
+      "effort": "High",
+      "score": 0.31106769205634743,
+      "run_usd": 10491.19727
+    },
+    {
+      "model": "GPT-6.2 Sol",
+      "model_id": "openai-gpt-6-2-sol-medium",
+      "effort": "Medium",
+      "score": 0.22051606320371117,
+      "run_usd": 9573.919014
+    },
+    {
+      "model": "GPT-6.2 Sol",
+      "model_id": "openai-gpt-6-2-sol-low",
+      "effort": "Low",
+      "score": 0.08167696285954355,
+      "run_usd": 7824.26502
+    },
+    {
+      "model": "GPT-6.1 Sol",
+      "model_id": "openai-gpt-6-1-sol-max",
+      "effort": "Max",
+      "score": 0.5272904006820879,
+      "run_usd": 7632.480056
+    },
+    {
+      "model": "GPT-6.1 Sol",
+      "model_id": "openai-gpt-6-1-sol-xhigh",
+      "effort": "XHigh",
+      "score": 0.3992932040733721,
+      "run_usd": 9104.425822
+    },
+    {
+      "model": "GPT-6.1 Sol",
+      "model_id": "openai-gpt-6-1-sol-high",
+      "effort": "High",
+      "score": 0.2671728484425706,
+      "run_usd": 9757.61782
+    },
+    {
+      "model": "GPT-6.1 Sol",
+      "model_id": "openai-gpt-6-1-sol-medium",
+      "effort": "Medium",
+      "score": 0.10568764673656196,
+      "run_usd": 7369.782166
+    },
+    {
+      "model": "GPT-6.1 Sol",
+      "model_id": "openai-gpt-6-1-sol-low",
+      "effort": "Low",
+      "score": 0.039243846587314175,
+      "run_usd": 7110.559762
+    },
+    {
+      "model": "Claude Opus 5",
+      "model_id": "anthropic-claude-opus-5-high",
+      "effort": "High",
+      "score": 0.30156538387155934,
+      "run_usd": 20657.36924
+    },
+    {
+      "model": "Claude Opus 4.8",
+      "model_id": "anthropic-opus-4-8-high",
+      "effort": "High",
+      "score": 0.0152,
+      "run_usd": 10000
+    },
+    {
+      "model": "Claude Opus 4.7",
+      "model_id": "anthropic-opus-4-7-high",
+      "effort": "High",
+      "score": 0.0018010126011146382,
+      "run_usd": 10000
+    },
+    {
+      "model": "Claude Opus 4.6",
+      "model_id": "anthropic-opus-4-6-max-effort",
+      "effort": "Max",
+      "score": 0.0051,
+      "run_usd": 8866.2
+    }
+  ]
+}

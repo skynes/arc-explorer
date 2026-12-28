@@ -76,7 +76,8 @@ README 的 `Σ ARC median (%)` 是 official 和 community 分数都存在时的�
 ### 路由角色
 
 - `default` 表示最便宜的有效模型，而不是任何情况下绝对价格最低的 endpoint。本快照中，有效性定义为 `Σ ARC median ≥ 65%`，并且至少有 official 或 independent evidence；community-only/free-preview 结果不进入 production default。候选还必须通过基本运行检查。先按标准 `20k input / 4k output` 画像最小化估算成本，再检查 tool calling、structured output、latency、provider 稳定性和当前价格。
-- `thinking` 表示最高实用质量档中最便宜的模型。优先 official quality；如果接近最高质量的模型明显便宜于绝对最高质量模型，则选择便宜者。因此当前使用 GPT-6.1 Sol，而不是 GPT-6 Astra。
+- [2026-12-29](model_comparison_2026-12-29.md): `thinking-efficient` → GPT-6.1 Sol High; `thinking` → GPT-6.1 Sol Max; `frontier` → GPT-6.3 Astra Max. `thinking` 暂时保留 Sol Max。Opus 5.6 Low 在 ARC-AGI-2 上更便宜且得分更高，切换前需验证实际工作负载。
+- 按推理档位分别比较。ARC-AGI-2 的得分和单任务成本与 ARC-AGI-3 Standard 的得分和整轮成本分开记录，不纳入 Provider Adapter。
 - 条件性路由单独保存：模型可能在长 input/短 output 时更便宜，但不适合作为高 output 调用的 default。Free 和 community-only 模型在完成 availability、privacy 和可重复性验证前保持实验状态。
 
 ## 8. 如何复现和更新
@@ -95,4 +96,4 @@ python -m pytest -q
 
 独立 ARC 分数高于 Luna 不代表所有 agent 任务都更强，因为 prompt、split、snapshot、reasoning budget、tools、retries 和 ensemble 可能不同。因此表格必须明确区分 **official**、**independent**、**conditional**、**estimated** 和 **measured**。
 
-来源：[ARC Prize](https://arcprize.org/leaderboard)、[Community policy](https://arcprize.org/leaderboard/community)、[TrustTheBench](https://www.trustthebench.com/benchmarks/arc-agi-2)、[Kaggle](https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-2/leaderboard)、[OpenRouter Models API](https://openrouter.ai/docs/api/api-reference/models/get-models)。
+来源：[ARC Prize](https://arcprize.org/leaderboard)、[Community policy](https://arcprize.org/leaderboard/community)、[TrustTheBench](https://www.trustthebench.com/benchmarks/arc-agi-2)、[Kaggle](https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-2/leaderboard)、[OpenRouter Models API](https://openrouter.ai/docs/api/api-reference/models/get-models)、[Slopalytics benchmark](https://slopalytics.com/)、[Slopalytics usage](https://slopalytics.com/usage)、[Artificial Analysis leaderboard](https://artificialanalysis.ai/leaderboards/models)、[Artificial Analysis methodology](https://artificialanalysis.ai/methodology)、[Artificial Analysis Slop Index](https://artificialanalysis.ai/evaluations/aa-personalitybench/indexes/slop)。

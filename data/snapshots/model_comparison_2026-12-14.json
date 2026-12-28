@@ -1,0 +1,61 @@
+{
+  "research_date": "2026-12-14",
+  "retrieved_date": "2026-12-15",
+  "comparison_type": "external benchmark and API snapshot; not ARC-AGI-2 replacement",
+  "models": [
+    {
+      "name": "GPT-6.3 Astra",
+      "openrouter_id": "openai/gpt-6.3-astra",
+      "release_date": "2026-12-11",
+      "context_tokens": 1050000,
+      "pricing_usd_per_million_tokens": {
+        "input": 8.0,
+        "output": 40.0,
+        "cache_read": 0.4
+      },
+      "benchmarks": {
+        "artificial_analysis_intelligence_index_max": 64,
+        "terminal_bench_4_1_pct": 67.3,
+        "terminal_bench_science_0_1_pct": 78.9,
+        "frontier_code_aa_2_0_pct": 48.4,
+        "vals_code_migration_v1_1_pct": 89.6,
+        "vals_index_v2_3_pct": 71.7
+      }
+    },
+    {
+      "name": "DeepSeek V4.1 Flash 1214",
+      "openrouter_id": "deepseek/deepseek-v4.1-flash-1214",
+      "api_alias": "deepseek-flash",
+      "release_date": "2026-12-14",
+      "context_tokens": 1048576,
+      "pricing_usd_per_million_tokens": {
+        "input": 0.1,
+        "output": 0.4,
+        "cache_read": 0.002
+      },
+      "benchmarks": {
+        "terminal_bench_4_1": 61.1,
+        "terminal_bench_science_0_1": 46.5,
+        "swe_sweep": 13.1,
+        "osworld_v2_1_offline": 83.3,
+        "thu_research_math": 65.7
+      }
+    }
+  ],
+  "standard_profile_tokens": {
+    "input": 20000,
+    "output": 4000
+  },
+  "standard_profile_cost_usd_without_cache": {
+    "gpt-6.3-astra": 0.32,
+    "deepseek-v4.1-flash-1214": 0.0036
+  },
+  "sources": [
+    "https://openai.com/index/introducing-gpt-6-3-astra/",
+    "https://artificialanalysis.ai/models/gpt-6-3-astra",
+    "https://openrouter.ai/openai/gpt-6.3-astra",
+    "https://api-docs.deepseek.com/updates/",
+    "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+    "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214"
+  ]
+}

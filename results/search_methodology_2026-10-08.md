@@ -136,7 +136,8 @@ The `Σ ARC median (%)` value in the main README is the median of the official a
 ### Routing roles
 
 - `default` means the cheapest effective model, not the absolute cheapest endpoint. In the current snapshot, effective means `Σ ARC median ≥ 65%` plus at least official or independent evidence; community-only/free-preview rows do not qualify for the production default. A candidate must also pass basic operational checks. The selection minimizes estimated cost for the standard `20k input / 4k output` profile, then checks tool calling, structured output, latency, provider reliability, and current price.
-- `thinking` means the cheapest model in the highest practical quality tier. Official quality is prioritized; when a near-top model is materially cheaper than the absolute maximum-quality model, the cheaper model is selected. The current route therefore uses GPT-6.1 Sol rather than GPT-6 Astra.
+- [2026-12-29](model_comparison_2026-12-29.md): `thinking-efficient` → GPT-6.1 Sol High; `thinking` → GPT-6.1 Sol Max; `frontier` → GPT-6.3 Astra Max. Sol Max stays `thinking` pending a workload check of Opus 5.6 Low, which was cheaper and more accurate on ARC-AGI-2.
+- Keep effort-specific ARC-AGI-2 scores and task costs separate from ARC-AGI-3 Standard scores and total run costs. Exclude Provider Adapter results.
 - Conditional routes are kept separate: a model can be cheaper for long input/short output without being the default for output-heavy calls. Free and community-only models stay experimental until availability, privacy, and repeatability are measured.
 
 ## 8. Reproduce and update a result
@@ -177,3 +178,8 @@ The repository therefore uses cautious wording: **official**, **independent**, *
 - [Kaggle ARC-AGI-2 competition](https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-2/leaderboard)
 - [OpenRouter Models API](https://openrouter.ai/docs/api/api-reference/models/get-models)
 - [OpenRouter provider routing](https://openrouter.ai/docs/guides/routing/provider-selection)
+- [Slopalytics benchmark view](https://slopalytics.com/)
+- [Slopalytics usage view](https://slopalytics.com/usage)
+- [Artificial Analysis LLM leaderboard](https://artificialanalysis.ai/leaderboards/models)
+- [Artificial Analysis methodology](https://artificialanalysis.ai/methodology)
+- [Artificial Analysis Slop Index](https://artificialanalysis.ai/evaluations/aa-personalitybench/indexes/slop)

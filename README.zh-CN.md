@@ -1,5 +1,21 @@
 # ARC-explorer
 
+## 路由与 ARC 结果 · 2026-12-29
+
+`default` 仍为 DeepSeek V4.1 Flash。[各推理档位及价格](results/model_comparison_2026-12-29.md) · [JSON](config/recommended_models.json)
+
+| 路由 | 模型 | 推理档位 | ARC-AGI-2 | USD/任务 | ARC-AGI-3 Standard |
+|---|---|---|---:|---:|---:|
+| `thinking-efficient` | GPT-6.1 Sol | High | 91.67% | $0.135 | 26.72% |
+| `thinking` | GPT-6.1 Sol | Max | 94.17% | $0.254 | 52.73% |
+| `frontier` | GPT-6.3 Astra | Max | 95.83% | $0.660 | 82.96% |
+| 候选 · ARC-AGI-2 | Claude Opus 5.6 | Low | 95.00% | $0.214 | 76.64% |
+| 候选 · ARC-AGI-3 | Claude Opus 5.6 | XHigh | 93.75% | $0.275 | 86.56% |
+
+`thinking` 暂时保留 Sol Max。Opus 5.6 Low 在 ARC-AGI-2 上更便宜且得分更高，切换前需验证实际工作负载。
+
+## 历史比较
+
 ![ARC-AGI-2 排行榜图表](results/chart_06_10_26.png)
 
 | 推荐 | 验证状态 | 模型 | ARC official / Verified | ARC community 平均值 | ARC 单任务成本 | OpenRouter 目录价格 | 研究日期 | Σ ARC median (%) |
@@ -16,6 +32,8 @@
 
 `Σ ARC median` 是 official 和 community 分数同时存在时的中位数；只有两个值时，中位数与二者的算术平均值相同。只有一项时使用现有分数。它是 ARC 质量指标，不是性价比指标；价格单独列出，以区分质量与运行成本。ARC 单任务成本缺失或不可比时不纳入。V4.1 的 `†` 价格是 OpenRouter 当前折扣/目录价格，可能变化。
 
+外部复核：[Slopalytics](https://slopalytics.com/) 和 [Artificial Analysis](https://artificialanalysis.ai/) 提供 intelligence、速度、token、cost/task 和文本风格的二级信号。它们的任务、模型变体和价格定义不同，因此不会覆盖 ARC official/community 字段。详见[按日期记录的来源核查](results/external_benchmark_sources_2026-10-29.zh-CN.md)。
+
 机器可读的路由配置：[GitHub last.json](https://github.com/skynes/arc-explorer/blob/main/last.json) · [raw last.json](https://raw.githubusercontent.com/skynes/arc-explorer/main/last.json)
 
 ---
@@ -23,6 +41,10 @@
 用于比较 ARC-AGI-2、社区提交、OpenRouter 经济性、Provider Routing、开放权重模型以及其他推理平台的可复现实验工具集。
 
 项目主要文档使用**英文**：[README.md](README.md)。俄语版本：[README.ru.md](README.ru.md)。
+
+### 外部测试 - 2026-12-14
+
+See [the dated comparison report](results/model_comparison_2026-12-14.md) for the December 14 GPT-6.3 Astra and DeepSeek V4.1 Flash 1214 snapshot.
 
 ## 项目跟踪内容
 
@@ -72,7 +94,7 @@ python -m pytest -q
 `default` 和 `thinking` 是路由角色，不是宣称某个模型在所有 workload 中都最好。
 
 - **Default = 最便宜的有效模型。** 本快照的有效性门槛是 `Σ ARC median ≥ 65%`，并且至少有 official 或 independent evidence；community-only/free-preview 结果不进入 production default。在达到门槛的候选中，按标准 `20k input / 4k output` 画像选择估算成本最低者。生产使用前还要重新检查 tool calling、structured output、latency、provider 稳定性和当前价格。
-- **Thinking = 高质量升级中最便宜的模型。** 先按 official evidence 选择强质量档；如果接近最高质量的模型明显便宜于绝对最高质量模型，则选择便宜者。因此 `thinking` 仍为 GPT-6.1 Sol：官方 94.2%，ARC 成本显著低于 GPT-6 Astra。
+- 按推理档位分别比较。ARC-AGI-2 的得分和单任务成本与 ARC-AGI-3 Standard 的得分和整轮成本分开记录，不纳入 Provider Adapter。
 - **条件性路由单独标记。** DeepSeek V4 Flash 0731 在超长 input、极短 output 时可能凭借低 input 价格胜出。Free/community-only 模型在完成 availability、privacy 和可重复性验证前只作为实验选项。
 
 ## 研究报告
@@ -81,6 +103,7 @@ python -m pytest -q
 - [ARC official 和 community](results/arc_agi2_results_2026-10-06.md)
 - [独立 ARC 候选与 GPT-6 Luna 对比](results/community_arc_candidates_vs_gpt6_luna_2026-10-08.zh-CN.md)
 - [ARC official 与 community 平均值 — 2026-10-16](results/arc_agi2_dual_status_2026-10-16.zh-CN.md)
+- [外部 benchmark 来源核查 — 2026-10-29](results/external_benchmark_sources_2026-10-29.zh-CN.md)
 - [搜索与比较方法](results/search_methodology_2026-10-08.zh-CN.md)
 - [OpenRouter snapshot](results/openrouter_snapshot_2026-10-06.md)
 - [OpenRouter cost test](results/openrouter_cost_test_2026-10-06.md)
@@ -90,7 +113,7 @@ python -m pytest -q
 - [DeepInfra 与 OpenRouter 经济性](results/deepseek_deepinfra_vs_openrouter_economics_2026-10-06.md)
 - [GPT-6 Luna 与 DeepSeek providers](results/openrouter_provider_comparison_gpt6_luna_deepseek_2026-10-06.md)
 - [Default model decision rationale — English](results/default_model_decision_2026-10-06.en.md)
-- [当前路由决策 — 2026-10-16](results/default_model_decision_2026-10-16.zh-CN.md)
+- [历史路由决策 — 2026-10-16](results/default_model_decision_2026-10-16.zh-CN.md)
 
 ## 目录结构
 
