@@ -1,6 +1,6 @@
 # Sol, Astra и Claude Opus: выбор моделей · 2026-12-29
 
-Основной маршрут — DeepSeek V4.1 Flash 1214 High. [DeepSeek · ARC-AGI-2](deepseek_flash_2026-12-29.ru.md). Для `thinking-efficient` выбираем GPT-6.1 Sol High, для `thinking` — Max. Оба режима точнее и дешевле GPT-6.3 Astra Medium на ARC-AGI-2. Astra Max — `frontier`: относительно Sol Max прирост 1,67 п.п. при цене задачи в 2,60 раза выше.
+Основной маршрут — DeepSeek V4.1 Flash 1214 High. [DeepSeek · ARC-AGI-2](deepseek_flash_2026-12-29.ru.md). Для `thinking-efficient` выбираем GPT-6.1 Sol High, для `thinking` — Max. Оба режима точнее и дешевле GPT-6.3 Astra Medium на ARC-AGI-2. Прежний кандидат Astra 6.3 Max (теперь `frontier` — [6.2 XHigh](arc_reasoning_2026-12-29.csv)): относительно Sol Max прирост 1,67 п.п. при цене задачи в 2,60 раза выше.
 
 **Главный кандидат на замену Sol Max — Claude Opus 5.6 Low.** На ARC-AGI-2 он набрал 95,00% против 94,17% и стоил на 15,8% меньше за задачу. Он также обошёл Opus 5.5 High (93,33%, $0,408). В этом прогоне Low опередил Medium, High и XHigh, но такой порядок не гарантирован на других задачах. До смены провайдера сравним Low и Sol Max на одинаковых рабочих задачах с учётом надёжности инструментов, задержки и полных затрат.
 

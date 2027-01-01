@@ -1,0 +1,18 @@
+system,resolved_pct,score_pct,avg_steps,avg_usd,environment_model,date
+TTE-MatrixAgent + Deepseek-V3.2,42.86,52.4,29.91,0.4,Qwen_Plus,2025-11-10
+MUSE + Gemini 2.5 Flash,41.14,51.78,,,GPT 4o,2025-10-13
+OpenHands-Versa + Claude Sonnet 4,33.14,43.19,46.45,1.63,Claude 3.5 Sonnet,2025-06-14
+OpenHands-Versa + Claude 3.7 Sonnet,30.86,40.18,52.73,3.7,Claude 3.5 Sonnet,2025-06-14
+OpenHands + Gemini 2.5 Pro,30.29,39.28,27.23,4.23,Claude 3.5 Sonnet,2025-05-10
+OpenHands + Claude 3.7 Sonnet,26.29,36.41,27.78,4.05,Claude 3.5 Sonnet,2025-05-10
+OpenHands + Claude 3.5 Sonnet,24,34.4,29.17,6.34,Claude 3.5 Sonnet,2024-12-17
+OpenHands + Gemini 2.0 Flash,11.4,19,39.85,0.58,Claude 3.5 Sonnet,2024-12-17
+OpenHands + GPT 4o,8.6,16.7,14.55,1.29,Claude 3.5 Sonnet,2024-12-17
+OWL RolePlay + GPT 4o/o3-mini,4,11.3,,,Claude 3.5 Sonnet,2025-05-10
+OpenHands + Gemini 1.5 Pro,3.4,8,22.1,6.78,Claude 3.5 Sonnet,2024-12-17
+OpenHands + amazon nova pro v1:0,1.7,5.7,19.59,1.55,Claude 3.5 Sonnet,2024-12-17
+OpenHands + Llama-3.1-70b,1.7,6.5,19.18,0.83,Claude 3.5 Sonnet,2024-12-17
+OpenHands + Qwen-2-72b,1.1,4.2,23.7,0.28,Claude 3.5 Sonnet,2024-12-17
+OpenHands + Llama-3.1-405b,7.4,14.1,22.95,3.21,Claude 3.5 Sonnet,2024-12-17
+OpenHands + Llama-3.3-70b,6.9,12.8,20.93,0.93,Claude 3.5 Sonnet,2024-12-17
+OpenHands + Qwen-2.5-72b,5.7,11.8,23.99,1.53,Claude 3.5 Sonnet,2024-12-17

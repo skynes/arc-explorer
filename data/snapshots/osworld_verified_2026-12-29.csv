@@ -1,0 +1,145 @@
+model,approach,steps,a11y,coding,multiple_rollout,date,success_pct,success_total
+computer-use-preview,Specialized model,15,No,No,No,2025-07-28 00:00:00,26,93.92/361
+computer-use-preview,Specialized model,50,No,No,No,2025-07-28 00:00:00,31.3,112.62/361
+computer-use-preview,Specialized model,100,No,No,No,2025-07-28 00:00:00,31.4,112.95/360
+computer-use-preview,Specialized model,100,No,No,No,2025-07-28 00:00:00,29.63,106.67/360
+o3,General model,15,No,No,No,2025-07-28 00:00:00,9.1,32.85/361
+o3,General model,50,No,No,No,2025-07-28 00:00:00,17.17,61.99/361
+o3,General model,100,No,No,No,2025-07-28 00:00:00,23,83.03/361
+claude-3-7-sonnet-20250219,General model,15,No,No,No,2025-07-28 00:00:00,27.1,97.92/361
+claude-3-7-sonnet-20250219,General model,50,No,No,No,2025-07-28 00:00:00,35.8,129.34/361
+claude-3-7-sonnet-20250219,General model,100,No,No,No,2025-07-28 00:00:00,35.6,128.40/361
+claude-4-sonnet-20250514,General model,15,No,No,No,2025-07-28 00:00:00,31.2,112.49/361
+claude-4-sonnet-20250514,General model,50,No,No,No,2025-07-28 00:00:00,43.9,158.42/361
+claude-4-sonnet-20250514,General model,100,No,No,No,2025-07-28 00:00:00,41.4,149.41/361
+doubao-1-5-thinking-vision-pro-250428,General model,15,No,No,No,2025-07-28 00:00:00,27.8,100.32/357
+doubao-1-5-thinking-vision-pro-250428,General model,100,No,No,No,2025-07-28 00:00:00,33.8,122.25/359
+doubao-1-5-thinking-vision-pro-250717,General model,15,No,No,No,2025-07-28 00:00:00,31.9,114.99/361
+doubao-1-5-thinking-vision-pro-250717,General model,100,No,No,No,2025-07-28 00:00:00,40,144.26/359
+uitars-1.5-7b,Specialized model,15,No,No,No,2025-07-28 00:00:00,25.7,92.50/359
+uitars-1.5-7b,Specialized model,15,No,No,No,2025-07-28 00:00:00,23.3,83.87/360
+uitars-1.5-7b,Specialized model,50,No,No,No,2025-07-28 00:00:00,25.1,90.04/359
+uitars-1.5-7b,Specialized model,50,No,No,No,2025-07-28 00:00:00,29.4,105.60/359
+uitars-1.5-7b,Specialized model,100,No,No,No,2025-07-28 00:00:00,25.2,90.97/358
+uitars-1.5-7b,Specialized model,100,No,No,No,2025-07-28 00:00:00,29.6,106.95/361
+uitars-72b-dpo,Specialized model,15,No,No,No,2025-07-28 00:00:00,24,86.50/359
+uitars-72b-dpo,Specialized model,50,No,No,No,2025-07-28 00:00:00,25.8,93.16/360
+uitars-72b-dpo,Specialized model,100,No,No,No,2025-07-28 00:00:00,27.1,96.90/361
+opencua-a3b,Specialized model,15,No,No,No,2025-07-28 00:00:00,16.9,60.91/361
+opencua-a3b,Specialized model,50,No,No,No,2025-07-28 00:00:00,19.9,71.94/361
+opencua-a3b,Specialized model,100,No,No,No,2025-07-28 00:00:00,17.7,64.05/361
+opencua-qwen2-7b,Specialized model,15,No,No,No,2025-07-28 00:00:00,19.9,71.95/361
+opencua-qwen2-7b,Specialized model,50,No,No,No,2025-07-28 00:00:00,20.6,73.96/359
+opencua-qwen2-7b,Specialized model,100,No,No,No,2025-07-28 00:00:00,23.1,83.01/360
+opencua-7b,Specialized model,15,No,No,No,2025-07-28 00:00:00,26.2,93.95/359
+opencua-7b,Specialized model,15,No,No,No,2025-07-28 00:00:00,23.6,86.08/360
+opencua-7b,Specialized model,15,No,No,No,2025-07-28 00:00:00,23,82.72/360
+opencua-7b,Specialized model,50,No,No,No,2025-07-28 00:00:00,28.8,104.14/361
+opencua-7b,Specialized model,50,No,No,No,2025-07-28 00:00:00,27.7,99.05/357
+opencua-7b,Specialized model,50,No,No,No,2025-07-28 00:00:00,28,100.25/358
+opencua-7b,Specialized model,100,No,No,No,2025-07-28 00:00:00,27.2,97.57/359
+opencua-7b,Specialized model,100,No,No,No,2025-07-28 00:00:00,26.1,94.08/361
+opencua-7b,Specialized model,100,No,No,No,2025-07-28 00:00:00,26.6,95.65/360
+opencua-32b,Specialized model,15,No,No,No,2025-07-28 00:00:00,28.1,100.42/357
+opencua-32b,Specialized model,15,No,No,No,2025-07-28 00:00:00,30.5,109.80/360
+opencua-32b,Specialized model,15,No,No,No,2025-07-28 00:00:00,30.4,109.34/360
+opencua-32b,Specialized model,50,No,No,No,2025-07-28 00:00:00,33.8,121.57/360
+opencua-32b,Specialized model,50,No,No,No,2025-07-28 00:00:00,33.5,120.31/359
+opencua-32b,Specialized model,50,No,No,No,2025-07-28 00:00:00,35.1,126.49/360
+opencua-32b,Specialized model,100,No,No,No,2025-07-28 00:00:00,33.8,121.83/360
+opencua-32b,Specialized model,100,No,No,No,2025-07-28 00:00:00,35.7,125.22/360
+opencua-32b,Specialized model,100,No,No,No,2025-07-28 00:00:00,34.8,127.95/358
+opencua-72b-preview,Specialized model,15,No,No,No,2025-10-01 00:00:00,39,140.89/361
+opencua-72b-preview,Specialized model,50,No,No,No,2025-10-01 00:00:00,44.9,160.7/358
+opencua-72b-preview,Specialized model,100,No,No,No,2025-10-01 00:00:00,46.1,165.89/360
+opencua-72b-preview,Specialized model,100,No,No,No,2025-10-01 00:00:00,43.8,157.40/359
+opencua-72b-preview,Specialized model,100,No,No,No,2025-10-01 00:00:00,45.1,161.73/359
+qwen2.5-vl-32b-instruct,General model,15,No,No,No,2025-07-28 00:00:00,3.04,11.01/361
+qwen2.5-vl-32b-instruct,General model,100,No,No,No,2025-07-28 00:00:00,3.88,14.00/361
+qwen2.5-vl-72b-instruct,General model,15,No,No,No,2025-07-28 00:00:00,4.43,16.00/361
+qwen2.5-vl-72b-instruct,General model,100,No,No,No,2025-07-28 00:00:00,5,18.00/361
+kimi-vl-a3b,General model,15,No,No,No,2025-07-28 00:00:00,9.7,35.00/360
+kimi-vl-a3b,General model,100,No,No,No,2025-07-28 00:00:00,10.3,36.95/360
+agent s2 w/ gemini-2.5-pro,Agentic framework,15,No,No,No,2025-07-31 00:00:00,34.64,128.81/369
+agent s2 w/ gemini-2.5-pro,Agentic framework,50,No,No,No,2025-07-28 00:00:00,45.76,168.84/369
+agent s2.5 w/ o3,Agentic framework,15,No,No,No,2025-07-31 00:00:00,39,143.85/369
+agent s2.5 w/ o3,Agentic framework,50,No,No,No,2025-07-31 00:00:00,54.2,200.02/369
+agent s2.5 w/ o3,Agentic framework,100,No,No,No,2025-07-31 00:00:00,56,206.59/369
+Jedi-7B w/ gpt-4o,Agentic framework,15,No,No,No,2025-07-28 00:00:00,26.8,96.59/360
+Jedi-7B w/ gpt-4o,Agentic framework,50,No,No,No,2025-07-28 00:00:00,27,97.19/361
+Jedi-7B w/ gpt-4o,Agentic framework,100,No,No,No,2025-07-28 00:00:00,29.3,105.80/361
+Jedi-7B w/ o3,Agentic framework,15,No,No,No,2025-07-28 00:00:00,42.4,152.95/361
+Jedi-7B w/ o3,Agentic framework,50,No,No,No,2025-07-28 00:00:00,50.6,182.34/360
+Jedi-7B w/ o3,Agentic framework,100,No,No,No,2025-07-28 00:00:00,51,184.01/361
+GTA1 w/ o3,Agentic framework,50,No,Yes,No,2025-07-28 00:00:00,48.59,175.42/361
+GTA1 w/ o3,Agentic framework,100,No,Yes,No,2025-07-28 00:00:00,53.1,191.60/361
+CoACT-1,Agentic framework,15,No,Yes,No,2025-08-04 00:00:00,39.81,143.71/361
+CoACT-1,Agentic framework,50,No,Yes,No,2025-08-04 00:00:00,56.39,203.55/361
+CoACT-1,Agentic framework,100,No,Yes,No,2025-08-04 00:00:00,59.93,216.34/361
+CoACT-1,Agentic framework,150,No,Yes,No,2025-08-04 00:00:00,60.76,219.34/361
+TianXi-Action-7B,Specialized model,50,No,No,No,2025-08-11 00:00:00,29.24,105.57/361
+TianXi-Action-7B,Specialized model,50,No,No,No,2025-08-11 00:00:00,30.38,109.37/360
+autoglm-os-9b,Specialized model,15,Yes,Yes,No,45887,46.26,166.99/361
+autoglm-os-9b,Specialized model,50,Yes,Yes,No,45887,47.26,169.65/359
+gui-owl-7b,Specialized model,15,No,No,No,45903,32.11,115.92/361
+mobile-agent-v3 w/ gui-owl-32b,Agentic framework,50,No,No,No,45903,38.91,139.70/359
+Agentic-Lybic-Maestro,Agentic framework,50,No,Yes,No,45909,57.07,205.47/360
+Agentic-Lybic-Maestro,Agentic framework,50,No,Yes,No,45947,56.73,204.22/360
+Agentic-Lybic-Maestro,Agentic framework,100,No,Yes,No,45947,61.93,222.96/360
+UI-TARS-250705,General model,100,No,No,No,45916,41.84,151.06/361
+UiPath Screen Agent w/ GPT-5,Agentic framework,50,No,No,No,45914,53.63,193.06/360
+DeepMiner-Mano-7B,Specialized model,100,No,No,No,45918,40.15,144.96/361
+aworldGUIAgent-v1,Agentic framework,50,No,Yes,No,45918,58.04,209.55/361
+autoglm-os-9b-20250925,Specialized model,15,No,Yes,No,45925,46.88,169.24/361
+autoglm-os-9b-20250925,Specialized model,50,No,Yes,No,45925,48.03,172.92/360
+GTA1 w/ GPT-5,Agentic framework,100,No,Yes,No,45933,63.41,228.92/361
+agent s3 w/ GPT-5 bBoN (N=10),Agentic framework,100,No,Yes,Yes,45934,69.9,252.35/361
+agent s3 w/ GPT-5 bBoN (N=1),Agentic framework,100,No,Yes,No,45934,63.52,229.32/361
+agent s3 w/ GPT-5 bBoN (N=1),Agentic framework,100,No,Yes,No,45934,61.71,222.79/361
+agent s3 w/ GPT-5 bBoN (N=1),Agentic framework,100,No,Yes,No,45934,61.88,223.38/361
+agent s3 w/ GPT-5 bBoN (N=1),Agentic framework,100,No,Yes,No,45934,61.78,223.03/361
+agent s3 w/ GPT-5 bBoN (N=1),Agentic framework,100,No,Yes,No,45934,65.58,236.73/361
+agent s3 w/ GPT-5 bBoN (N=1),Agentic framework,100,No,Yes,No,45934,64.38,232.40/361
+agent s3 w/ GPT-5 bBoN (N=1),Agentic framework,100,No,Yes,No,45934,61.71,222.78/361
+agent s3 w/ GPT-5 bBoN (N=1),Agentic framework,100,No,Yes,No,45934,60.67,219.03/361
+agent s3 w/ GPT-5 bBoN (N=1),Agentic framework,100,No,Yes,No,45934,61.26,221.15/361
+agent s3 w/ GPT-5 bBoN (N=1),Agentic framework,100,No,Yes,No,45934,63.52,229.29/361
+agent s3 w/ Opus 4.5 + GPT-5 bBoN (N=10),Agentic framework,100,No,Yes,Yes,46002,72.58,262.02/361
+agent s3 w/ Opus 4.5 bBoN (N=1),Agentic framework,100,No,Yes,No,46002,67.46,243.52/361
+agent s3 w/ Opus 4.5 bBoN (N=1),Agentic framework,100,No,Yes,No,46002,64.35,232.31/361
+agent s3 w/ Opus 4.5 bBoN (N=1),Agentic framework,100,No,Yes,No,46002,66.48,239.99/361
+agent s3 w/ Opus 4.5 bBoN (N=1),Agentic framework,100,No,Yes,No,46002,66.54,240.22/361
+agent s3 w/ Opus 4.5 bBoN (N=1),Agentic framework,100,No,Yes,No,46002,65.16,235.23/361
+UI-TARS-2-2509,Specialized model,100,No,No,No,45944,53.1,191.69/361
+qwen3-vl-flash-2025-10-25,General model,100,No,No,No,45953,41.57,150.07/361
+DeepMiner-Mano-72B,Specialized model,100,No,No,No,45961,53.91,194.62/361
+claude-sonnet-4-5-20250929,General model,15,No,No,No,45961,42.88,154.80/361
+claude-sonnet-4-5-20250929,General model,50,No,No,No,45961,58.08,209.68/361
+claude-sonnet-4-5-20250929,General model,100,No,No,No,45961,62.88,226.35/360
+GBOX Agent,Agentic framework,15,No,No,No,45986,64.22,230.54/359
+Seed-1.8,General model,100,No,No,No,46009,61.87,222.12/359
+UiPath Screen Agent w/ Opus 4.5,Agentic framework,100,No,No,No,46015,67.14,241.02/359
+UiPath Screen Agent w/ Opus 4.5,Agentic framework,50,No,No,No,46015,64.4,229.92/357
+EvoCUA,General model,50,No,No,No,46015,50.3,181.06/360
+OS-Symphony w/ GPT-5,Agentic framework,50,No,Yes,No,46026,65.77,236.76/360
+EvoCUA-20260105,General model,50,No,No,No,46028,56.73,204.23/360
+EvoCUA-8B-20260105,General model,50,No,No,No,46035,46.06,166.28/361
+DART-GUI-7B-0924,Specialized model,30,No,No,No,46045,40.47,146.08/361
+Kimi K2.5,General model,100,No,No,No,46053,63.3,228.65/361
+HIPPO Agent w/ Opus 4.5,Agentic framework,100,No,Yes,No,46078,74.48,266.66/358
+claude-sonnet-4-6,General model,100,No,No,No,46089,72.11,256.71/356
+GUI-Owl-1.5 32B,Specialized model,50,No,No,No,46108,55.44,197.37/356
+Kimi K2.6,General model,100,No,No,No,46132,73.06,261.58/358
+OpenAPA w/ gemini-3.1-pro,Agentic framework,100,No,Yes,No,46129,78.34,282.8/361
+Holo3-35B-A3B,Specialized model,100,No,No,No,46132,82.56,296.41/359
+Holo3-35B-A3B,Specialized model,100,No,No,No,46132,78.15,280.55/359
+VLAA-GUI w/ Opus 4.5,Agentic framework,100,No,Yes,No,46132,76.26,272.24/357
+Pointer Agent w/ Opus 4.7,Agentic framework,100,No,Yes,No,46163,83.64,301.94 / 361
+Pointer Agent w/ Sonnet 4.6,Agentic framework,100,No,Yes,No,46163,81.45,293.22 / 360
+Qwen 3.7 Plus,General model,100,No,No,No,46167,73.3,264 / 360
+MiniMax M3,General model,100,No,No,No,46181,75.19,269.18 / 358
+Coasty CUA v1,General model,100,No,Yes,No,46204,82.81,297.29 / 359
+Muse Spark 1.1,General model,100,No,No,No,46212,80.67,291.22 / 361
+Intelligence-Indeed Agent,Agentic framework,100,No,Yes,No,46228,90.19,325.59 / 361
+claude-fable-5[1m],General model,100,No,No,No,46235,85.96,307.73 / 358
+claude-opus-5[1m],General model,100,No,No,No,46235,83.39,300.2 / 360

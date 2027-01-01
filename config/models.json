@@ -112,6 +112,18 @@
       ]
     },
     {
+      "key": "gpt-6-2-astra",
+      "name": "GPT-6.2 Astra",
+      "aliases": [
+        "GPT-6.2 Astra",
+        "openai/gpt-6.2-astra"
+      ],
+      "official_result_slug": "openai-gpt-6-2-astra",
+      "openrouter_ids": [
+        "openai/gpt-6.2-astra"
+      ]
+    },
+    {
       "key": "gpt-6-3-astra",
       "name": "GPT-6.3 Astra",
       "aliases": [

@@ -1,0 +1,112 @@
+model_id,model,effort,standard_rank,standard_pct,standard_run_usd,adapter_rank,adapter_pct,adapter_run_usd
+anthropic-claude-opus-5-6-xhigh,Claude Opus 5.6,XHigh,1,86.56391177,12008.189452,1,100,7612.660688
+openai-gpt-6-3-astra-max,GPT-6.3 Astra,Max,2,82.95811178,22137.868216,4,100,12994.459952
+anthropic-claude-opus-5-6-max,Claude Opus 5.6,Max,3,81.4167799,9104.567808,2,100,7696.778788
+anthropic-claude-fable-5-2-xhigh,Claude Fable 5.2,XHigh,4,81.16735755,21948.827296,29,97.26502218,18251.683872
+anthropic-claude-opus-5-6-high,Claude Opus 5.6,High,5,80.81027452,12190.1192,13,98.68677257,7636.128124
+anthropic-claude-opus-5-6-medium,Claude Opus 5.6,Medium,6,79.31214767,12181.872632,20,97.80935925,7838.996044
+anthropic-claude-fable-5-2-high,Claude Fable 5.2,High,7,79.26322871,25173.93652,22,97.72235436,18624.910248
+anthropic-claude-opus-5-6-low,Claude Opus 5.6,Low,8,76.63845048,15108.565348,10,99.1312475,8683.9695
+openai-gpt-6-3-astra-xhigh,GPT-6.3 Astra,XHigh,9,73.40443956,32541.768128,3,100,12862.64244
+anthropic-claude-fable-5-2-medium,Claude Fable 5.2,Medium,10,73.31787376,29034.482504,31,96.78799198,21662.29024
+anthropic-claude-sonnet-5-6-xhigh,Claude Sonnet 5.6,XHigh,11,70.6972229,7231.418154,39,92.75729904,5823.275952
+openai-gpt-6-3-astra-high,GPT-6.3 Astra,High,12,70.67588595,29788.173728,6,100,13461.280624
+openai-gpt-6-2-astra-max,GPT-6.2 Astra,Max,13,70.30613807,29505.9172,8,99.80414425,12978.126408
+anthropic-claude-fable-5-2-max,Claude Fable 5.2,Max,14,65.66315458,17140.981048,37,94.90291415,17875.843416
+google-gemini-4-carbon-low,Gemini 4 Carbon,Low,15,65.1243817,7244.278346,23,97.67564591,4350.873732
+anthropic-claude-sonnet-5-6-high,Claude Sonnet 5.6,High,16,63.86837119,8174.978944,45,85.88627972,6562.189112
+google-gemini-4-carbon-medium,Gemini 4 Carbon,Medium,17,63.85513762,7179.739444,11,99.08609364,4559.504952
+anthropic-claude-sonnet-5-6-max,Claude Sonnet 5.6,Max,18,63.72504149,5448.822888,42,90.71781099,5403.651358
+openai-gpt-6-astra-max,GPT-6 Astra,Max,19,62.74753647,27045.65234,14,98.55074289,17331.95327
+openai-gpt-6-3-astra-medium,GPT-6.3 Astra,Medium,20,61.37804027,33314.235568,12,98.75231222,16232.111448
+openai-gpt-6-astra-xhigh,GPT-6 Astra,XHigh,21,59.34295409,37317.38768,15,98.44155844,18147.19112
+openai-gpt-6-2-astra-high,GPT-6.2 Astra,High,22,57.99685678,37525.414192,9,99.79754933,14019.11812
+openai-gpt-6-2-astra-xhigh,GPT-6.2 Astra,XHigh,23,56.51331666,35382.147904,5,100,13357.551688
+openai-gpt-6-2-sol-max,GPT-6.2 Sol,Max,24,54.9266891,6597.556282,18,98.20880465,4565.144572
+openai-gpt-6-astra-high,GPT-6 Astra,High,25,54.81905164,40704.72283,7,99.94571232,18816.63138
+openai-gpt-6-1-sol-max,GPT-6.1 Sol,Max,26,52.72904007,7632.480056,34,96.17739072,3816.796008
+anthropic-claude-fable-5-2-low,Claude Fable 5.2,Low,27,51.9999561,34906.927208,40,92.31126123,27377.330144
+google-gemini-4-argon-low,Gemini 4 Argon,Low,28,49.79401634,5820.531006,24,97.45917184,4770.148614
+openai-gpt-6-3-astra-low,GPT-6.3 Astra,Low,29,46.42005456,41242.703056,46,85.15044208,25992.1138
+google-gemini-4-argon-medium,Gemini 4 Argon,Medium,30,46.2656684,6179.253994,27,97.34489042,4981.202062
+openai-gpt-6-2-astra-medium,GPT-6.2 Astra,Medium,31,44.00424706,36539.140704,21,97.79171387,16853.008448
+anthropic-claude-sonnet-5-6-medium,Claude Sonnet 5.6,Medium,32,43.74930796,10423.084494,49,82.59545985,6362.139012
+openai-gpt-6-2-sol-xhigh,GPT-6.2 Sol,XHigh,33,40.12289768,8884.875094,26,97.3711846,4722.59962
+openai-gpt-6-1-sol-xhigh,GPT-6.1 Sol,XHigh,34,39.92932041,9104.425822,33,96.37493343,4360.206418
+openai-gpt-6-2-astra-low,GPT-6.2 Astra,Low,35,38.73455817,37823.536328,35,95.09489791,24571.782096
+openai-gpt-6-astra-medium,GPT-6 Astra,Medium,36,38.5875745,48090.34599,16,98.43861309,19284.776630000004
+openai-gpt-6-astra-none,GPT-6 Astra,None,37,35.17788032,49791.11317,32,96.72021832,23456.66394
+openai-gpt-6-2-sol-high,GPT-6.2 Sol,High,38,31.10676921,10491.19727,44,90.06104571,5676.206808
+anthropic-claude-opus-5-high,Claude Opus 5,High,39,30.15653839,20657.36924,,,
+openai-gpt-6-1-sol-high,GPT-6.1 Sol,High,40,26.71728484,9757.61782,36,94.9936256,5403.981038
+anthropic-claude-sonnet-5-5-xhigh,Claude Sonnet 5.5,XHigh,41,24.31040801,7394.466286,50,72.44170309,8169.902276
+openai-gpt-6-2-sol-medium,GPT-6.2 Sol,Medium,42,22.05160632,9573.919014,47,84.7598807,6999.290776
+anthropic-claude-sonnet-5-6-low,Claude Sonnet 5.6,Low,43,21.20214358,9346.004594,51,61.47042943,9657.291922
+openai-gpt-6-astra-low,GPT-6 Astra,Low,44,17.4521904,38166.4703,19,98.02838166,21297.92231
+openai-gpt-6-1-sol-medium,GPT-6.1 Sol,Medium,45,10.56876467,7369.782166,41,91.02346102,5834.913158
+google-gemini-3-8-flash-high,Gemini 3.8 Flash,High,46,10.36627922,4398.2756895,54,35.00424335,4521.7983525
+openai-gpt-6-2-sol-low,GPT-6.2 Sol,Low,47,8.16769629,7824.26502,52,54.41425542,7721.01974
+openai-gpt-5-6-sol-max,GPT-5.6 Sol,Max,48,7.77740853,25064.114815,,,
+openai-gpt-5-6-sol-xhigh,GPT-5.6 Sol,XHigh,49,6.99031708,19850.215495,,,
+google-gemini-3-8-flash-low,Gemini 3.8 Flash,Low,50,5.98956049,2669.05677675,58,15.07193541,3158.10841125
+openai-gpt-6-sol-max,GPT-6 Sol,Max,51,4.62356819,5554.493172,56,23.02805673,8721.949674
+google-gemini-3-8-flash-medium,Gemini 3.8 Flash,Medium,52,3.98780938,2727.66378825,55,24.20271806,3826.20432375
+openai-gpt-6-1-sol-low,GPT-6.1 Sol,Low,53,3.92438466,7110.559762,48,82.7870673,6622.199092
+openai-gpt-5-6-sol-high,GPT-5.6 Sol,High,54,2.14608388,15176.06685,,,
+xai-grok-4-6-xhigh,Grok 4.6,XHigh,55,2.11213099,5475.336144,,,
+xai-grok-4-7-xhigh,Grok 4.7,XHigh,56,1.81625265,2731.577506,62,7.0164869,4575.921274
+openai-gpt-6-sol-xhigh,GPT-6 Sol,XHigh,57,1.79762696,5105.623836,60,9.45333406,6906.642396
+xai-grok-4-7-high,Grok 4.7,High,58,1.73322029,3741.649478,59,10.04798164,4773.782536
+xai-grok-4-7-medium,Grok 4.7,Medium,59,1.70566438,3795.49477,61,8.37363709,5059.930398
+anthropic-opus-4-8-high,Claude Opus 4.8,High,60,1.52,10000,,,
+deepseek-v4-1-flash-1214-max,DeepSeek V4.1 Flash 1214,Max,61,1.22740098,902.694343,57,16.11517222,1230.3796145
+anthropic-claude-sonnet-5-5-high,Claude Sonnet 5.5,High,62,1.20307652,5487.227968,53,35.47664602,10244.13243
+openai-gpt-5-6-sol-medium,GPT-5.6 Sol,Medium,63,1.06617747,12971.169665,,,
+openai-gpt-6-sol-high,GPT-6 Sol,High,64,0.89943899,5072.447082,63,5.85566376,5908.428836
+deepseek-v4-1-flash-max,DeepSeek V4.1 Flash,Max,65,0.85166467,1164.9106122,70,2.68439163,1309.4644137
+openai-gpt-5-6-terra-max,GPT-5.6 Terra,Max,66,0.80004073,7918.3147575,,,
+openai-gpt-5-6-terra-xhigh,GPT-5.6 Terra,XHigh,67,0.64983603,6804.0417725,,,
+anthropic-opus-4-6-max-effort,Claude Opus 4.6,Max,68,0.51,8866.2,,,
+openai-gpt-5-6-terra-high,GPT-5.6 Terra,High,69,0.48639057,5881.3865325,,,
+deepseek-v4-1-flash-high,DeepSeek V4.1 Flash,High,70,0.4846665,1005.7964823,68,3.1518487,1021.5134985
+anthropic-claude-haiku-5-5-max,Claude Haiku 5.5,Max,71,0.45137119,388.1060053,69,2.81936577,437.1406743
+openai-gpt-5-5-2026-04-23-high,GPT-5.5,High,72,0.43182064,10000,,,
+google-gemini-3-1-pro-preview,Gemini 3.1 Pro (Preview),—,73,0.42,2213.53,,,
+openai-gpt-6-sol-medium,GPT-6 Sol,Medium,74,0.41861231,4863.795116,65,4.93024605,5889.174868
+anthropic-claude-sonnet-5-5-low,Claude Sonnet 5.5,Low,75,0.4047513,4756.680228,75,0.62445677,4796.883118
+anthropic-claude-sonnet-5-5-medium,Claude Sonnet 5.5,Medium,76,0.39610833,4839.68249,66,4.88755491,5250.163516
+deepseek-v4-1-flash-low,DeepSeek V4.1 Flash,Low,77,0.34514247,820.6333452,67,3.2643868,878.0226015
+deepseek-v4-1-flash-none,DeepSeek V4.1 Flash,None,78,0.34316945,734.7252066,78,0.48309353,648.4115616
+openai-gpt-5-6-sol-low,GPT-5.6 Sol,Low,79,0.32849546,12805.599455,,,
+xai-grok-4-5-medium,Grok 4.5,Medium,80,0.32158661,8525.307572,,,
+xai-grok-4-5-high,Grok 4.5,High,81,0.3002071,6892.87,,,
+thinky-inkling-2-small-xhigh,Inkling 2 Small,XHigh,82,0.29737016,857.9235358,71,2.5531321,703.9424885
+openai-gpt-6-sol-none,GPT-6 Sol,None,83,0.28377424,4655.549962,73,1.20591643,4233.770312
+xai-grok-4-5-low,Grok 4.5,Low,84,0.2618883,8747.541894,,,
+xai-grok-4-7-low,Grok 4.7,Low,85,0.24696282,4814.88162,74,0.7739582,5753.573154
+deepseek-v4-1-flash-1017-max,DeepSeek V4.1 Flash 1017,Max,86,0.21958292,1003.869633,64,5.80827101,1179.1379751
+gpt-5-4-high,GPT-5.4,High,87,0.21,5187.41,,,
+openai-gpt-6-luna-medium,GPT-6 Luna,Medium,88,0.19415285,241.2797313,81,0.31612009,213.7199594
+openai-gpt-5-6-luna-max,GPT-5.6 Luna,Max,89,0.18070873,3189.415171,,,
+openai-gpt-6-luna-high,GPT-6 Luna,High,90,0.18024217,255.9792891,80,0.37847732,223.8952866
+anthropic-opus-4-7-high,Claude Opus 4.7,High,91,0.18010126,10000,,,
+openai-gpt-5-6-luna-medium,GPT-5.6 Luna,Medium,92,0.17316017,2379.133944,,,
+openai-gpt-5-6-luna-low,GPT-5.6 Luna,Low,93,0.17093589,2307.492141,,,
+openai-gpt-6-luna-xhigh,GPT-6 Luna,XHigh,94,0.16413334,262.6844075,77,0.50728863,223.1720005
+meta-muse-spark-open-xhigh,Muse Spark Open,XHigh,95,0.13621974,3908.42107525,79,0.41798235,2995.96480425
+openai-gpt-6-sol-low,GPT-6 Sol,Low,96,0.12649234,4752.004208,72,1.76191543,4745.286212
+inception-mercury-3-preview-high,Mercury 3 Preview,High,97,0.10965616,332.57656475,83,0.16629844,299.174967
+openai-gpt-6-luna-max,GPT-6 Luna,Max,98,0.10360998,262.2377791,76,0.58683869,237.1428722
+openai-gpt-5-6-luna-high,GPT-5.6 Luna,High,99,0.10083429,2482.436957,,,
+xai-grok-4-20-beta-0309-reasoning,Grok 4.20 (Beta Reasoning),—,100,0.08658009,3775,,,
+openai-gpt-5-6-terra-medium,GPT-5.6 Terra,Medium,101,0.08182566,5895.3054625,,,
+openai-gpt-6-luna-low,GPT-6 Luna,Low,102,0.03291206,228.8330075,82,0.23748076,214.2910901
+openai-gpt-6-luna-none,GPT-6 Luna,None,103,0.02791946,229.771042,84,0.04644044,205.0317159
+openai-gpt-5-6-luna-xhigh,GPT-5.6 Luna,XHigh,104,0.02202004,2801.589938,,,
+openai-gpt-5-6-terra-low,GPT-5.6 Terra,Low,105,0.01385281,5068.4817075,,,
+google-gemini-4-neon-xhigh,Gemini 4 Neon,XHigh,,,,17,98.32698075,7189.121817
+google-gemini-4-neon-high,Gemini 4 Neon,High,,,,25,97.40739622,7015.742895
+google-gemini-4-argon-high,Gemini 4 Argon,High,,,,28,97.30432689,4625.84128
+google-gemini-4-carbon-high,Gemini 4 Carbon,High,,,,30,96.85343478,4350.030428
+google-gemini-4-neon-medium,Gemini 4 Neon,Medium,,,,38,94.31370744,9170.439417
+google-gemini-4-neon-low,Gemini 4 Neon,Low,,,,43,90.06292968,10183.949499

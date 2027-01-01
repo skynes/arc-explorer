@@ -1,0 +1,4 @@
+rank,ram_class_gb,device,model,runtime,backend,quant,prefill_tps,decode_tps,source
+1,6,Android Snapdragon 695,gemma-2-2b-it,llama.cpp,cpu,Q4_K_M,30.16,6.89,local_sd695_2026-12-29.csv
+2,6,Android Snapdragon 695,qwen2.5-3b-instruct,llama.cpp,cpu,Q4_K_M,17.51,5.35,local_sd695_2026-12-29.csv
+3,6,Android Snapdragon 695,phi-3-mini-4k-instruct,llama.cpp,cpu,Q4_K_M,17.38,4.90,local_sd695_2026-12-29.csv

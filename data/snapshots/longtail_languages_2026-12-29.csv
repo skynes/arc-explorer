@@ -1,0 +1,144 @@
+language,tasks,model,effort,pass1_pct
+Clojure,13,Opus 5.5,high,82.1
+Clojure,13,GPT 6.1 Sol,high,82.1
+Clojure,13,Kimi K3.1 Pro,max,64.1
+Clojure,13,GPT 5.6 Sol,high,51.3
+Clojure,13,DeepSeek V4.1 Flash 1017,max,82.1
+Clojure,13,Kimi K3,max,64.1
+Clojure,13,GPT 5.6 Luna,xhigh,46.2
+Clojure,13,DeepSeek V4 Flash,high,41.0
+Clojure,13,GLM-5.3-Flash,max,30.8
+Clojure,13,Qwen 3.8 27B,xhigh,38.5
+Clojure,13,Qwen 3.6 27B,thinking,10.3
+Dart,14,Opus 5.5,high,78.6
+Dart,14,GPT 6.1 Sol,high,76.2
+Dart,14,Kimi K3.1 Pro,max,90.5
+Dart,14,GPT 5.6 Sol,high,88.1
+Dart,14,DeepSeek V4.1 Flash 1017,max,73.8
+Dart,14,Kimi K3,max,83.3
+Dart,14,GPT 5.6 Luna,xhigh,85.7
+Dart,14,DeepSeek V4 Flash,high,69.0
+Dart,14,GLM-5.3-Flash,max,47.6
+Dart,14,Qwen 3.8 27B,xhigh,45.2
+Dart,14,Qwen 3.6 27B,thinking,14.3
+Elixir,23,Opus 5.5,high,75.4
+Elixir,23,GPT 6.1 Sol,high,81.2
+Elixir,23,Kimi K3.1 Pro,max,76.8
+Elixir,23,GPT 5.6 Sol,high,72.5
+Elixir,23,DeepSeek V4.1 Flash 1017,max,69.6
+Elixir,23,Kimi K3,max,66.7
+Elixir,23,GPT 5.6 Luna,xhigh,65.2
+Elixir,23,DeepSeek V4 Flash,high,34.8
+Elixir,23,GLM-5.3-Flash,max,31.9
+Elixir,23,Qwen 3.8 27B,xhigh,30.4
+Elixir,23,Qwen 3.6 27B,thinking,8.7
+Erlang,12,Opus 5.5,high,100.0
+Erlang,12,GPT 6.1 Sol,high,100.0
+Erlang,12,Kimi K3.1 Pro,max,80.6
+Erlang,12,GPT 5.6 Sol,high,86.1
+Erlang,12,DeepSeek V4.1 Flash 1017,max,83.3
+Erlang,12,Kimi K3,max,86.1
+Erlang,12,GPT 5.6 Luna,xhigh,83.3
+Erlang,12,DeepSeek V4 Flash,high,75.0
+Erlang,12,GLM-5.3-Flash,max,50.0
+Erlang,12,Qwen 3.8 27B,xhigh,58.3
+Erlang,12,Qwen 3.6 27B,thinking,25.0
+F#,16,Opus 5.5,high,66.7
+F#,16,GPT 6.1 Sol,high,72.9
+F#,16,Kimi K3.1 Pro,max,68.8
+F#,16,GPT 5.6 Sol,high,81.2
+F#,16,DeepSeek V4.1 Flash 1017,max,64.6
+F#,16,Kimi K3,max,52.1
+F#,16,GPT 5.6 Luna,xhigh,68.8
+F#,16,DeepSeek V4 Flash,high,39.6
+F#,16,GLM-5.3-Flash,max,39.6
+F#,16,Qwen 3.8 27B,xhigh,25.0
+F#,16,Qwen 3.6 27B,thinking,6.2
+Haskell,14,Opus 5.5,high,92.9
+Haskell,14,GPT 6.1 Sol,high,95.2
+Haskell,14,Kimi K3.1 Pro,max,95.2
+Haskell,14,GPT 5.6 Sol,high,83.3
+Haskell,14,DeepSeek V4.1 Flash 1017,max,85.7
+Haskell,14,Kimi K3,max,83.3
+Haskell,14,GPT 5.6 Luna,xhigh,83.3
+Haskell,14,DeepSeek V4 Flash,high,78.6
+Haskell,14,GLM-5.3-Flash,max,66.7
+Haskell,14,Qwen 3.8 27B,xhigh,52.4
+Haskell,14,Qwen 3.6 27B,thinking,26.2
+Julia,27,Opus 5.5,high,86.4
+Julia,27,GPT 6.1 Sol,high,93.8
+Julia,27,Kimi K3.1 Pro,max,80.2
+Julia,27,GPT 5.6 Sol,high,85.2
+Julia,27,DeepSeek V4.1 Flash 1017,max,79.0
+Julia,27,Kimi K3,max,79.0
+Julia,27,GPT 5.6 Luna,xhigh,77.8
+Julia,27,DeepSeek V4 Flash,high,58.0
+Julia,27,GLM-5.3-Flash,max,59.3
+Julia,27,Qwen 3.8 27B,xhigh,38.3
+Julia,27,Qwen 3.6 27B,thinking,16.0
+Kotlin,12,Opus 5.5,high,77.8
+Kotlin,12,GPT 6.1 Sol,high,69.4
+Kotlin,12,Kimi K3.1 Pro,max,72.2
+Kotlin,12,GPT 5.6 Sol,high,72.2
+Kotlin,12,DeepSeek V4.1 Flash 1017,max,66.7
+Kotlin,12,Kimi K3,max,75.0
+Kotlin,12,GPT 5.6 Luna,xhigh,61.1
+Kotlin,12,DeepSeek V4 Flash,high,66.7
+Kotlin,12,GLM-5.3-Flash,max,58.3
+Kotlin,12,Qwen 3.8 27B,xhigh,47.2
+Kotlin,12,Qwen 3.6 27B,thinking,22.2
+Lua,13,Opus 5.5,high,89.7
+Lua,13,GPT 6.1 Sol,high,89.7
+Lua,13,Kimi K3.1 Pro,max,84.6
+Lua,13,GPT 5.6 Sol,high,89.7
+Lua,13,DeepSeek V4.1 Flash 1017,max,92.3
+Lua,13,Kimi K3,max,74.4
+Lua,13,GPT 5.6 Luna,xhigh,74.4
+Lua,13,DeepSeek V4 Flash,high,66.7
+Lua,13,GLM-5.3-Flash,max,59.0
+Lua,13,Qwen 3.8 27B,xhigh,51.3
+Lua,13,Qwen 3.6 27B,thinking,17.9
+OCaml,13,Opus 5.5,high,84.6
+OCaml,13,GPT 6.1 Sol,high,76.9
+OCaml,13,Kimi K3.1 Pro,max,69.2
+OCaml,13,GPT 5.6 Sol,high,64.1
+OCaml,13,DeepSeek V4.1 Flash 1017,max,71.8
+OCaml,13,Kimi K3,max,61.5
+OCaml,13,GPT 5.6 Luna,xhigh,76.9
+OCaml,13,DeepSeek V4 Flash,high,53.8
+OCaml,13,GLM-5.3-Flash,max,43.6
+OCaml,13,Qwen 3.8 27B,xhigh,28.2
+OCaml,13,Qwen 3.6 27B,thinking,5.1
+R,14,Opus 5.5,high,78.6
+R,14,GPT 6.1 Sol,high,78.6
+R,14,Kimi K3.1 Pro,max,76.2
+R,14,GPT 5.6 Sol,high,76.2
+R,14,DeepSeek V4.1 Flash 1017,max,76.2
+R,14,Kimi K3,max,81.0
+R,14,GPT 5.6 Luna,xhigh,69.0
+R,14,DeepSeek V4 Flash,high,69.0
+R,14,GLM-5.3-Flash,max,57.1
+R,14,Qwen 3.8 27B,xhigh,69.0
+R,14,Qwen 3.6 27B,thinking,42.9
+Scala,18,Opus 5.5,high,87.0
+Scala,18,GPT 6.1 Sol,high,72.2
+Scala,18,Kimi K3.1 Pro,max,74.1
+Scala,18,GPT 5.6 Sol,high,66.7
+Scala,18,DeepSeek V4.1 Flash 1017,max,77.8
+Scala,18,Kimi K3,max,77.8
+Scala,18,GPT 5.6 Luna,xhigh,70.4
+Scala,18,DeepSeek V4 Flash,high,50.0
+Scala,18,GLM-5.3-Flash,max,37.0
+Scala,18,Qwen 3.8 27B,xhigh,44.4
+Scala,18,Qwen 3.6 27B,thinking,14.8
+Swift,13,Opus 5.5,high,69.2
+Swift,13,GPT 6.1 Sol,high,69.2
+Swift,13,Kimi K3.1 Pro,max,69.2
+Swift,13,GPT 5.6 Sol,high,69.2
+Swift,13,DeepSeek V4.1 Flash 1017,max,66.7
+Swift,13,Kimi K3,max,51.3
+Swift,13,GPT 5.6 Luna,xhigh,69.2
+Swift,13,DeepSeek V4 Flash,high,56.4
+Swift,13,GLM-5.3-Flash,max,53.8
+Swift,13,Qwen 3.8 27B,xhigh,46.2
+Swift,13,Qwen 3.6 27B,thinking,12.8

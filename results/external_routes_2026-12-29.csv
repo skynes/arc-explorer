@@ -1,0 +1,11 @@
+track,role,model,effort,livebench_model_only,vals_model_only_pct,vals_effort_pct,vals_scope,vending_business_usd,hle_closed_pct,hle_tools_pct,aa_variant,aa_index,aa_usd_per_task
+reasoning,economy,DeepSeek V4 Flash 0731,max,,,,,,,,,,
+reasoning,default-efficient,DeepSeek V4.1 Flash 1214,low,70.24444,61.46,,,,,,Low,35.371,0.7710724697705109
+reasoning,default,DeepSeek V4.1 Flash 1214,high,70.24444,61.46,,,,,,High,37.434,1.1384999229271155
+reasoning,thinking-efficient,GPT-6.1 Sol,high,,62.55,,,,53.2,69.1,,,
+reasoning,thinking,GPT-6.1 Sol,max,,62.55,,,,61.3,,,,
+reasoning,frontier,GPT-6.2 Astra,xhigh,,66.91,67.3,subset,,,,,,
+agents,agent-efficient,GPT-6.1 Sol,high,,62.55,,,,53.2,69.1,,,
+agents,agent,GPT-6.1 Sol,max,,62.55,,,,61.3,,,,
+agents,agent-advanced,Claude Opus 5.6,low,87.36111,70.03,69.381,full,,,,"Low, Default Fallback",58.707,1.4431539012653907
+agents,agent-frontier,Claude Opus 5.6,xhigh,87.36111,70.03,,,,,,"Xhigh, Default Fallback",62.057,3.4765093825899216

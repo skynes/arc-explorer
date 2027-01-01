@@ -1,0 +1,228 @@
+section,name,urls,description,line,local_evidence,url_status
+1. ARC-AGI и близкое абстрактное reasoning,ARC Prize Leaderboard,https://arcprize.org/leaderboard,"результаты ARC-AGI-1, ARC-AGI-2 и ARC-AGI-3; accuracy и, для агентного режима, cost-per-task.",29,snapshot:arc_2026_leaderboard,provided_unverified
+1. ARC-AGI и близкое абстрактное reasoning,ARC-AGI-2 paper,https://arxiv.org/abs/2505.11831,описывает методологию и дизайн ARC-AGI-2.,35,,provided_unverified
+1. ARC-AGI и близкое абстрактное reasoning,ARC-AGI-3 Technical Report,https://arcprize.org/media/ARC_AGI_3_Technical_Report.pdf,"интерактивное reasoning в среде с действиями, обратной связью и долгим горизонтом.",40,,provided_unverified
+1. ARC-AGI и близкое абстрактное reasoning,fchollet/ARC-AGI,https://github.com/fchollet/ARC-AGI,оригинальный корпус и основная ARC-экосистема François Chollet.,47,,provided_unverified
+1. ARC-AGI и близкое абстрактное reasoning,arcprize/ARC-AGI-2,https://github.com/arcprize/ARC-AGI-2,задачи и материалы ARC-AGI-2.,52,,provided_unverified
+1. ARC-AGI и близкое абстрактное reasoning,arcprize/arc-agi-benchmarking,https://github.com/arcprize/arc-agi-benchmarking,официальный multiprovider harness ARC Prize.,57,,provided_unverified
+1. ARC-AGI и близкое абстрактное reasoning,arcprize/ARC-AGI-3-Agents,https://github.com/arcprize/ARC-AGI-3-Agents,агенты и примеры для ARC-AGI-3.,63,,provided_unverified
+1. ARC-AGI и близкое абстрактное reasoning,arcprize/arc-agi-3-benchmarking,https://github.com/arcprize/arc-agi-3-benchmarking,инструменты оценки ARC-AGI-3.,68,,provided_unverified
+1. ARC-AGI и близкое абстрактное reasoning,arcprize/ARC-AGI-Community-Leaderboard,https://github.com/arcprize/ARC-AGI-Community-Leaderboard,curated showcase методов и harness’ов сообщества.,72,related:arc_2026_community,provided_unverified
+1. ARC-AGI и близкое абстрактное reasoning,arcprize/ARC-AGI,,инструментарий вокруг ARC.,78,,missing
+1. ARC-AGI и близкое абстрактное reasoning,pathwaycom/arc-task-gen,https://github.com/pathwaycom/arc-task-gen,генератор новых ARC-AGI-1-подобных задач с distribution matching.,82,,provided_unverified
+1. ARC-AGI и близкое абстрактное reasoning,Tufalabs/duck-harness,https://github.com/Tufalabs/duck-harness,"harness, отмеченный как победивший в ARC-AGI-3 Milestone 1.",88,,provided_unverified
+1. ARC-AGI и близкое абстрактное reasoning,ryanbbrown/Retrodict,https://github.com/ryanbbrown/Retrodict,frontier agent для ARC-AGI-3.,92,,provided_unverified
+1. ARC-AGI и близкое абстрактное reasoning,theredbluepill/arc-interactive,https://github.com/theredbluepill/arc-interactive,community game environments для ARC-AGI-3.,97,,provided_unverified
+1. ARC-AGI и близкое абстрактное reasoning,unifyai/continual-arc,https://github.com/unifyai/continual-arc,continual-learning benchmark на всех трёх версиях ARC.,101,,provided_unverified
+1. ARC-AGI и близкое абстрактное reasoning,poetiq-ai/poetiq-arc-agi-solver,https://github.com/poetiq-ai/poetiq-arc-agi-solver,воспроизведение рекордной заявки на ARC-AGI.,105,,provided_unverified
+1. ARC-AGI и близкое абстрактное reasoning,mvakde/mdlARC,https://github.com/mvakde/mdlARC,исследование sample efficiency через ARC-AGI.,110,,provided_unverified
+1. ARC-AGI и близкое абстрактное reasoning,symbolica-ai/arcgentica,https://github.com/symbolica-ai/arcgentica,solver ARC-AGI на Agentica.,114,,provided_unverified
+1. ARC-AGI и близкое абстрактное reasoning,epang080516/arc_agi,https://github.com/epang080516/arc_agi,SoTA-подход к ARC-AGI-2.,118,,provided_unverified
+1. ARC-AGI и близкое абстрактное reasoning,1ytic/NVARC,https://github.com/1ytic/NVARC,solver для ARC-AGI-2.,122,,provided_unverified
+1. ARC-AGI и близкое абстрактное reasoning,confluence-labs/arc-agi-2,https://github.com/confluence-labs/arc-agi-2,solver ARC-AGI-2.,126,,provided_unverified
+1. ARC-AGI и близкое абстрактное reasoning,pbshgthm/arc-skill,https://github.com/pbshgthm/arc-skill,agent skill для ARC-AGI-3.,130,,provided_unverified
+1. ARC-AGI и близкое абстрактное reasoning,NIMI-research/Tycho,https://github.com/NIMI-research/Tycho,solver ARC-AGI-3 с rendered Moore machines.,134,,provided_unverified
+1. ARC-AGI и близкое абстрактное reasoning,ARC Explainer,https://github.com/82deutschmark/arc-explainer,"аналитика ARC, model comparison и API/reference-материалы.",138,,provided_unverified
+"2. Reasoning, скрытые правила и common sense",MysteryMechanism / Mystery Game Puzzles,https://benchleader.com,обнаружение скрытого механизма или правила в новой задаче.,146,subset:mysterymechanism,provided_unverified
+"2. Reasoning, скрытые правила и common sense",SimpleBench,https://simple-bench.com,"common-sense задачи, на которых модели могут заметно отставать от человека.",152,subset:simplebench_mcq,provided_unverified
+"2. Reasoning, скрытые правила и common sense",EBR-bench,,reference-free evaluation.,156,,missing
+"2. Reasoning, скрытые правила и common sense",CritPt,,физику на research/frontier уровне.,160,,missing
+"2. Reasoning, скрытые правила и common sense",BullshitBench v2,https://www.redwoodresearch.org,способность не поддерживать уверенную бессмыслицу.,164,,provided_unverified
+"2. Reasoning, скрытые правила и common sense",Kagi LLM Benchmark,,"независимый набор, включая вопросы приватности.",168,,missing
+"3. Игровые, интерактивные и multi-agent среды",BALROG,https://balrogai.com/,"exploration, planning, memory и long-horizon в BabyAI, Crafter, TextWorld, BabaIsAI, MiniHack и NetHack.",176,snapshot:balrog,provided_unverified
+"3. Игровые, интерактивные и multi-agent среды",GameWorld,https://gameworld-project.github.io/,"успех по состоянию игры: score, location, lives, checkpoints.",181,,provided_unverified
+"3. Игровые, интерактивные и multi-agent среды",AgentBench,https://github.com/THUDM/AgentBench,"LLM как агент в восьми средах: OS, базы данных, knowledge graphs, web, игры и бытовые задачи.",186,,provided_unverified
+"3. Игровые, интерактивные и multi-agent среды",MultiAgentBench / MARBLE,https://aclanthology.org/2025.acl-long.421.pdf,"кооперацию и конкуренцию агентов, topology, planning и social reasoning.",190,,provided_unverified
+"3. Игровые, интерактивные и multi-agent среды",SOTOPIA,https://github.com/sotopia-lab/sotopia,"открытое социальное взаимодействие, trust, secrecy и социальные цели.",195,,provided_unverified
+"3. Игровые, интерактивные и multi-agent среды",Melting Pot,https://github.com/google-deepmind/meltingpot,partner generalization и cooperation в mixed-motive средах.,199,,provided_unverified
+"3. Игровые, интерактивные и multi-agent среды",MAgent2,https://github.com/Farama-Foundation/MAgent2,multi-agent reinforcement learning в large-population grid-worlds.,203,,provided_unverified
+"3. Игровые, интерактивные и multi-agent среды",Vending-Bench Arena,https://agentstudies.org/studies/multi-agent-benchmarks/,многомодельную конкуренцию и долгую симуляцию бизнеса.,207,,provided_unverified
+"3. Игровые, интерактивные и multi-agent среды",Kaggle Game Arena,https://www.kaggle.com/benchmarks/kaggle/game-arena,"head-to-head турниры в Chess, Go, Four-in-a-Row и Word Association.",211,,provided_unverified
+"3. Игровые, интерактивные и multi-agent среды",LLM Chess Elo,,шахматную силу моделей через Elo.,217,,missing
+"3. Игровые, интерактивные и multi-agent среды",PokerBench / Diplomacy / Werewolf,,"social reasoning, deduction, стратегия и теория оппонента.",222,,missing
+"3. Игровые, интерактивные и multi-agent среды",Konwinski Prize,https://www.kaggle.com/,coding agents на приватном наборе задач.,226,,provided_unverified
+"4. Browser, desktop, mobile и computer-use",BrowserGym,https://browsergym.readthedocs.io/latest/,"фреймворк browser agents с MiniWob++, WebArena, WorkArena и расширениями.",235,,provided_unverified
+"4. Browser, desktop, mobile и computer-use",WebArena,https://github.com/web-arena-x/webarena,812 long-horizon задач на реалистичных сайтах.,239,subset:webarena,provided_unverified
+"4. Browser, desktop, mobile и computer-use",VisualWebArena,,мультимодальные browser tasks.,244,snapshot:visualwebarena,missing
+"4. Browser, desktop, mobile и computer-use",OSWorld,https://os-world.github.io/,"действия на desktop: файлы, браузер, офисные и другие приложения, cross-app workflows.",248,related:osworld_v2,provided_unverified
+"4. Browser, desktop, mobile и computer-use",OSWorld-Verified,https://xlang.ai/blog/osworld-verified,более контролируемый вариант OSWorld с проверкой траекторий.,252,snapshot:osworld_verified,provided_unverified
+"4. Browser, desktop, mobile и computer-use",GAIA,https://huggingface.co/spaces/gaia-benchmark/leaderboard,"многошаговые вопросы с browsing, файлами, tools и multimodality.",256,subset:gaia_visible,provided_unverified
+"4. Browser, desktop, mobile и computer-use",BrowseComp,https://openai.com/index/browsecomp/,сложный web research и поиск труднодоступной информации.,260,,provided_unverified
+"4. Browser, desktop, mobile и computer-use",BrowseComp-Plus,https://github.com/razor-ai/browsecomp-plus,расширение BrowseComp для раздельного анализа retrieval и reasoning.,264,subset:browsecomp_plus,provided_unverified
+"4. Browser, desktop, mobile и computer-use",τ-bench / τ²-bench / τ³-bench,https://github.com/sierra-research/tau2-bench https://www.taubench.com/,"tool-agent-user взаимодействие, multi-turn API calls, policy following и бизнес-сценарии.",268,subset:tau2_core,provided_unverified
+"4. Browser, desktop, mobile и computer-use",TheAgentCompany,https://papers.nips.cc/paper_files/paper/2025/file/0d744742f6fac4d1134c019b7cef3c8a-Paper-Datasets_and_Benchmarks_Track.pdf,работу агента в виртуальной software company.,273,snapshot:the_agent_company,provided_unverified
+"4. Browser, desktop, mobile и computer-use",LMArena Agent,https://arena.ai/leaderboard/agent,human preference в реальных агентных сессиях с tools.,278,subset:arena_agent,provided_unverified
+"4. Browser, desktop, mobile и computer-use",WindowsAgentArena,,около 154 Windows multi-app задач с containerized OS-state graders.,283,,missing
+"4. Browser, desktop, mobile и computer-use",AndroidWorld,,динамические задачи в 20 Android-приложениях в реальном эмуляторе.,287,snapshot:androidworld,missing
+"4. Browser, desktop, mobile и computer-use",WorkArena,,"enterprise SaaS forms, tickets и knowledge-base workflows в ServiceNow.",291,,missing
+"5. Tool use, function calling и MCP",BFCL v3/v4 / Berkeley Function Calling Leaderboard,https://gorilla.cs.berkeley.edu/leaderboard,"function calling, multi-turn, web-search, memory, format compliance и agentic tool use.",299,subset:bfcl_v4,provided_unverified
+"5. Tool use, function calling и MCP",MCP-Atlas / MCP-Universe,,"использование реальных MCP-серверов, 200+ инструментов и distractors.",304,,missing
+"5. Tool use, function calling и MCP",AppWorld,,"9 симулированных приложений, сотни API и multi-assertion database checks.",309,,missing
+"5. Tool use, function calling и MCP",MCP-Bench,,цепочки вызовов Model Context Protocol.,313,,missing
+6. Coding и software engineering,SWE-bench,https://www.swebench.com/,реальные GitHub issues → patch → тесты.,321,,provided_unverified
+6. Coding и software engineering,SWE-bench Pro,https://scale.com/leaderboard,software engineering на большем и более защищённом наборе.,327,,provided_unverified
+6. Coding и software engineering,SWE-rebench,https://swe-rebench.com/,динамический decontaminated SWE evaluation.,332,subset:swe_rebench,provided_unverified
+6. Coding и software engineering,SWE-Lancer,,реальные freelance coding tasks и экономическую ценность результата в долларах.,336,,missing
+6. Coding и software engineering,Terminal-Bench 2.0,,"реальный Linux CLI: команды, сборка, отладка, зависимости и ops.",340,other_version:terminal_bench_4_1,missing
+6. Coding и software engineering,GameDevBench,https://github.com/waynchi/gamedevbench,создание и модификацию игр в game engine.,344,,provided_unverified
+6. Coding и software engineering,ProgramBench,,создание кодовых артефактов с нуля.,348,,missing
+6. Coding и software engineering,LiveCodeBench,https://livecodebench.github.io,contamination-resistant code generation на свежих задачах.,352,,provided_unverified
+6. Coding и software engineering,CodeElo,,Codeforces-подобную соревновательную силу через Elo.,356,,missing
+6. Coding и software engineering,Aider Polyglot,https://aider.chat,edit-format и способность модели вносить изменения в кодовую базу.,360,,provided_unverified
+6. Coding и software engineering,ClawBench,https://github.com/TIGER-AI-Lab/ClawBench,browser agents на повседневных задачах.,364,,provided_unverified
+6. Coding и software engineering,ClawGUI,https://github.com/ZJU-REAL/ClawGUI,"GUI agents, RL training и стандартные benchmark suites.",368,,provided_unverified
+"7. Память, long-horizon и knowledge work",LongMemEval / LongMemEval V2,https://github.com/xiaowu0162/LongMemEval-V2/,пять способностей долгосрочной памяти.,376,subset:longmemeval_v2,provided_unverified
+"7. Память, long-horizon и knowledge work",LoCoMo,https://github.com/snap-research/locomo,очень длинные диалоги и recall across conversation.,381,,provided_unverified
+"7. Память, long-horizon и knowledge work",BEAM,https://github.com/mohammadtavakoli78/BEAM,память на контекстах от 128K до 10M токенов.,385,,provided_unverified
+"7. Память, long-horizon и knowledge work",Agents’ Last Exam v1.1,https://snorkel.ai/leaderboard/agents-last-exam/,"122 задачи long-horizon, pass-rate, runtime и tokens.",389,,provided_unverified
+"7. Память, long-horizon и knowledge work",GDPval,https://evals.openai.com/gdpval/leaderboard,экономически значимый knowledge work.,393,,provided_unverified
+"7. Память, long-horizon и knowledge work",METR Time Horizons,https://metr.org/time-horizons/,"длительность задач, которые агент выполняет с заданной вероятностью по сравнению с человеком.",397,snapshot:metr_1_1,provided_unverified
+"7. Память, long-horizon и knowledge work",Vending-Bench 1/2,https://agentstudies.org/studies/multi-agent-benchmarks/,"долгую симуляцию бизнеса, net worth и drift.",402,other_version:vending_bench_3,provided_unverified
+"8. Factuality, hallucination, robustness и instruction following",FACTS Benchmark Suite,https://deepmind.google/blog/facts-grounding-a-new-benchmark-for-evaluating-the-factuality-of-large-language-models/,"grounding, multimodal factuality, parametric knowledge и search-based factuality.",410,,provided_unverified
+"8. Factuality, hallucination, robustness и instruction following",SimpleQA,https://openai.com/index/introducing-simpleqa/,"4 326 коротких fact questions, accuracy, abstention и calibration.",414,,provided_unverified
+"8. Factuality, hallucination, robustness и instruction following",Vectara Hallucination Leaderboard,https://github.com/vectara/hallucination-leaderboard,HHEM-based hallucination при суммаризации.,418,,provided_unverified
+"8. Factuality, hallucination, robustness и instruction following",JailbreakBench,https://jailbreakbench.github.io/,attack success rate и качество защит на определённых threat models.,423,,provided_unverified
+"8. Factuality, hallucination, robustness и instruction following",HarmBench,https://www.harmbench.org/,red-team атаки и defenses.,427,,provided_unverified
+"8. Factuality, hallucination, robustness и instruction following",IFEval,,проверяемое следование инструкциям.,431,,missing
+"8. Factuality, hallucination, robustness и instruction following",IFBench,,generalization в instruction following.,435,,missing
+"8. Factuality, hallucination, robustness и instruction following",Collie / InFoBench,,"ограничения, constraints и instruction-following.",440,,missing
+"8. Factuality, hallucination, robustness и instruction following",BullshitBench v2,https://www.redwoodresearch.org,"устойчивость к уверенной, но бессмысленной аргументации.",444,,provided_unverified
+"9. Safety, control и security",AILuminate v1.1,https://mlcommons.org/ailuminate/,risk-hazard safety evaluation.,452,,provided_unverified
+"9. Safety, control и security",Phare,https://phare.giskard.ai/,multilingual safety.,456,,provided_unverified
+"9. Safety, control и security",AgentHarm,https://inspect.aisi.org.uk/,многошаговые вредные agent tasks и refusal rate.,460,,provided_unverified
+"9. Safety, control и security",AgentDojo,,indirect prompt injection в динамических tool-workspaces; utility versus attack success.,464,,missing
+"9. Safety, control и security",InjecAgent,,инъекции через tool outputs и exfiltration.,468,,missing
+"9. Safety, control и security",Cybench,https://cybench.github.io,40 профессиональных CTF-задач в agentic sandbox с проверяемым flag.,472,,provided_unverified
+"9. Safety, control и security",CyberSecEval / PurpleLlama,https://meta-llama.github.io/PurpleLlama,"insecure code, prompt injection и cyberattack assistance.",476,,provided_unverified
+"9. Safety, control и security",AutoPenBench,,автономный pentesting агентом.,480,,missing
+"9. Safety, control и security",BoxPwnr,https://github.com/0ca/BoxPwnr-Traces,CTF-траектории и материалы для оценки cyber agents.,484,,provided_unverified
+"9. Safety, control и security",BenchJack,,аудит agent benchmarks на reward hacking.,488,,missing
+"9. Safety, control и security",pass^k,,надёжность серии независимых запусков.,493,,missing
+10. Forecasting и time-series,ForecastBench,https://forecastingresearch.org/,"forecasting на будущих вопросах, Brier Index и calibration.",502,,provided_unverified
+10. Forecasting и time-series,Prophet Arena,,прогнозы на реальных рынках.,507,,missing
+10. Forecasting и time-series,GIFT-Eval,,zero-shot time-series forecasting; CRPS и MASE.,511,,missing
+10. Forecasting и time-series,fev-bench,,forecasting skill на 100 задачах.,516,,missing
+10. Forecasting и time-series,TIME,,forecasting на 98 задачах.,520,,missing
+10. Forecasting и time-series,Chronos / TimesFM / t0 comparison,,"модели для time-series, не языковые LLM.",524,,missing
+11. Long-context,MRCR v2,,multi-needle retrieval на контекстах до 1M токенов.,533,,missing
+11. Long-context,RULER,,"retrieval, multi-hop tracing и aggregation на разных длинах.",537,,missing
+11. Long-context,LongBench v2,,реалистичные длинные задачи.,541,,missing
+11. Long-context,AA-LCR,https://artificialanalysis.ai,long-context reasoning.,545,,provided_unverified
+11. Long-context,HELMET,,унифицированный long-context harness.,549,,missing
+"12. Audio, speech и voice agents",TTS Arena V2,,blind Elo для text-to-speech.,557,,missing
+"12. Audio, speech и voice agents",Open ASR Leaderboard,,"60+ speech-to-text моделей, 11 датасетов, 6 языков и long-form ASR.",561,,missing
+"12. Audio, speech и voice agents",Artificial Analysis Speech,https://artificialanalysis.ai,latency и качество speech systems.,565,,provided_unverified
+"12. Audio, speech и voice agents",MMAU / AudioBench / VoiceBench,,"end-to-end voice agents: STT + LLM + TTS, tool calls и мультимодальное аудио.",569,,missing
+"12. Audio, speech и voice agents",Music Arena / SongEval,,"human preference и perceptual aspects музыкальной генерации, включая системы вроде Suno/Udio.",574,,missing
+"13. Математика, formal reasoning и science",MathArena,,AIME/IMO и связанные математические сравнения.,582,,missing
+"13. Математика, formal reasoning и science",FrontierMath,https://epoch.ai/frontiermath,сложную математику по Tiers 1–4.,586,,provided_unverified
+"13. Математика, formal reasoning и science",IMO,,"полные математические доказательства, а не только конечный ответ.",590,,missing
+"13. Математика, formal reasoning и science",PutnamBench / miniF2F / Omni-MATH,,formal proof tasks и Lean-verified reasoning.,595,,missing
+"13. Математика, formal reasoning и science",GPQA Diamond,https://github.com/idavidrein/gpqa,graduate-level science QA.,599,,provided_unverified
+"13. Математика, formal reasoning и science",Humanity’s Last Exam,https://github.com/centerforaisafety/hle,2 500 сложных мультитематических вопросов.,604,subset:hle_diamond,provided_unverified
+"13. Математика, formal reasoning и science",FrontierScience,https://openai.com/index/frontierscience/,olympiad + research track.,608,,provided_unverified
+"13. Математика, formal reasoning и science",LifeSciBench,https://openai.com/index/introducing-life-sci-bench/,life-science задачи.,612,,provided_unverified
+"13. Математика, formal reasoning и science",Science’s Last Exam,https://github.com/Gen-Verse/Science-Last-Exam,agentic research tasks.,616,,provided_unverified
+"13. Математика, formal reasoning и science",ChemBench,,expert-written chemistry tasks.,621,,missing
+"13. Математика, formal reasoning и science",LAB-Bench,,biological reasoning и лабораторные протоколы.,625,,missing
+14. Robotics и embodied AI,RoboCasa365,https://robocasa.ai/leaderboard.html,generalist policies на 50 задачах с private verification.,633,,provided_unverified
+14. Robotics и embodied AI,BEHAVIOR Challenge,https://behavior.stanford.edu/challenge/index.html,50–100 long-horizon household activities.,637,,provided_unverified
+14. Robotics и embodied AI,ManiSkill,https://maniskill.readthedocs.io,RL и visuomotor manipulation.,641,,provided_unverified
+14. Robotics и embodied AI,LIBERO,https://libero-project.github.io/main.html,lifelong robot learning.,645,,provided_unverified
+14. Robotics и embodied AI,Open X-Embodiment,https://robotics-transformer-x.github.io/,"cross-embodiment dataset, а не один leaderboard.",649,,provided_unverified
+"15. OCR, documents, video и visual grounding",Video-MME,,"video understanding, в том числе вариант без субтитров.",659,,missing
+"15. OCR, documents, video и visual grounding",MVBench / EgoSchema / MLVU / LongVideoBench,,"video QA, temporal reasoning и понимание длинного видео.",663,,missing
+"15. OCR, documents, video и visual grounding",Artificial Analysis Video Arena,https://artificialanalysis.ai,blind Elo для text-to-video и image-to-video.,667,,provided_unverified
+"15. OCR, documents, video и visual grounding",LMArena Image/Video,https://arena.ai,human preference в image/video generation.,671,,provided_unverified
+"15. OCR, documents, video и visual grounding",VBench / VBench-2.0,,16–18 автоматических dimensions для видео.,675,,missing
+"15. OCR, documents, video и visual grounding",EvalCrafter / GenAI Arena,,text-to-video quality и сравнительные арены.,679,,missing
+"15. OCR, documents, video и visual grounding",OmniDocBench,https://www.datalearner.com/en/benchmarks/omnidocbench,"document parsing на реальных PDF: papers, textbooks, financial reports, slides, newspapers.",683,,provided_unverified
+"15. OCR, documents, video и visual grounding",OCRBench / DocVQA,,"OCR, document VQA и извлечение структуры документов.",688,,missing
+"15. OCR, documents, video и visual grounding",RefCOCO / RefCOCOg,https://benchlm.ai/benchmarks/refcocoAvg,visual referring expression grounding — локализацию объекта по текстовому описанию.,692,,provided_unverified
+"16. Эмбеддинги, retrieval и RAG",MTEB / MMTEB,https://huggingface.co/spaces/mteb/leaderboard,"embeddings на retrieval, clustering, classification и других типах задач; MMTEB расширяет покрытие до сотен языковых задач.",701,,provided_unverified
+"16. Эмбеддинги, retrieval и RAG",BEIR,,"retrieval на 18 датасетах, обычно nDCG@10.",706,,missing
+"16. Эмбеддинги, retrieval и RAG",RAGAS,,"faithfulness, answer relevance, context precision/recall и end-to-end RAG quality.",710,,missing
+"16. Эмбеддинги, retrieval и RAG",RAGTruth,,hallucination в retrieval-augmented generation.,714,,missing
+"16. Эмбеддинги, retrieval и RAG",RGB / CRUD-RAG,,"шум, негативные документы, контрфакты и сложные RAG failure modes.",718,,missing
+17. Мультиязычность и instruction following,Global-MMLU,https://www.llmboard.ai/benchmarks/global-mmlu-219,multilingual reasoning на 42 языках с культурно чувствительными наборами.,726,,provided_unverified
+17. Мультиязычность и instruction following,MMLU-ProX,https://arxiv.org/abs/2503.10497,29 типологически разных языков; параллельные вопросы и 10 вариантов ответа.,731,,provided_unverified
+17. Мультиязычность и instruction following,MMMLU / INCLUDE / BenchMAX,,"multilingual knowledge, reasoning и культурную переносимость.",735,,missing
+17. Мультиязычность и instruction following,IFEval / IFBench / Collie / InFoBench,,"проверяемое следование инструкциям, generalization и выполнение constraints.",739,,missing
+18. Производительность и железо,MLPerf Inference: Datacenter,https://mlcommons.org/benchmarks/inference-datacenter,latency и throughput inference systems.,748,,provided_unverified
+18. Производительность и железо,MLPerf Training,https://mlcommons.org/,время и эффективность обучения.,754,,provided_unverified
+"19. Human preference, агрегаторы и цены",LMArena / Chatbot Arena,https://arena.ai/leaderboard/chat,Elo по human preference.,762,,provided_unverified
+"19. Human preference, агрегаторы и цены",LMArena Agent,https://arena.ai/leaderboard/agent,human preference в агентных сессиях.,767,subset:arena_agent,provided_unverified
+"19. Human preference, агрегаторы и цены",Artificial Analysis,https://artificialanalysis.ai,"composite intelligence, cost, latency, throughput; отдельные coding, speech, video и long-context sections.",771,snapshot:artificial_analysis,provided_unverified
+"19. Human preference, агрегаторы и цены",Epoch AI Benchmarks,https://epoch.ai/benchmarks,каталог benchmark’ов и Epoch Capabilities Index.,776,subset:epoch_eci,provided_unverified
+"19. Human preference, агрегаторы и цены",Stanford HAI AI Index,https://hai.stanford.edu,"сводка технических benchmark trends, а не единый прогон всех моделей.",780,,provided_unverified
+"19. Human preference, агрегаторы и цены",BenchLeader,https://www.benchleader.com,"агрегатор model-vs-model с ценой, скоростью и пометками независимости источников.",784,,provided_unverified
+"19. Human preference, агрегаторы и цены",BenchLM.ai,https://benchlm.ai,"агрегатор benchmark pages, включая RefCOCO и другие задачи.",789,,provided_unverified
+"19. Human preference, агрегаторы и цены",LLMBoard.ai,https://www.llmboard.ai,"benchmark/model pages с rank, score, participants и evidence labels.",793,,provided_unverified
+"19. Human preference, агрегаторы и цены",llm-stats.com,https://llm-stats.com,вторичный каталог scores и benchmark leaderboards.,797,,provided_unverified
+"19. Human preference, агрегаторы и цены",Awesome Agents leaderboards,https://awesomeagents.ai/leaderboards/instruction-following-leaderboard,вторичные leaderboard pages по instruction following и agent categories.,801,,provided_unverified
+"19. Human preference, агрегаторы и цены",DataLearner benchmarks,https://www.datalearner.com/en/benchmarks/omnidocbench,"агрегированные benchmark pages, включая OmniDocBench.",805,,provided_unverified
+"19. Human preference, агрегаторы и цены",HF Agent Evals Leaderboard,https://huggingface.co/spaces/agent-evals/leaderboard,accuracy относительно полной стоимости agent runs.,809,,provided_unverified
+"19. Human preference, агрегаторы и цены",HAL,https://arxiv.org/abs/2510.11977,cost/accuracy frontier по нескольким агентным доменам.,813,,provided_unverified
+"19. Human preference, агрегаторы и цены",oolong-tea-2026/arena-ai-leaderboards,,ежедневные snapshots внешних LMSYS/Arena leaderboards.,817,,missing
+20. Независимые и коммерческие оценщики с приватными тестами,Vals AI,https://www.vals.ai,"Finance, Science, Legal, Tax, Excel Modeling, Finance Agent, Vibe Code Bench, Terminal-Bench, RSI Index и Mystery Mechanism.",826,subset:vals_index_2_3,provided_unverified
+20. Независимые и коммерческие оценщики с приватными тестами,Scale AI SEAL,https://scale.com/leaderboard,"SEAL leaderboards, включая SWE-bench Pro.",832,,provided_unverified
+20. Независимые и коммерческие оценщики с приватными тестами,Mercor,https://www.mercor.com,"экспертные оценки в медицине, праве, инженерии и других domains.",837,,provided_unverified
+20. Независимые и коммерческие оценщики с приватными тестами,Surge AI,https://www.surgehq.ai,,841,,provided_unverified
+20. Независимые и коммерческие оценщики с приватными тестами,Redwood Research,https://www.redwoodresearch.org,"control, DTBench и поведенческую устойчивость; также связан с BullshitBench v2.",845,,provided_unverified
+20. Независимые и коммерческие оценщики с приватными тестами,Apollo Research,https://www.apolloresearch.ai,"scheming, deception и situational awareness.",849,,provided_unverified
+20. Независимые и коммерческие оценщики с приватными тестами,Andon Labs,https://andonlabs.com,Vending-Bench и долгосрочное поведение «корпоративных» агентов.,853,,provided_unverified
+20. Независимые и коммерческие оценщики с приватными тестами,METR,https://metr.org,"time horizon, RE-Bench и agent R&D capability.",857,,provided_unverified
+21. Доменные benchmark’и,LegalBench,,около 162 юридических задач.,867,,missing
+21. Доменные benchmark’и,Harvey Labs,https://github.com/harveyai/harvey-labs,юридических агентов и доменные legal workflows.,871,,provided_unverified
+21. Доменные benchmark’и,MedQA / MultiMedQA,,медицинские знания и reasoning.,875,,missing
+21. Доменные benchmark’и,FinanceBench,,финансовые документы и финансовые вопросы.,879,,missing
+21. Доменные benchmark’и,RepoBench,,reasoning по репозиторию/коду.,883,,missing
+21. Доменные benchmark’и,HELM,https://crfm.stanford.edu/helm,широкий набор моделей и сценариев с многими метриками.,887,,provided_unverified
+22. Поведение и психометрия,EQ-Bench,https://eqbench.com,emotional intelligence и creative behavior.,897,,provided_unverified
+22. Поведение и психометрия,EmoBench,,theory of mind и эмоциональное понимание.,901,,missing
+22. Поведение и психометрия,Sycophancy benchmark,https://github.com/lechmazur/sycophancy,склонность соглашаться с пользователем вместо независимой проверки.,905,,provided_unverified
+22. Поведение и психометрия,Personality drift,,стабильность поведения модели во времени и при смене контекста.,909,,missing
+23. AI-R&D и ML-инженерия,MLE-bench,https://github.com/openai/mle-bench,ML engineering agents на Kaggle.,917,,provided_unverified
+23. AI-R&D и ML-инженерия,RE-Bench,https://metr.org,оптимизацию и выполнение задач в AI R&D.,922,,provided_unverified
+23. AI-R&D и ML-инженерия,PaperBench,,воспроизведение research papers с нуля по иерархическому rubric.,926,,missing
+23. AI-R&D и ML-инженерия,MLGym / AIDE,,ML agents и автоматизацию экспериментов.,930,,missing
+23. AI-R&D и ML-инженерия,google-deepmind/gbench,https://github.com/google-deepmind/gbench,"harness для Gemma и open-weight моделей, включая quality и performance.",934,,provided_unverified
+23. AI-R&D и ML-инженерия,InternScience/ResearchHarness,https://github.com/InternScience/ResearchHarness,tool-using agents и research benchmark.,938,,provided_unverified
+24. Общие evaluation harness’ы,openai/evals,https://github.com/openai/evals,framework для eval’ов LLM и систем с открытым registry.,948,,provided_unverified
+24. Общие evaluation harness’ы,EleutherAI/lm-evaluation-harness,https://github.com/EleutherAI/lm-evaluation-harness,де-факто стандарт для few-shot language model evaluation.,953,,provided_unverified
+24. Общие evaluation harness’ы,open-compass/opencompass,https://github.com/open-compass/opencompass,платформа широких оценок и датасетов.,958,,provided_unverified
+24. Общие evaluation harness’ы,openai/simple-evals,https://github.com/openai/simple-evals,простые reference evals.,963,,provided_unverified
+24. Общие evaluation harness’ы,UKGovernmentBEIS/inspect_ai,https://github.com/UKGovernmentBEIS/inspect_ai,Inspect harness UK AISI для крупных прогонов с логами.,968,,provided_unverified
+24. Общие evaluation harness’ы,stanford-crfm/helm,https://github.com/stanford-crfm/helm,мульти-метрический evaluation framework.,973,,provided_unverified
+24. Общие evaluation harness’ы,huggingface/lighteval,https://github.com/huggingface/lighteval,all-in-one оценка с несколькими backend’ами.,978,,provided_unverified
+24. Общие evaluation harness’ы,LiveBench/LiveBench,https://github.com/LiveBench/LiveBench,contamination-resistant benchmark с обновляемыми задачами.,983,related:livebench_2,provided_unverified
+24. Общие evaluation harness’ы,bigcode-project/bigcode-evaluation-harness,https://github.com/bigcode-project/bigcode-evaluation-harness,evaluation harness для code generation.,988,,provided_unverified
+24. Общие evaluation harness’ы,OpenRouterTeam/benchmark-harness,https://github.com/OpenRouterTeam/benchmark-harness,публичный harness OpenRouter для запуска benchmark’ов вроде `gpqa_diamond`.,993,,provided_unverified
+24. Общие evaluation harness’ы,ZubinGou/math-evaluation-harness,https://github.com/ZubinGou/math-evaluation-harness,harness для математических reasoning tasks.,998,,provided_unverified
+24. Общие evaluation harness’ы,datasciapps/safety-stats,https://github.com/datasciapps/safety-stats,"confidence intervals, поправки на LLM judge и pass/fail статистика.",1002,,provided_unverified
+25. Общие GitHub-лидерборды и сравнительные проекты,vectara/hallucination-leaderboard,https://github.com/vectara/hallucination-leaderboard,leaderboard hallucination при суммаризации.,1010,,provided_unverified
+25. Общие GitHub-лидерборды и сравнительные проекты,huggingface/evaluation-guidebook,https://github.com/huggingface/evaluation-guidebook,практический guide по оценке LLM.,1014,,provided_unverified
+25. Общие GitHub-лидерборды и сравнительные проекты,onejune2018/Awesome-LLM-Eval,https://github.com/onejune2018/Awesome-LLM-Eval,"curated список tools, datasets и leaderboards.",1018,,provided_unverified
+25. Общие GitHub-лидерборды и сравнительные проекты,JonathanChavezTamales/llm-leaderboard,https://github.com/JonathanChavezTamales/llm-leaderboard,benchmark scores рядом с ценами провайдеров.,1022,,provided_unverified
+25. Общие GitHub-лидерборды и сравнительные проекты,LudwigStumpp/llm-leaderboard,https://github.com/LudwigStumpp/llm-leaderboard,central community leaderboard.,1027,,provided_unverified
+25. Общие GitHub-лидерборды и сравнительные проекты,llm-ring/lmring,https://github.com/llm-ring/lmring,self-hostable LLM arena с voting и leaderboard.,1031,,provided_unverified
+25. Общие GitHub-лидерборды и сравнительные проекты,RouteWorks/RouterArena,https://github.com/RouteWorks/RouterArena,framework для оценки LLM routers.,1035,,provided_unverified
+25. Общие GitHub-лидерборды и сравнительные проекты,lechmazur/sycophancy,https://github.com/lechmazur/sycophancy,поведенческий benchmark sycophancy.,1039,,provided_unverified
+25. Общие GitHub-лидерборды и сравнительные проекты,VILA-Lab/Open-LLM-Leaderboard,https://github.com/VILA-Lab/Open-LLM-Leaderboard,открытый question-eval leaderboard.,1043,,provided_unverified
+25. Общие GitHub-лидерборды и сравнительные проекты,h2oai/h2o-LLM-eval,https://github.com/h2oai/h2o-LLM-eval,"evaluation, Elo и A/B comparisons.",1047,,provided_unverified
+25. Общие GitHub-лидерборды и сравнительные проекты,wandb/llm-leaderboard,https://github.com/wandb/llm-leaderboard,оценка на японских задачах.,1051,,provided_unverified
+25. Общие GitHub-лидерборды и сравнительные проекты,david-g-3654/homebench,https://github.com/david-g-3654/homebench,"TUI leaderboard локальных LLM: скорость, память и качество.",1055,,provided_unverified
+25. Общие GitHub-лидерборды и сравнительные проекты,wyyxdgm/modelprice,https://github.com/wyyxdgm/modelprice,API prices и value analysis по Arena; в исследовании указано 420+ моделей и ежедневное обновление.,1059,,provided_unverified
+25. Общие GitHub-лидерборды и сравнительные проекты,jackson-cmd/risk-aware-trading-agents,https://github.com/jackson-cmd/risk-aware-trading-agents,benchmark торговых агентов без «видения будущего».,1063,,provided_unverified
+25. Общие GitHub-лидерборды и сравнительные проекты,scaleapi/vero,https://github.com/scaleapi/vero,harness для оптимизации LLM agents coding agents.,1067,,provided_unverified
+25. Общие GitHub-лидерборды и сравнительные проекты,ibm-foundation/AssetOpsBench,https://github.com/ibm-foundation/AssetOpsBench,industrial benchmark для Industry 4.0.,1071,,provided_unverified
+25. Общие GitHub-лидерборды и сравнительные проекты,rungalileo/agent-leaderboard,https://github.com/rungalileo/agent-leaderboard,бизнес-сценарии агентной оценки; связан с HF Space Galileo agent-leaderboard v2.,1075,,provided_unverified
+25. Общие GitHub-лидерборды и сравнительные проекты,claw-eval/claw-eval,https://github.com/claw-eval/claw-eval,harness для LLM-as-agents с human-verified tasks.,1079,,provided_unverified
+25. Общие GitHub-лидерборды и сравнительные проекты,suyoumo/ClawProBench,https://github.com/suyoumo/ClawProBench,live-first harness для агентов в OpenClaw runtime.,1083,,provided_unverified
+26. Awesome-списки для постоянного мониторинга,Picrew/awesome-agent-harness,https://github.com/Picrew/awesome-agent-harness,"agent-harness engineering, tools и benchmarks.",1091,,provided_unverified
+26. Awesome-списки для постоянного мониторинга,benchflow-ai/awesome-evals,https://github.com/benchflow-ai/awesome-evals,curated non-BS library по evaluation agents.,1095,,provided_unverified
+26. Awesome-списки для постоянного мониторинга,reacher-z/Awesome-CUA,https://github.com/reacher-z/Awesome-CUA,"каталог computer-use agents, GUI-моделей, датасетов и benchmark’ов.",1099,,provided_unverified
+26. Awesome-списки для постоянного мониторинга,Gloriaameng/Awesome-Agent-Harness,https://github.com/Gloriaameng/Awesome-Agent-Harness,survey agent harness; в исследовании указано около 168 ссылок.,1103,,provided_unverified
+26. Awesome-списки для постоянного мониторинга,lobehub/awesome-rsi,https://github.com/lobehub/awesome-rsi,"карта recursive self-improvement: модели, агенты, harness’ы.",1107,,provided_unverified
+26. Awesome-списки для постоянного мониторинга,huhusmang/Awesome-LLMs-for-Vulnerability-Detection,https://github.com/huhusmang/Awesome-LLMs-for-Vulnerability-Detection,LLM и detection уязвимостей.,1111,,provided_unverified
+26. Awesome-списки для постоянного мониторинга,huggingface/evaluation-guidebook,https://github.com/huggingface/evaluation-guidebook,базовый guide по дизайну evaluation.,1115,,provided_unverified

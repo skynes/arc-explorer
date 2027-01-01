@@ -1,23 +1,42 @@
 # ARC-explorer
 
+[五项外部基准（俄文）](results/five_benchmarks_2026-12-29.ru.md) · [CSV](results/external_routes_2026-12-29.csv)
+
+[六项基准：隐藏规则、工具和记忆（俄文）](results/p0_benchmarks_2026-12-29.ru.md)
+
+[七项基准：代码、界面、搜索和用户会话（俄文）](results/p1_benchmarks_2026-12-29.ru.md) · [研究资料索引（俄文）](references/README.md)
+
+[四个智能体环境（俄文）](results/agent_environments_2026-12-29.ru.md) · [设备端 AI：建议与对比（俄文）](references/local-ai/README.md)
+
 ## 路由与 ARC 结果 · 2026-12-29
 
 默认使用 DeepSeek V4.1 Flash 1214 High。 [Sol / Astra / Opus](results/model_comparison_2026-12-29.md) · [JSON](config/recommended_models.json)
 
 DeepSeek 研究（俄文）: [ARC 成本](results/deepseek_flash_2026-12-29.ru.md) · [Public Eval](results/deepseek_public_2026-12-29.ru.md) · [供应商与用户反馈](results/deepseek_providers_2026-12-29.ru.md)
 
-| 路由 | 模型 | 推理档位 | ARC-AGI-2 | USD/任务 | ARC-AGI-3 Standard |
-|---|---|---|---:|---:|---:|
-| `economy` | DeepSeek V4 Flash 0731 | Max | 61.39% | $0.042 | — |
-| `default-efficient` | DeepSeek V4.1 Flash 1214 | Low | 73.19% | $0.061 | — |
-| `default` | DeepSeek V4.1 Flash 1214 | High | 78.89% | $0.075 | — |
-| `thinking-efficient` | GPT-6.1 Sol | High | 91.67% | $0.135 | 26.72% |
-| `thinking` | GPT-6.1 Sol | Max | 94.17% | $0.254 | 52.73% |
-| `frontier` | GPT-6.3 Astra | Max | 95.83% | $0.660 | 82.96% |
-| 候选 · ARC-AGI-2 | Claude Opus 5.6 | Low | 95.00% | $0.214 | 76.64% |
-| 候选 · ARC-AGI-3 | Claude Opus 5.6 | XHigh | 93.75% | $0.275 | 86.56% |
+### 1. [静态推理 · ARC-AGI-2](results/arc_reasoning_2026-12-29.csv)
 
-`last.json` 只包含默认及推理模型 ID。推理档位见完整配置。破折号表示没有对应的 Standard 结果。
+| 路由 | 模型 | 推理档位 | ARC-AGI-2 | USD/任务 |
+|---|---|---|---:|---:|
+| `economy` | DeepSeek V4 Flash 0731 | Max | 61.39% | $0.042 |
+| `default-efficient` | DeepSeek V4.1 Flash 1214 | Low | 73.19% | $0.061 |
+| `default` | DeepSeek V4.1 Flash 1214 | High | 78.89% | $0.075 |
+| `thinking-efficient` | GPT-6.1 Sol | High | 91.67% | $0.135 |
+| `thinking` | GPT-6.1 Sol | Max | 94.17% | $0.254 |
+| `frontier` | GPT-6.2 Astra | XHigh | 95.83% | $0.500 |
+
+### 2. [交互式智能体 · ARC-AGI-3](results/arc_agents_2026-12-29.csv)
+
+| 路由 | 模型 | 推理档位 | Standard | USD/run | Adapter | USD/run |
+|---|---|---|---:|---:|---:|---:|
+| `agent-efficient` | GPT-6.1 Sol | High | 26.72% | $9758 | 94.99% | $5404 |
+| `agent` | GPT-6.1 Sol | Max | 52.73% | $7632 | 96.18% | $3817 |
+| `agent-advanced` | Claude Opus 5.6 | Low | 76.64% | $15109 | 99.13% | $8684 |
+| `agent-frontier` | Claude Opus 5.6 | XHigh | 86.56% | $12008 | 100.00% | $7613 |
+
+智能体路由为暂定建议。以 Standard 为基准，Adapter 需要兼容的状态管理。较低推理档位并未降低本次运行成本。`last.json` 仅保留静态 default 和 thinking 的 ID。
+
+[ConceptARC-100 · BALROG · Terminal-Bench 4.1](results/related_benchmarks_2026-12-29.ru.md) · [ARC Prize 2026](results/arc_year_2026-12-29.ru.md)
 
 `thinking` 暂时保留 Sol Max。Opus 5.6 Low 在 ARC-AGI-2 上更便宜且得分更高，切换前需验证实际工作负载。
 
@@ -101,7 +120,7 @@ DeepSeek 研究（俄文）: [ARC 成本](results/deepseek_flash_2026-12-29.ru.m
 `default` 和 `thinking` 是路由角色，不是宣称某个模型在所有 workload 中都最好。
 
 - **Default = 最便宜的有效模型。** 本快照的有效性门槛是 `Σ ARC median ≥ 65%`，并且至少有 official 或 independent evidence；community-only/free-preview 结果不进入 production default。在达到门槛的候选中，按标准 `20k input / 4k output` 画像选择估算成本最低者。生产使用前还要重新检查 tool calling、structured output、latency、provider 稳定性和当前价格。
-- 按推理档位分别比较。ARC-AGI-2 的得分和单任务成本与 ARC-AGI-3 Standard 的得分和整轮成本分开记录，不纳入 Provider Adapter。
+- 各协议按得分降序、同分按成本升序排列，不对 ARC-2、Standard 和 Adapter 求平均。
 - 使用经济路由前先比较实际供应商价格。
 
 ## 研究报告

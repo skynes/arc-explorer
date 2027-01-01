@@ -1,0 +1,7 @@
+rank,ram_class_gb,device,model,runtime,backend,quant,prefill_tps,decode_tps,source
+1,16+,OnePlus 15,smollm2-135m,llama.cpp,cpu,Q4_0,1032.02,260.94,local_android_2026-12-29.csv
+2,16+,OnePlus 15,gemma3-270m,llama.cpp,cpu,Q4_0,1090.21,185.58,local_android_2026-12-29.csv
+3,16+,OnePlus 15,smollm2-360m,llama.cpp,cpu,Q4_0,456.2,124.55,local_android_2026-12-29.csv
+4,16+,OnePlus 15,qwen3-0.6b,llama.cpp,cpu,Q4_0,309.44,72.0,local_android_2026-12-29.csv
+5,16+,OnePlus 15,qwen3-1.7b,llama.cpp,cpu,Q4_0,144.05,34.91,local_android_2026-12-29.csv
+6,16+,OnePlus 15,qwen3-4b-instruct-2507,llama.cpp,cpu,Q4_0,56.41,16.26,local_android_2026-12-29.csv

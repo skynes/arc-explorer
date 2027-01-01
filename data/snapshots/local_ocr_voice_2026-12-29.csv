@@ -1,0 +1,13 @@
+track,model,mode,status,source
+ocr,tessdata_fast rus+eng,crop,control,https://github.com/tesseract-ocr/tessdata_fast
+ocr,PP-OCRv5_mobile_det + eslav_PP-OCRv5_mobile_rec,screen,candidate,https://www.paddleocr.ai/main/en/version3.x/pipeline_usage/OCR.html
+ocr,PP-OCRv5_mobile_det + cyrillic_PP-OCRv5_mobile_rec,screen,candidate,https://www.paddleocr.ai/main/en/version3.x/pipeline_usage/OCR.html
+vad,silero_vad.onnx,stream,candidate,https://github.com/snakers4/silero-vad
+asr,vosk-model-small-ru-0.22,stream,control,https://alphacephei.com/vosk/models
+asr,sherpa-onnx-small-zipformer-ru-2024-09-18,utterance,candidate,https://k2-fsa.github.io/sherpa/onnx/pretrained_models/offline-transducer/zipformer-transducer-models.html
+asr,whisper.cpp tiny multilingual,utterance,candidate,https://github.com/ggml-org/whisper.cpp/blob/master/examples/whisper.android/README.md
+asr,whisper.cpp base multilingual,utterance,candidate,https://github.com/ggml-org/whisper.cpp/blob/master/examples/whisper.android/README.md
+asr,sherpa-onnx-streaming-t-one-russian-2025-09-08,telephony_8k,candidate,https://github.com/k2-fsa/sherpa/blob/master/docs/source/onnx/pretrained_models/online-ctc/t-one-ctc-models.rst
+tts,ru_RU-denis-medium,Piper,candidate,https://huggingface.co/rhasspy/piper-voices/tree/main/ru/ru_RU/denis/medium
+tts,Silero v5_ru,utterance,research,https://github.com/snakers4/silero-models
+tts,Moonshine Voice RU,toolkit,research,https://github.com/moonshine-ai/moonshine

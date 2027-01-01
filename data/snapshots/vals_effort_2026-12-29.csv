@@ -1,0 +1,40 @@
+model,id,effort,scope,score_pct,se_pp,usd_per_test,mean_seconds
+DeepSeek V4.1 Flash,deepseek/deepseek-v4.1-flash,low,subset,54.6,1.67,0.2906,815.9
+DeepSeek V4.1 Flash,deepseek/deepseek-v4.1-flash,high,subset,57.3,1.52,0.3923,1079.2
+DeepSeek V4.1 Flash,deepseek/deepseek-v4.1-flash,max,subset,61.3,1.59,0.5851,1703.6
+Grok 4.7,grok/grok-4.7,low,subset,50.3,1.68,1.9843,595.8
+Grok 4.7,grok/grok-4.7,high,subset,53.1,1.8,8.6491,1290.9
+Grok 4.7,grok/grok-4.7,xhigh,subset,58.9,1.5,12.2766,1840.4
+Muse Spark 1.3,meta/muse_spark_1_3,minimal,subset,43.3,1.54,0.938,443.1
+Muse Spark 1.3,meta/muse_spark_1_3,high,subset,56.4,1.53,2.5485,831.3
+Muse Spark 1.3,meta/muse_spark_1_3,xhigh,subset,55.9,1.53,3.1929,1642.1
+GPT-6 Astra,openai/gpt-6-astra,low,subset,57.7,1.55,3.9958,377.7
+GPT-6 Astra,openai/gpt-6-astra,high,subset,62.4,1.57,8.6347,876.5
+GPT-6 Astra,openai/gpt-6-astra,max,subset,65.2,1.66,22.1665,1776.2
+Opus 5.5,anthropic/claude-opus-5-5,low,subset,55.9,1.79,4.2576,747.2
+Opus 5.5,anthropic/claude-opus-5-5,high,subset,68.1,1.46,10.7634,1555.6
+Opus 5.5,anthropic/claude-opus-5-5,max,subset,69.6,1.44,26.4926,4522.4
+GLM-5.3,zai/glm-5.3,low,subset,49,1.72,4.823,1526.7
+GLM-5.3,zai/glm-5.3,high,subset,59.7,1.55,6.922,2016.6
+GLM-5.3,zai/glm-5.3,max,subset,60.8,1.65,9.0417,3411.1
+Gemini 4 Argon,google/gemini-4-argon,low,subset,67.3,1.56,9.4812,1639.1
+Gemini 4 Argon,google/gemini-4-argon,medium,subset,68.5,1.52,8.7872,1650.7
+Gemini 4 Argon,google/gemini-4-argon,high,subset,67.8,1.59,11.3339,2142.9
+GPT-6.2 Astra,openai/gpt-6.2-astra,low,subset,60.9,1.46,2.8132,417.5
+GPT-6.2 Astra,openai/gpt-6.2-astra,medium,subset,63.9,1.47,4.3225,605
+GPT-6.2 Astra,openai/gpt-6.2-astra,high,subset,65.8,1.4,5.8115,847.3
+GPT-6.2 Astra,openai/gpt-6.2-astra,xhigh,subset,67.3,1.37,7.0032,1024
+GPT-6.2 Astra,openai/gpt-6.2-astra,max,subset,67.7,1.35,11.1401,2935.1
+Fable 5.2,anthropic/claude-fable-5-2,high,subset,71,1.38,20.195,2094.8
+GPT-6.3 Astra,openai/gpt-6.3-astra,low,full,56.283,1.292,1.677081,360.35
+GPT-6.3 Astra,openai/gpt-6.3-astra,medium,full,66.119,1.243,3.311336,737.03
+GPT-6.3 Astra,openai/gpt-6.3-astra,high,full,67.956,1.188,5.30533,1010.392
+GPT-6.3 Astra,openai/gpt-6.3-astra,xhigh,full,69.175,1.181,7.656046,1439.324
+GPT-6.3 Astra,openai/gpt-6.3-astra,max,full,71.74,1.129,19.695116,3398.479
+Claude Opus 5.6,anthropic/claude-opus-5-6,low,full,69.381,1.235,9.437535,1442.404
+Claude Opus 5.6,anthropic/claude-opus-5-6,high,full,70.032,1.223,10.976276,1719.882
+Claude Opus 5.6,anthropic/claude-opus-5-6,max,full,68.661,1.302,27.295963,4473.239
+Claude Sonnet 5.6,anthropic/claude-sonnet-5-6,low,full,62.56,1.272,2.767884,700.727
+Claude Sonnet 5.6,anthropic/claude-sonnet-5-6,high,full,68.283,1.161,6.097708,1564.966
+Claude Sonnet 5.6,anthropic/claude-sonnet-5-6,xhigh,full,67.44,1.203,8.906108,2042.962
+Claude Sonnet 5.6,anthropic/claude-sonnet-5-6,max,full,67.542,1.224,17.870664,3694.937

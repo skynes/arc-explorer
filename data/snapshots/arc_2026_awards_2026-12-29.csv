@@ -1,0 +1,14 @@
+benchmark,rank,team,private_pct,prize_usd,links
+2,1,Yi-Chia Chen @ Fields Model,91.3,427500,https://github.com/ycchen-tw/ARC-Forge-2026/tree/main/agi2 https://preprints.friederrrr.org/ARC_Prize_2026_Chen_Frieder.pdf https://youtu.be/AKI9uF1UUsw
+2,2,Tufa Labs,90.0,77500,https://www.kaggle.com/code/jeroencottaar/tufa-labs-arc2-final-solution https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-2/writeups/general-approaches-now-beat-domain-specific-tricks https://youtu.be/dXFE6g606UM
+2,3,I have an overfitting problem,87.2,62500,https://www.kaggle.com/code/nisshokuitsuki/arc-prize-2026-solution https://github.com/itsuitsuki/arc-prize-2026-arc-agi-2/blob/main/WRITEUP.md
+2,4,okiek,85.6,57500,https://github.com/notnitsuj/arcagi2_flashnext_dots3 https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-2/writeups/solution-scaling-qwen-3-8-flash-next-and-dots-3
+2,5,Majkel1337,83.6,25000,https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-2/writeups/8th-public-place-solution-writeup
+2,6,_hans,83.5,20000,https://www.kaggle.com/code/deepdreamer/fnext-w4a16-arc-submit https://github.com/sdmhans/arc-agi-2-flash-next-agent/blob/main/paper/paper.pdf https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-2/writeups/spend-the-next-token-where-verification-cannot-rea
+2,7,nvbanana,83.5,15000,https://www.kaggle.com/code/darraghdog/blend-v18-27b-text-po358-fnt07cs72 https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-2/writeups/arc-agi-2-public-3rd-place-solution
+2,8,Ravi Teja Chilakala,83.2,15000,https://github.com/raviteja1c/arc-agi-2-2026-solution https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-2/writeups/public-7th-make-the-model-fit-multiply-the-attem
+3,1,Tufa Labs,72.6,40000,https://www.kaggle.com/code/jeroencottaar/tufa-labs-arc3-final-solution https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-3/writeups/general-approaches-now-beat-domain-specific-tricks https://youtu.be/dXFE6g606UM
+3,2,Yi-Chia Chen @ Fields Model,71.2,15000,https://github.com/ycchen-tw/ARC-Forge-2026/tree/main/agi3 https://preprints.friederrrr.org/ARC_Prize_2026_Chen_Frieder.pdf https://youtu.be/AKI9uF1UUsw
+3,3,NVARC3,59.3,10000,https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-3/writeups/arc-agi-3-nvidia-team-solution
+3,4,xz,56.7,5000,https://www.kaggle.com/code/xiaoz259/arc3-solution-2 https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-3/writeups/public-lb-4th
+3,5,Grigoriy Zatravkin & co,55.7,5000,https://www.kaggle.com/code/grigoriyzatravkin/franzen-bulletk400hb1101 https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-3/writeups/6th-public-54-55-let-the-model-tell-you-where-t

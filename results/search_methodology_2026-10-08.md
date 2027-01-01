@@ -137,8 +137,8 @@ The `Σ ARC median (%)` value in the main README is the median of the official a
 
 - `default` means the cheapest effective model, not the absolute cheapest endpoint. In the current snapshot, effective means `Σ ARC median ≥ 65%` plus at least official or independent evidence; community-only/free-preview rows do not qualify for the production default. A candidate must also pass basic operational checks. The selection minimizes estimated cost for the standard `20k input / 4k output` profile, then checks tool calling, structured output, latency, provider reliability, and current price.
 - [DeepSeek · 2026-12-29](deepseek_flash_2026-12-29.ru.md): `economy` → 0731 Max; `default-efficient` → 1214 Low; `default` → 1214 High. 0731 Max minimizes ARC cost per solve among these routes, not necessarily API spend.
-- [2026-12-29](model_comparison_2026-12-29.md): `thinking-efficient` → GPT-6.1 Sol High; `thinking` → GPT-6.1 Sol Max; `frontier` → GPT-6.3 Astra Max. Sol Max stays `thinking` pending a workload check of Opus 5.6 Low, which was cheaper and more accurate on ARC-AGI-2.
-- Keep effort-specific ARC-AGI-2 scores and task costs separate from ARC-AGI-3 Standard scores and total run costs. Exclude Provider Adapter results.
+- [2026-12-29](model_comparison_2026-12-29.md): `thinking-efficient` → GPT-6.1 Sol High; `thinking` → GPT-6.1 Sol Max; `frontier` → GPT-6.2 Astra XHigh. Sol Max stays `thinking` pending a workload check of Opus 5.6 Low, which was cheaper and more accurate on ARC-AGI-2.
+- Sort each protocol by score, then lower cost. Never average ARC-2, Standard and Adapter. [ARC-2](arc_reasoning_2026-12-29.csv) · [ARC-3](arc_agents_2026-12-29.csv) · `agent` → GPT-6.1 Sol Max; `agent-frontier` → Claude Opus 5.6 XHigh.
 - Conditional routes are kept separate: a model can be cheaper for long input/short output without being the default for output-heavy calls. Free and community-only models stay experimental until availability, privacy, and repeatability are measured.
 
 ## 8. Reproduce and update a result

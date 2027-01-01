@@ -1,0 +1,10 @@
+device,model,quant,runtime,backend,status,context,prefill_tps,decode_tps,source_dir
+Android Snapdragon 695,gemma-2-2b-it,Q4_K_M,llama.cpp,cpu,ok,256,30.16,6.89,Gemma-2-2B
+Android Snapdragon 695,gemma-2-2b-it,Q8_0,llama.cpp,cpu,oom,256,3.28,,Gemma-2-2B
+Android Snapdragon 695,qwen2.5-3b-instruct,Q4_K_M,llama.cpp,cpu,ok,256,17.51,5.35,Qwen2.5-3B
+Android Snapdragon 695,qwen2.5-3b-instruct,Q8_0,llama.cpp,cpu,oom,256,4.38,,Qwen2.5-3B
+Android Snapdragon 695,phi-3-mini-4k-instruct,Q4_K_M,llama.cpp,cpu,ok,256,17.38,4.90,Phi-3-Mini-4k
+Android Snapdragon 695,phi-3-mini-4k-instruct,Q8_0,llama.cpp,cpu,oom,256,2.12,,Phi-3-Mini-4k
+Android Snapdragon 695,tinyllama-1.1b-chat-v1.0,Q4_K_M,llama.cpp,cpu,ok,512,41.21,16.58,TinyLlama
+Android Snapdragon 695,tinyllama-1.1b-chat-v1.0,Q4_K_M,llama.cpp,cpu,ok,1024,40.55,15.26,TinyLlama
+Android Snapdragon 695,tinyllama-1.1b-chat-v1.0,INT8,llama.cpp,cpu,ok,512,91.97,11.42,TinyLlama

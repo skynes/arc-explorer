@@ -1,0 +1,29 @@
+model,effort,coding_rank_top15,task_outcome_rank_top15,task_outcome_index,frontier_coding_index,frontier_p50_usd
+Claude Fable 5.2,Max,1,1,1573,1480,22.93
+Claude Opus 5.6,High,2,2,1539,1445,5.21
+GPT-6.3 Astra,Max,3,3,1521,,
+Claude Opus 5.5,Max,4,4,1486,,
+Claude Sonnet 5.6,Max,5,5,1417,1384,4.73
+GPT-6.3 Astra,Medium,6,6,1410,1358,1.68
+Claude Sonnet 5.5,Max,7,8,1377,,
+Gemini 4 Neon,xHigh,8,7,1405,,
+Claude Opus 5.5,High,9,10,1332,,
+Gemini 4 Carbon,High,10,9,1369,,
+Claude Fable 5.1,Max,11,,,,
+GPT-6.2 Astra,Max,12,11,1304,,
+GPT-6 Astra,Max,13,13,1287,,
+GPT-6.1 Terra,Max,14,,,,
+GPT-6.2 Sol,Max,15,14,1282,,
+Gemini 4 Hydrogen,xHigh,,12,1287,,
+MiniMax-M4,,,15,1280,,
+Kimi K3.2 Flash,Max,,,,1246,0.46
+GPT-6.1 Terra,Medium,,,,1192,0.27
+DeepSeek-V4.1-Flash-20261214,Max,,,,1189,0.26
+Mistral 5 Nano,max,,,,1139,0.20
+DeepSeek-V4.1-Flash-20261017,Max,,,,1124,0.20
+GPT-6 Luna,Max,,,,1118,0.16
+Hy4.1 Flash,High,,,,1117,0.12
+MiMo-V2.6-Flash,,,,,1108,0.10
+Muse Ember 1.1,Max,,,,1104,0.08
+Muse Ember 1.0,Max,,,,1095,0.02
+GPT-6 Luna,Low,,,,1037,0.01

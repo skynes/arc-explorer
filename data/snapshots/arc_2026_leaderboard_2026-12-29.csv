@@ -1,0 +1,352 @@
+model_id,model,effort,provider,category,release_date,arc2_pct,arc2_task_usd,standard_pct,standard_run_usd,adapter_pct,adapter_run_usd
+anthropic-claude-opus-5-6-max,Claude Opus 5.6,Max,Anthropic,system,2026-12-21,95.41666667,0.7438952999999999,81.4167799,9104.567808,100,7696.778788
+anthropic-claude-opus-5-6-xhigh,Claude Opus 5.6,XHigh,Anthropic,system,2026-12-21,93.75,0.2754383000000001,86.56391177,12008.189452,100,7612.660688
+anthropic-claude-opus-5-6-high,Claude Opus 5.6,High,Anthropic,system,2026-12-21,93.33333333,0.2329679666666668,80.81027452,12190.1192,98.68677257,7636.128124
+anthropic-claude-opus-5-6-medium,Claude Opus 5.6,Medium,Anthropic,system,2026-12-21,92.5,0.2181861333333334,79.31214767,12181.872632,97.80935925,7838.996044
+anthropic-claude-opus-5-6-low,Claude Opus 5.6,Low,Anthropic,system,2026-12-21,95.0,0.2135303666666667,76.63845048,15108.565348,99.1312475,8683.9695
+anthropic-claude-sonnet-5-6-max,Claude Sonnet 5.6,Max,Anthropic,system,2026-12-21,91.25,0.7517141666666671,63.72504149,5448.822888,90.71781099,5403.651358
+anthropic-claude-sonnet-5-6-xhigh,Claude Sonnet 5.6,XHigh,Anthropic,system,2026-12-21,89.16666667,0.2986535333333331,70.6972229,7231.418154,92.75729904,5823.275952
+anthropic-claude-sonnet-5-6-high,Claude Sonnet 5.6,High,Anthropic,system,2026-12-21,92.08333333,0.19572961666666677,63.86837119,8174.978944,85.88627972,6562.189112
+anthropic-claude-sonnet-5-6-medium,Claude Sonnet 5.6,Medium,Anthropic,system,2026-12-21,84.58333333,0.15229428333333334,43.74930796,10423.084494,82.59545985,6362.139012
+anthropic-claude-sonnet-5-6-low,Claude Sonnet 5.6,Low,Anthropic,system,2026-12-21,79.58333333,0.1224776,21.20214358,9346.004594,61.47042943,9657.291922
+deepseek-v4-1-flash-1214-max,DeepSeek V4.1 Flash 1214,Max,DeepSeek,system,2026-12-14,80.83333333,0.1054102875,1.22740098,902.694343,16.11517222,1230.3796145
+deepseek-v4-1-flash-1214-high,DeepSeek V4.1 Flash 1214,High,DeepSeek,system,2026-12-14,78.88888889,0.07523961250000001,,,,
+deepseek-v4-1-flash-1214-low,DeepSeek V4.1 Flash 1214,Low,DeepSeek,system,2026-12-14,73.19444444,0.0612193625,,,,
+deepseek-v4-1-flash-1214-none,DeepSeek V4.1 Flash 1214,None,DeepSeek,system,2026-12-14,1.66666667,0.008406629166666667,,,,
+openai-gpt-6-3-astra-max,GPT-6.3 Astra,Max,OpenAI,system,2026-12-11,95.83333333,0.6603951333333337,82.95811178,22137.868216,100,12994.459952
+openai-gpt-6-3-astra-xhigh,GPT-6.3 Astra,XHigh,OpenAI,system,2026-12-11,94.16666667,0.4155381333333333,73.40443956,32541.768128,100,12862.64244
+openai-gpt-6-3-astra-high,GPT-6.3 Astra,High,OpenAI,system,2026-12-11,93.33333333,0.34702499999999986,70.67588595,29788.173728,100,13461.280624
+openai-gpt-6-3-astra-medium,GPT-6.3 Astra,Medium,OpenAI,system,2026-12-11,89.58333333,0.3088864666666665,61.37804027,33314.235568,98.75231222,16232.111448
+openai-gpt-6-3-astra-low,GPT-6.3 Astra,Low,OpenAI,system,2026-12-11,86.25,0.2992461333333331,46.42005456,41242.703056,85.15044208,25992.1138
+fields-model-2026,Yi-Chia Chen @ Fields Model,—,ARC Prize 2026,private_2026,2026-12-04,91.25,0.28,,,,
+tufa-labs-2026,Tufa Labs,—,ARC Prize 2026,private_2026,2026-12-04,,,72.56,12.105,,
+amazon-ergo-1-0-standard,Amazon Ergo 1.0,—,Amazon,system,2026-12-01,55.41666667,0.5801938541666666,,,,
+thinky-inkling-2-mini-xhigh,Inkling 2 Mini,XHigh,Thinking Machines,system,2026-11-20,49.30555556,0.14446424166666666,,,,
+google-gemini-4-neon-xhigh,Gemini 4 Neon,XHigh,Google,system,2026-11-18,93.75,2.6909847,,,98.32698075,7189.121817
+google-gemini-4-neon-high,Gemini 4 Neon,High,Google,system,2026-11-18,93.33333333,1.11844325,,,97.40739622,7015.742895
+google-gemini-4-neon-medium,Gemini 4 Neon,Medium,Google,system,2026-11-18,93.75,0.594503275,,,94.31370744,9170.439417
+google-gemini-4-neon-low,Gemini 4 Neon,Low,Google,system,2026-11-18,93.75,0.3222297,,,90.06292968,10183.949499
+openai-gpt-6-2-astra-max,GPT-6.2 Astra,Max,OpenAI,system,2026-11-17,95.83333333,0.9695151333333332,70.30613807,29505.9172,99.80414425,12978.126408
+openai-gpt-6-2-astra-xhigh,GPT-6.2 Astra,XHigh,OpenAI,system,2026-11-17,95.83333333,0.4996228,56.51331666,35382.147904,100,13357.551688
+openai-gpt-6-2-astra-high,GPT-6.2 Astra,High,OpenAI,system,2026-11-17,94.58333333,0.4082521333333333,57.99685678,37525.414192,99.79754933,14019.11812
+openai-gpt-6-2-astra-medium,GPT-6.2 Astra,Medium,OpenAI,system,2026-11-17,93.33333333,0.30885013333333333,44.00424706,36539.140704,97.79171387,16853.008448
+openai-gpt-6-2-astra-low,GPT-6.2 Astra,Low,OpenAI,system,2026-11-17,91.66666667,0.27486446666666664,38.73455817,37823.536328,95.09489791,24571.782096
+openai-gpt-6-2-sol-max,GPT-6.2 Sol,Max,OpenAI,system,2026-11-17,85.83333333,0.26108628333333334,54.9266891,6597.556282,98.20880465,4565.144572
+openai-gpt-6-2-sol-xhigh,GPT-6.2 Sol,XHigh,OpenAI,system,2026-11-17,85.83333333,0.17421611666666667,40.12289768,8884.875094,97.3711846,4722.59962
+openai-gpt-6-2-sol-high,GPT-6.2 Sol,High,OpenAI,system,2026-11-17,85.83333333,0.1325532,31.10676921,10491.19727,90.06104571,5676.206808
+openai-gpt-6-2-sol-medium,GPT-6.2 Sol,Medium,OpenAI,system,2026-11-17,82.91666667,0.10316451666666666,22.05160632,9573.919014,84.7598807,6999.290776
+openai-gpt-6-2-sol-low,GPT-6.2 Sol,Low,OpenAI,system,2026-11-17,57.91666667,0.07575845,8.16769629,7824.26502,54.41425542,7721.01974
+google-gemini-4-hydrogen-xhigh,Gemini 4 Hydrogen,XHigh,Google,system,2026-11-12,92.5,1.2632810375,,,,
+google-gemini-4-hydrogen-high,Gemini 4 Hydrogen,High,Google,system,2026-11-12,90.0,0.45900425,,,,
+google-gemini-4-hydrogen-medium,Gemini 4 Hydrogen,Medium,Google,system,2026-11-12,89.16666667,0.283895475,,,,
+google-gemini-4-hydrogen-low,Gemini 4 Hydrogen,Low,Google,system,2026-11-12,65.83333333,0.1417591625,,,,
+google-gemini-4-carbon-high,Gemini 4 Carbon,High,Google,system,2026-11-10,92.08333333,0.6838793166666667,,,96.85343478,4350.030428
+google-gemini-4-carbon-medium,Gemini 4 Carbon,Medium,Google,system,2026-11-10,94.16666667,0.37522218333333335,63.85513762,7179.739444,99.08609364,4559.504952
+google-gemini-4-carbon-low,Gemini 4 Carbon,Low,Google,system,2026-11-10,49.58333333,0.09848505,65.1243817,7244.278346,97.67564591,4350.873732
+anthropic-claude-fable-5-2-max,Claude Fable 5.2,Max,Anthropic,system,2026-11-09,92.5,2.813521,65.66315458,17140.981048,94.90291415,17875.843416
+anthropic-claude-fable-5-2-xhigh,Claude Fable 5.2,XHigh,Anthropic,system,2026-11-09,93.75,0.9832189333333332,81.16735755,21948.827296,97.26502218,18251.683872
+anthropic-claude-fable-5-2-high,Claude Fable 5.2,High,Anthropic,system,2026-11-09,90.41666667,0.9076362666666666,79.26322871,25173.93652,97.72235436,18624.910248
+anthropic-claude-fable-5-2-medium,Claude Fable 5.2,Medium,Anthropic,system,2026-11-09,89.58333333,0.6268079333333333,73.31787376,29034.482504,96.78799198,21662.29024
+anthropic-claude-fable-5-2-low,Claude Fable 5.2,Low,Anthropic,system,2026-11-09,86.66666667,0.5158499333333333,51.9999561,34906.927208,92.31126123,27377.330144
+thinky-inkling-2-small-xhigh,Inkling 2 Small,XHigh,Thinking Machines,system,2026-11-05,81.66666667,0.27194635,0.29737016,857.9235358,2.5531321,703.9424885
+inception-mercury-3-preview-high,Mercury 3 Preview,High,Inception,system,2026-10-19,61.80555556,0.058145909583333336,0.10965616,332.57656475,0.16629844,299.174967
+inception-mercury-3-preview-medium,Mercury 3 Preview,Medium,Inception,system,2026-10-19,41.80555556,0.0296202875,,,,
+inception-mercury-3-preview-low,Mercury 3 Preview,Low,Inception,system,2026-10-19,40.97222222,0.029532382083333333,,,,
+inception-mercury-3-preview-instant,Mercury 3 Preview,Instant,Inception,system,2026-10-19,1.25,0.00351411125,,,,
+deepseek-v4-1-flash-1017-max,DeepSeek V4.1 Flash 1017,Max,DeepSeek,system,2026-10-17,78.05555556,0.163116895,0.21958292,1003.869633,5.80827101,1179.1379751
+deepseek-v4-1-flash-1017-high,DeepSeek V4.1 Flash 1017,High,DeepSeek,system,2026-10-17,68.61111111,0.146937565,,,,
+deepseek-v4-1-flash-1017-low,DeepSeek V4.1 Flash 1017,Low,DeepSeek,system,2026-10-17,73.61111111,0.133540355,,,,
+deepseek-v4-1-flash-1017-none,DeepSeek V4.1 Flash 1017,None,DeepSeek,system,2026-10-17,2.08333333,0.010167875,,,,
+reflection-beam-1-0-xhigh,Beam 1.0,XHigh,Reflection,system,2026-10-16,23.47222222,0.6095804058333333,,,,
+reflection-beam-1-0-high,Beam 1.0,High,Reflection,system,2026-10-16,20.0,0.347792715,,,,
+reflection-beam-1-0-medium,Beam 1.0,Medium,Reflection,system,2026-10-16,6.38888889,0.18042641083333333,,,,
+reflection-beam-1-0-low,Beam 1.0,Low,Reflection,system,2026-10-16,2.77777778,0.1001056,,,,
+nvidia-nemotron-3-5-super-vl-120b-a12b-high,Nemotron 3.5 Super VL,High,NVIDIA,system,2026-10-15,1.52777778,0.043333685,,,,
+nvidia-nemotron-3-5-super-vl-120b-a12b-medium,Nemotron 3.5 Super VL,Medium,NVIDIA,system,2026-10-15,1.94444444,0.017309603333333333,,,,
+nvidia-nemotron-3-5-super-vl-120b-a12b-none,Nemotron 3.5 Super VL,None,NVIDIA,system,2026-10-15,0.83333333,0.006350055833333333,,,,
+meta-muse-spark-open-xhigh,Muse Spark Open,XHigh,Meta AI,system,2026-10-15,57.5,0.72848575,0.13621974,3908.42107525,0.41798235,2995.96480425
+meta-muse-spark-open-high,Muse Spark Open,High,Meta AI,system,2026-10-15,47.5,0.6244857354166666,,,,
+meta-muse-spark-open-medium,Muse Spark Open,Medium,Meta AI,system,2026-10-15,27.5,0.2514419854166667,,,,
+meta-muse-spark-open-low,Muse Spark Open,Low,Meta AI,system,2026-10-15,12.22222222,0.106509725,,,,
+google-gemini-4-argon-high,Gemini 4 Argon,High,Google,system,2026-10-13,91.25,0.3248761333333333,,,97.30432689,4625.84128
+google-gemini-4-argon-medium,Gemini 4 Argon,Medium,Google,system,2026-10-13,87.08333333,0.13732313333333335,46.2656684,6179.253994,97.34489042,4981.202062
+google-gemini-4-argon-low,Gemini 4 Argon,Low,Google,system,2026-10-13,42.08333333,0.0738108,49.79401634,5820.531006,97.45917184,4770.148614
+anthropic-claude-haiku-5-5-max,Claude Haiku 5.5,Max,Anthropic,system,2026-10-07,,,0.45137119,388.1060053,2.81936577,437.1406743
+anthropic-claude-haiku-5-5-xhigh,Claude Haiku 5.5,XHigh,Anthropic,system,2026-10-07,61.25,0.08498917333333333,,,,
+anthropic-claude-haiku-5-5-high,Claude Haiku 5.5,High,Anthropic,system,2026-10-07,30.69444444,0.046677990833333335,,,,
+anthropic-claude-haiku-5-5-medium,Claude Haiku 5.5,Medium,Anthropic,system,2026-10-07,9.44444444,0.0149749575,,,,
+anthropic-claude-haiku-5-5-low,Claude Haiku 5.5,Low,Anthropic,system,2026-10-07,2.77777778,0.0079864325,,,,
+openai-gpt-6-1-sol-max,GPT-6.1 Sol,Max,OpenAI,system,2026-09-29,94.16666667,0.2537497833333333,52.72904007,7632.480056,96.17739072,3816.796008
+openai-gpt-6-1-sol-xhigh,GPT-6.1 Sol,XHigh,OpenAI,system,2026-09-29,91.66666667,0.1780897,39.92932041,9104.425822,96.37493343,4360.206418
+openai-gpt-6-1-sol-high,GPT-6.1 Sol,High,OpenAI,system,2026-09-29,91.66666667,0.1346867,26.71728484,9757.61782,94.9936256,5403.981038
+openai-gpt-6-1-sol-medium,GPT-6.1 Sol,Medium,OpenAI,system,2026-09-29,86.66666667,0.10037736666666666,10.56876467,7369.782166,91.02346102,5834.913158
+openai-gpt-6-1-sol-low,GPT-6.1 Sol,Low,OpenAI,system,2026-09-29,76.66666667,0.08553803333333333,3.92438466,7110.559762,82.7870673,6622.199092
+anthropic-claude-sonnet-5-5-xhigh,Claude Sonnet 5.5,XHigh,Anthropic,system,2026-09-28,83.88888889,0.5461994833333333,24.31040801,7394.466286,72.44170309,8169.902276
+anthropic-claude-sonnet-5-5-high,Claude Sonnet 5.5,High,Anthropic,system,2026-09-28,67.36111111,0.27675473333333334,1.20307652,5487.227968,35.47664602,10244.13243
+anthropic-claude-sonnet-5-5-medium,Claude Sonnet 5.5,Medium,Anthropic,system,2026-09-28,32.77777778,0.15537473333333332,0.39610833,4839.68249,4.88755491,5250.163516
+anthropic-claude-sonnet-5-5-low,Claude Sonnet 5.5,Low,Anthropic,system,2026-09-28,24.02777778,0.10923548333333331,0.4047513,4756.680228,0.62445677,4796.883118
+openai-gpt-6-sol-max,GPT-6 Sol,Max,OpenAI,system,2026-09-22,89.58333333,0.43889828333333336,4.62356819,5554.493172,23.02805673,8721.949674
+openai-gpt-6-sol-xhigh,GPT-6 Sol,XHigh,OpenAI,system,2026-09-22,78.05555556,0.2772293333333333,1.79762696,5105.623836,9.45333406,6906.642396
+openai-gpt-6-sol-high,GPT-6 Sol,High,OpenAI,system,2026-09-22,68.88888889,0.2027366833333333,0.89943899,5072.447082,5.85566376,5908.428836
+openai-gpt-6-sol-medium,GPT-6 Sol,Medium,OpenAI,system,2026-09-22,57.77777778,0.14762708333333333,0.41861231,4863.795116,4.93024605,5889.174868
+openai-gpt-6-sol-low,GPT-6 Sol,Low,OpenAI,system,2026-09-22,31.52777778,0.10085821666666668,0.12649234,4752.004208,1.76191543,4745.286212
+openai-gpt-6-sol-none,GPT-6 Sol,None,OpenAI,system,2026-09-22,1.66666667,0.0740642,0.28377424,4655.549962,1.20591643,4233.770312
+openai-gpt-6-luna-max,GPT-6 Luna,Max,OpenAI,system,2026-09-22,59.30555556,0.06181100083333333,0.10360998,262.2377791,0.58683869,237.1428722
+openai-gpt-6-luna-xhigh,GPT-6 Luna,XHigh,OpenAI,system,2026-09-22,41.94444444,0.032297893333333334,0.16413334,262.6844075,0.50728863,223.1720005
+openai-gpt-6-luna-high,GPT-6 Luna,High,OpenAI,system,2026-09-22,31.38888889,0.02336191,0.18024217,255.9792891,0.37847732,223.8952866
+openai-gpt-6-luna-medium,GPT-6 Luna,Medium,OpenAI,system,2026-09-22,18.05555556,0.012202668333333331,0.19415285,241.2797313,0.31612009,213.7199594
+openai-gpt-6-luna-low,GPT-6 Luna,Low,OpenAI,system,2026-09-22,4.58333333,0.005273818333333334,0.03291206,228.8330075,0.23748076,214.2910901
+openai-gpt-6-luna-none,GPT-6 Luna,None,OpenAI,system,2026-09-22,0,0.003699035,0.02791946,229.771042,0.04644044,205.0317159
+anthropic-claude-opus-5-5-max,Claude Opus 5.5,Max,Anthropic,system,2026-09-22,91.66666667,1.8517409666666669,,,,
+anthropic-claude-opus-5-5-xhigh,Claude Opus 5.5,XHigh,Anthropic,system,2026-09-22,92.5,0.6709066333333333,,,,
+anthropic-claude-opus-5-5-high,Claude Opus 5.5,High,Anthropic,system,2026-09-22,93.33333333,0.4078964666666667,,,,
+anthropic-claude-opus-5-5-medium,Claude Opus 5.5,Medium,Anthropic,system,2026-09-22,87.5,0.3369188,,,,
+anthropic-claude-opus-5-5-low,Claude Opus 5.5,Low,Anthropic,system,2026-09-22,70.13888889,0.2412718,,,,
+xai-grok-4-7-xhigh,Grok 4.7,XHigh,xAI,system,2026-09-21,61.38888889,2.0149060666666667,1.81625265,2731.577506,7.0164869,4575.921274
+xai-grok-4-7-high,Grok 4.7,High,xAI,system,2026-09-21,58.33333333,1.5490131,1.73322029,3741.649478,10.04798164,4773.782536
+xai-grok-4-7-medium,Grok 4.7,Medium,xAI,system,2026-09-21,58.75,1.4759098,1.70566438,3795.49477,8.37363709,5059.930398
+xai-grok-4-7-low,Grok 4.7,Low,xAI,system,2026-09-21,16.66666667,0.1736976,0.24696282,4814.88162,0.7739582,5753.573154
+deepseek-v4-1-flash-max,DeepSeek V4.1 Flash,Max,DeepSeek,system,2026-09-10,72.91666667,0.129383785,0.85166467,1164.9106122,2.68439163,1309.4644137
+deepseek-v4-1-flash-high,DeepSeek V4.1 Flash,High,DeepSeek,system,2026-09-10,67.5,0.1334164925,0.4846665,1005.7964823,3.1518487,1021.5134985
+deepseek-v4-1-flash-low,DeepSeek V4.1 Flash,Low,DeepSeek,system,2026-09-10,60.55555556,0.119041625,0.34514247,820.6333452,3.2643868,878.0226015
+deepseek-v4-1-flash-none,DeepSeek V4.1 Flash,None,DeepSeek,system,2026-09-10,1.25,0.010176125,0.34316945,734.7252066,0.48309353,648.4115616
+openai-gpt-6-astra-max,GPT-6 Astra,Max,OpenAI,system,2026-09-02,95.0,1.1194680833333333,62.74753647,27045.65234,98.55074289,17331.95327
+openai-gpt-6-astra-xhigh,GPT-6 Astra,XHigh,OpenAI,system,2026-09-02,93.33333333,0.8286855833333333,59.34295409,37317.38768,98.44155844,18147.19112
+openai-gpt-6-astra-high,GPT-6 Astra,High,OpenAI,system,2026-09-02,92.08333333,0.6680793333333334,54.81905164,40704.72283,99.94571232,18816.63138
+openai-gpt-6-astra-medium,GPT-6 Astra,Medium,OpenAI,system,2026-09-02,92.08333333,0.48009266666666667,38.5875745,48090.34599,98.43861309,19284.776630000004
+openai-gpt-6-astra-low,GPT-6 Astra,Low,OpenAI,system,2026-09-02,85.41666667,0.4162418333333333,17.4521904,38166.4703,98.02838166,21297.92231
+openai-gpt-6-astra-none,GPT-6 Astra,None,OpenAI,system,2026-09-02,59.58333333,0.3696743333333333,35.17788032,49791.11317,96.72021832,23456.66394
+google-gemini-3-8-flash-high,Gemini 3.8 Flash,High,Google,system,2026-09-02,89.16666667,0.3997294125,10.36627922,4398.2756895,35.00424335,4521.7983525
+google-gemini-3-8-flash-medium,Gemini 3.8 Flash,Medium,Google,system,2026-09-02,82.91666667,0.247787675,3.98780938,2727.66378825,24.20271806,3826.20432375
+google-gemini-3-8-flash-low,Gemini 3.8 Flash,Low,Google,system,2026-09-02,77.5,0.15445401875,5.98956049,2669.05677675,15.07193541,3158.10841125
+anthropic-claude-fable-5-1-max,Claude Fable 5.1,Max,Anthropic,system,2026-09-01,90.0,4.492348833333334,,,,
+anthropic-claude-fable-5-1-xhigh,Claude Fable 5.1,XHigh,Anthropic,system,2026-09-01,90.0,3.1202169166666667,,,,
+anthropic-claude-fable-5-1-high,Claude Fable 5.1,High,Anthropic,system,2026-09-01,88.75,1.6673061666666666,,,,
+anthropic-claude-fable-5-1-medium,Claude Fable 5.1,Medium,Anthropic,system,2026-09-01,86.25,1.2239411666666666,,,,
+anthropic-claude-fable-5-1-low,Claude Fable 5.1,Low,Anthropic,system,2026-09-01,78.33333333,0.9523265833333332,,,,
+zai-glm-5-3-flash-max,GLM-5.3-Flash,Max,Z.ai,system,2026-08-26,65.83333333,0.09331568458333334,,,,
+zai-glm-5-3-flash-high,GLM-5.3-Flash,High,Z.ai,system,2026-08-26,50.13888889,0.07734862875,,,,
+zai-glm-5-3-flash-low,GLM-5.3-Flash,Low,Z.ai,system,2026-08-26,27.91666667,0.05822348833333333,,,,
+dots-studio-dots3-note-prev-max,Dots3-Note Preview,Max,Dots Studio,system,2026-08-14,76.80555556,0.07665574466666666,,,,
+alibaba-qwen3-8-27b-xhigh,Qwen3.8-27B,XHigh,Alibaba,system,2026-08-14,42.36111111,0.44693965104166666,,,,
+alibaba-qwen3-8-27b-medium,Qwen3.8-27B,Medium,Alibaba,system,2026-08-14,13.19444444,0.28626693479166665,,,,
+alibaba-qwen3-8-27b-low,Qwen3.8-27B,Low,Alibaba,system,2026-08-14,22.77777778,0.23800800770833333,,,,
+alibaba-qwen3-8-27b-none,Qwen3.8-27B,None,Alibaba,system,2026-08-14,1.52777778,0.058918592916666665,,,,
+google-gemini-3-7-flash-high,Gemini 3.7 Flash,High,Google,system,2026-08-13,84.58333333,0.24944951875,,,,
+google-gemini-3-7-flash-medium,Gemini 3.7 Flash,Medium,Google,system,2026-08-13,63.75,0.115828425,,,,
+google-gemini-3-7-flash-low,Gemini 3.7 Flash,Low,Google,system,2026-08-13,52.91666667,0.07938655,,,,
+deepseek-v4-pro-0813-max,DeepSeek V4 Pro 0813,Max,DeepSeek,system,2026-08-13,61.25,0.597610915,,,,
+deepseek-v4-pro-0813-high,DeepSeek V4 Pro 0813,High,DeepSeek,system,2026-08-13,59.72222222,0.596943204,,,,
+deepseek-v4-pro-0813-low,DeepSeek V4 Pro 0813,Low,DeepSeek,system,2026-08-13,56.25,0.370258812,,,,
+deepseek-v4-pro-0813-none,DeepSeek V4 Pro 0813,None,DeepSeek,system,2026-08-13,0.83333333,0.040291977,,,,
+xai-grok-4-6-xhigh,Grok 4.6,XHigh,xAI,system,2026-08-12,67.08333333,0.7574904499999999,2.11213099,5475.336144,,
+xai-grok-4-6-high,Grok 4.6,High,xAI,system,2026-08-12,65.13888889,0.7338575666666665,,,,
+xai-grok-4-6-medium,Grok 4.6,Medium,xAI,system,2026-08-12,61.25,0.6586968666666668,,,,
+xai-grok-4-6-low,Grok 4.6,Low,xAI,system,2026-08-12,27.63888889,0.21240221666666667,,,,
+deepseek-v4-flash-0731-max,DeepSeek V4 Flash 0731,Max,DeepSeek,system,2026-07-31,61.38888889,0.041630344166666666,,,,
+deepseek-v4-flash-0731-high,DeepSeek V4 Flash 0731,High,DeepSeek,system,2026-07-31,57.22222222,0.0460376475,,,,
+deepseek-v4-flash-0731-low,DeepSeek V4 Flash 0731,Low,DeepSeek,system,2026-07-31,45.97222222,0.0206284715,,,,
+deepseek-v4-flash-0731-none,DeepSeek V4 Flash 0731,None,DeepSeek,system,2026-07-31,2.08333333,0.003760936833333333,,,,
+thinky-inkling-small-xhigh,Inkling Small,XHigh,Thinking Machines,system,2026-07-30,40.13888889,0.2325520125,,,,
+thinky-inkling-small-high,Inkling Small,High,Thinking Machines,system,2026-07-30,33.05555556,0.132909555,,,,
+thinky-inkling-small-medium,Inkling Small,Medium,Thinking Machines,system,2026-07-30,13.61111111,0.063789865,,,,
+thinky-inkling-small-low,Inkling Small,Low,Thinking Machines,system,2026-07-30,4.86111111,0.055898155,,,,
+thinky-inkling-small-minimal,Inkling Small,Minimal,Thinking Machines,system,2026-07-30,4.02777778,0.053033955,,,,
+thinky-inkling-small-none,Inkling Small,None,Thinking Machines,system,2026-07-30,0,0.010745875,,,,
+openai-gpt-5-6-luna-max-2026-07-30,GPT-5.6 Luna 2026-07-30,Max,OpenAI,system,2026-07-30,59.58333333,0.176717125,,,,
+openai-gpt-5-6-luna-xhigh-2026-07-30,GPT-5.6 Luna 2026-07-30,XHigh,OpenAI,system,2026-07-30,43.47222222,0.13048743,,,,
+openai-gpt-5-6-luna-high-2026-07-30,GPT-5.6 Luna 2026-07-30,High,OpenAI,system,2026-07-30,33.33333333,0.06253926,,,,
+openai-gpt-5-6-luna-medium-2026-07-30,GPT-5.6 Luna 2026-07-30,Medium,OpenAI,system,2026-07-30,7.36111111,0.02209704,,,,
+openai-gpt-5-6-luna-low-2026-07-30,GPT-5.6 Luna 2026-07-30,Low,OpenAI,system,2026-07-30,3.61111111,0.01362986,,,,
+openai-gpt-5-6-luna-none-2026-07-30,GPT-5.6 Luna 2026-07-30,None,OpenAI,system,2026-07-30,0.83333333,0.00818635,,,,
+anthropic-claude-opus-5-max,Claude Opus 5,Max,Anthropic,system,2026-07-24,90.42,2.06,,,,
+anthropic-claude-opus-5-high,Claude Opus 5,High,Anthropic,system,2026-07-24,88.33,1.45,30.15653839,20657.36924,,
+gemini-3-5-flash-lite-high,Gemini 3.5 Flash-Lite,High,Google,system,2026-07-21,10.27777778,0.1389963825,,,,
+gemini-3-5-flash-lite-medium,Gemini 3.5 Flash-Lite,Medium,Google,system,2026-07-21,5.27777778,0.04367807,,,,
+gemini-3-5-flash-lite-low,Gemini 3.5 Flash-Lite,Low,Google,system,2026-07-21,1.52777778,0.017051445,,,,
+gemini-3-5-flash-lite-minimal,Gemini 3.5 Flash-Lite,Minimal,Google,system,2026-07-21,0.83333333,0.014339924166666669,,,,
+gemini-3-6-flash-high,Gemini 3.6 Flash,High,Google,system,2026-07-21,60.41666667,0.30303983125,,,,
+gemini-3-6-flash-medium,Gemini 3.6 Flash,Medium,Google,system,2026-07-21,50.41666667,0.22775455,,,,
+gemini-3-6-flash-low,Gemini 3.6 Flash,Low,Google,system,2026-07-21,30.41666667,0.11148908125,,,,
+gemini-3-6-flash-minimal,Gemini 3.6 Flash,Minimal,Google,system,2026-07-21,2.63888889,0.03542026875,,,,
+xai-grok-4-5-high,Grok 4.5,High,xAI,system,2026-07-16,52.63888889,0.7845444666666667,0.3002071,6892.87,,
+xai-grok-4-5-medium,Grok 4.5,Medium,xAI,system,2026-07-16,52.63888889,0.7496696666666667,0.32158661,8525.307572,,
+xai-grok-4-5-low,Grok 4.5,Low,xAI,system,2026-07-16,33.05555556,0.4012832,0.2618883,8747.541894,,
+moonshot-kimi-k3-max,Kimi K3,Max,Moonshot AI,system,2026-07-16,60.41666667,1.592694025,,,,
+moonshot-kimi-k3-high,Kimi K3,High,Moonshot AI,system,2026-07-16,55.0,0.947222925,,,,
+moonshot-kimi-k3-low,Kimi K3,Low,Moonshot AI,system,2026-07-16,12.36111111,0.254138675,,,,
+thinky-inkling,Inkling,—,Thinking Machines,system,2026-07-15,36.52777778,0.6420766277310923,,,,
+openai-gpt-5-6-sol-max,GPT-5.6 Sol,Max,OpenAI,system,2026-07-09,92.5,1.4403327916666666,7.77740853,25064.114815,,
+openai-gpt-5-6-sol-xhigh,GPT-5.6 Sol,XHigh,OpenAI,system,2026-07-09,90.0,1.0419059583333334,6.99031708,19850.215495,,
+openai-gpt-5-6-sol-high,GPT-5.6 Sol,High,OpenAI,system,2026-07-09,85.41666667,0.73574025,2.14608388,15176.06685,,
+openai-gpt-5-6-sol-medium,GPT-5.6 Sol,Medium,OpenAI,system,2026-07-09,67.08333333,0.46686104166666664,1.06617747,12971.169665,,
+openai-gpt-5-6-sol-low,GPT-5.6 Sol,Low,OpenAI,system,2026-07-09,42.5,0.3199215,0.32849546,12805.599455,,
+openai-gpt-5-6-terra-max,GPT-5.6 Terra,Max,OpenAI,system,2026-07-09,82.5,1.068119875,0.80004073,7918.3147575,,
+openai-gpt-5-6-terra-xhigh,GPT-5.6 Terra,XHigh,OpenAI,system,2026-07-09,74.16666667,0.6924706875,0.64983603,6804.0417725,,
+openai-gpt-5-6-terra-high,GPT-5.6 Terra,High,OpenAI,system,2026-07-09,67.08333333,0.5507287916666667,0.48639057,5881.3865325,,
+openai-gpt-5-6-terra-medium,GPT-5.6 Terra,Medium,OpenAI,system,2026-07-09,37.5,0.26727775,0.08182566,5895.3054625,,
+openai-gpt-5-6-terra-low,GPT-5.6 Terra,Low,OpenAI,system,2026-07-09,18.75,0.170621375,0.01385281,5068.4817075,,
+openai-gpt-5-6-luna-max,GPT-5.6 Luna,Max,OpenAI,system,2026-07-09,58.05555556,0.6502344666666666,0.18070873,3189.415171,,
+openai-gpt-5-6-luna-xhigh,GPT-5.6 Luna,XHigh,OpenAI,system,2026-07-09,47.63888889,0.5425986333333334,0.02202004,2801.589938,,
+openai-gpt-5-6-luna-high,GPT-5.6 Luna,High,OpenAI,system,2026-07-09,29.30555556,0.2889863,0.10083429,2482.436957,,
+openai-gpt-5-6-luna-medium,GPT-5.6 Luna,Medium,OpenAI,system,2026-07-09,7.36111111,0.10647334166666668,0.17316017,2379.133944,,
+openai-gpt-5-6-luna-low,GPT-5.6 Luna,Low,OpenAI,system,2026-07-09,5.13888889,0.067077375,0.17093589,2307.492141,,
+glm-5.2,GLM-5.2,—,Z.ai,system,2026-06-13,22.775,0.2501,,,,
+anthropic-claude-fable-5-max,Claude Fable 5,Max,Anthropic,system,2026-06-09,89.16666667,5.449076,,,,
+anthropic-claude-fable-5-xhigh,Claude Fable 5,XHigh,Anthropic,system,2026-06-09,88.33333333,3.0043564166666665,,,,
+anthropic-claude-fable-5-high,Claude Fable 5,High,Anthropic,system,2026-06-09,87.5,2.435876416666667,,,,
+anthropic-claude-fable-5-medium,Claude Fable 5,Medium,Anthropic,system,2026-06-09,82.5,1.9269780833333336,,,,
+anthropic-claude-fable-5-low,Claude Fable 5,Low,Anthropic,system,2026-06-09,76.80555556,1.4489280833333331,,,,
+anthropic-opus-4-8-high,Claude Opus 4.8,High,Anthropic,system,2026-06-01,72.08333333,2.742477,1.52,10000,,
+anthropic-opus-4-8-medium,Claude Opus 4.8,Medium,Anthropic,system,2026-06-01,71.66666667,2.389620125,,,,
+anthropic-opus-4-8-low,Claude Opus 4.8,Low,Anthropic,system,2026-06-01,62.22222222,1.6817550833333332,,,,
+gemini-3-5-flash-high,Gemini 3.5 Flash,High,Google,system,2026-05-19,72.08333333,0.8502614,,,,
+gemini-3-5-flash-minimal,Gemini 3.5 Flash,Minimal,Google,system,2026-05-19,8.88888889,0.10741065,,,,
+gpt-5-5-pro-2026-04-23-xhigh,GPT-5.5 Pro,XHigh,OpenAI,system,2026-04-23,84.16666667,10.58515575,,,,
+gpt-5-5-pro-2026-04-23-high,GPT-5.5 Pro,High,OpenAI,system,2026-04-23,84.58333333,10.50794175,,,,
+openai-gpt-5-5-2026-04-23-high,GPT-5.5,High,OpenAI,system,2026-04-23,,,0.43182064,10000,,
+gpt-5-5-2026-04-22-thinking-xhigh,GPT-5.5,XHigh,OpenAI,system,2026-04-22,85.0,1.87,,,,
+gpt-5-5-2026-04-22-thinking-high,GPT-5.5,High,OpenAI,system,2026-04-22,83.33,1.45,,,,
+gpt-5-5-2026-04-22-thinking-medium,GPT-5.5,Medium,OpenAI,system,2026-04-22,70.42,0.86,,,,
+gpt-5-5-2026-04-22-thinking-low,GPT-5.5,Low,OpenAI,system,2026-04-22,33.33,0.35,,,,
+claude-4-7-max,Claude Opus 4.7,Max,Anthropic,system,2026-04-16,75.83,7.43,,,,
+anthropic-opus-4-7-high,Claude Opus 4.7,High,Anthropic,system,2026-04-16,,,0.18010126,10000,,
+claude-4-7-high,Claude Opus 4.7,High,Anthropic,system,2026-04-16,68.33,3.17,,,,
+claude-4-7-medium,Claude Opus 4.7,Medium,Anthropic,system,2026-04-16,67.5,2.96,,,,
+claude-4-7-low,Claude Opus 4.7,Low,Anthropic,system,2026-04-16,62.08,2.38,,,,
+gpt-5-4-mini-xhigh,GPT-5.4 Mini,XHigh,OpenAI,system,2026-03-17,18.9,0.75,,,,
+gpt-5-4-mini-high,GPT-5.4 Mini,High,OpenAI,system,2026-03-17,13.19,0.56,,,,
+gpt-5-4-mini-medium,GPT-5.4 Mini,Medium,OpenAI,system,2026-03-17,4.44,0.33,,,,
+gpt-5-4-mini-low,GPT-5.4 Mini,Low,OpenAI,system,2026-03-17,1.11,0.06,,,,
+gpt-5-4-nano-xhigh,GPT-5.4 Nano,XHigh,OpenAI,system,2026-03-17,5.69,0.16,,,,
+gpt-5-4-nano-high,GPT-5.4 Nano,High,OpenAI,system,2026-03-17,3.61,0.13,,,,
+gpt-5-4-nano-medium,GPT-5.4 Nano,Medium,OpenAI,system,2026-03-17,1.94,0.06,,,,
+gpt-5-4-nano-low,GPT-5.4 Nano,Low,OpenAI,system,2026-03-17,1.53,0.01,,,,
+grok-4.20-beta-0309b-reasoning,Grok 4.20 (Reasoning),—,xAI,system,2026-03-09,65.14,0.92,,,,
+gpt-5-4-xhigh,GPT-5.4,XHigh,OpenAI,system,2026-03-05,73.95,1.52,,,,
+gpt-5-4-high,GPT-5.4,High,OpenAI,system,2026-03-05,67.5,1.02,0.21,5187.41,,
+gpt-5-4-medium,GPT-5.4,Medium,OpenAI,system,2026-03-05,55.42,0.68,,,,
+gpt-5-4-low,GPT-5.4,Low,OpenAI,system,2026-03-05,29.17,0.27,,,,
+xai-grok-4-20-beta-0309-reasoning,Grok 4.20 (Beta Reasoning),—,xAI,system,2026-03-05,,,0.08658009,3775,,
+google-gemini-3-1-pro-preview,Gemini 3.1 Pro (Preview),—,Google,system,2026-03-05,,,0.42,2213.53,,
+gpt-5-4-pro-xhigh,GPT-5.4 Pro,XHigh,OpenAI,system,2026-03-04,83.33,16.41,,,,
+glm-5,GLM-5,—,Z.ai,system,2026-02-20,4.86,0.27,,,,
+gemini-3-1-pro-preview,Gemini 3.1 Pro (Preview),—,Google,system,2026-02-19,77.08333333,0.9381853666666666,,,,
+claude_sonnet_4_6_max,Claude Sonnet 4.6,Max,Anthropic,system,2026-02-17,58.33333333,2.7178665,,,,
+claude_sonnet_4_6_high,Claude Sonnet 4.6,High,Anthropic,system,2026-02-17,60.41666667,2.6965669,,,,
+gemini-3-deep-think-preview,Gemini 3 Deep Think (Preview) ²,—,Google,system,2026-02-12,45.13888889,77.16309638,,,,
+gemini_3_deep_think_022026,Gemini 3 Deep Think (2/26),—,Google,system,2026-02-12,84.58333333,13.6213,,,,
+minimax-m2.5,MiniMax M2.5,—,Minimax,system,2026-02-12,4.86,0.17,,,,
+claude-opus-4-6-thinking-120K-max,Claude Opus 4.6 (120K),Max,Anthropic,system,2026-02-05,68.75,3.6409827916666666,,,,
+claude-opus-4-6-thinking-120K-high,Claude Opus 4.6 (120K),High,Anthropic,system,2026-02-05,69.16666667,3.471947375,,,,
+claude-opus-4-6-thinking-120K-medium,Claude Opus 4.6 (120K),Medium,Anthropic,system,2026-02-05,66.25,2.6755115833333334,,,,
+claude-opus-4-6-thinking-120K-low,Claude Opus 4.6 (120K),Low,Anthropic,system,2026-02-05,64.58333333,2.2507308333333333,,,,
+anthropic-opus-4-6-max-effort,Claude Opus 4.6,Max,Anthropic,system,2026-02-05,,,0.51,8866.2,,
+johan_land_gpt_5_2_refine,GPT-5.2 (Refinement),—,johan_land,system,2026-02-03,72.9,38.99,,,,
+kimi-k2.5,Kimi K2.5,—,Moonshot AI,system,2026-01-27,11.81,0.28,,,,
+gemini-3-flash-preview-thinking-high,Gemini 3 Flash (Preview),High,Google,system,2025-12-17,33.61111111,0.231405225,,,,
+gemini-3-flash-preview-thinking-medium,Gemini 3 Flash (Preview),Medium,Google,system,2025-12-17,12.77777778,0.08240902916666666,,,,
+gemini-3-flash-preview-thinking-low,Gemini 3 Flash (Preview),Low,Google,system,2025-12-17,1.25,0.024947375,,,,
+gemini-3-flash-preview-thinking-minimal,Gemini 3 Flash (Preview),Minimal,Google,system,2025-12-17,3.33333333,0.02051575,,,,
+gpt-5-2-2025-12-11-thinking-xhigh,GPT-5.2,XHigh,OpenAI,system,2025-12-11,52.91666667,1.8349040208333336,,,,
+gpt-5-2-2025-12-11-thinking-high,GPT-5.2,High,OpenAI,system,2025-12-11,43.33333333,1.39304108125,,,,
+gpt-5-2-2025-12-11-thinking-medium,GPT-5.2,Medium,OpenAI,system,2025-12-11,26.66666667,0.7593592416666667,,,,
+gpt-5-2-2025-12-11-thinking-low,GPT-5.2,Low,OpenAI,system,2025-12-11,9.72222222,0.2641757708333333,,,,
+gpt-5-2-2025-12-11-thinking-none,GPT-5.2,—,OpenAI,system,2025-12-11,0.83333333,0.08180057083333334,,,,
+gpt-5-2-pro-2025-12-11-high,GPT-5.2 Pro,High,OpenAI,system,2025-12-11,54.16666667,15.589999074999998,,,,
+gpt-5-2-pro-2025-12-11-medium,GPT-5.2 Pro,Medium,OpenAI,system,2025-12-11,38.47222222,8.9928,,,,
+poetiq-arc-agi-gemini-3-d_v1,Gemini 3 Pro (Refinement),—,poetiq,system,2025-12-04,54.0,30.568,,,,
+deepseek-v3.2,DeepSeek V3.2,—,DeepSeek,system,2025-12-01,4.03,0.12,,,,
+claude-opus-4-5-20251101-thinking-64k,Claude Opus 4.5,64K,Anthropic,system,2025-11-24,37.63888889,2.4023670416666665,,,,
+claude-opus-4-5-20251101-thinking-16k,Claude Opus 4.5,16K,Anthropic,system,2025-11-24,22.77777778,0.786674875,,,,
+claude-opus-4-5-20251101-thinking-8k,Claude Opus 4.5,8K,Anthropic,system,2025-11-24,13.88888889,0.47843545833333334,,,,
+claude-opus-4-5-20251101-thinking-none,Claude Opus 4.5,None,Anthropic,system,2025-11-24,7.77777778,0.21516408333333337,,,,
+gemini-3-pro-preview,Gemini 3 Pro,—,Google,system,2025-11-18,31.11111111,0.8109162166666667,,,,
+gpt-5-1-2025-11-13-thinking-high,GPT-5.1,High,OpenAI,system,2025-11-13,17.63888889,1.1606858125,,,,
+gpt-5-1-2025-11-13-thinking-medium,GPT-5.1,Medium,OpenAI,system,2025-11-13,6.52777778,0.41714003125,,,,
+gpt-5-1-2025-11-13-thinking-low,GPT-5.1,Low,OpenAI,system,2025-11-13,1.94444444,0.12903397916666667,,,,
+gpt-5-1-2025-11-13-thinking-none,GPT-5.1,None,OpenAI,system,2025-11-13,0.41666667,0.058130979166666666,,,,
+claude-haiku-4-5-20251001-thinking-32k,Claude Haiku 4.5,Thinking 32K,Anthropic,system,2025-10-15,4.02777778,0.37663555,,,,
+claude-haiku-4-5-20251001-thinking-16k,Claude Haiku 4.5,Thinking 16K,Anthropic,system,2025-10-15,2.77777778,0.13921084166666667,,,,
+claude-haiku-4-5-20251001-thinking-8k,Claude Haiku 4.5,Thinking 8K,Anthropic,system,2025-10-15,1.66666667,0.09088984166666668,,,,
+claude-haiku-4-5-20251001-thinking-1k,Claude Haiku 4.5,Thinking 1K,Anthropic,system,2025-10-15,1.25,0.047114441666666666,,,,
+claude-haiku-4-5-20251001,Claude Haiku 4.5,—,Anthropic,system,2025-10-15,1.25,0.0426,,,,
+trm-2025-10-07,Tiny Recursion Model (TRM),—,bespoke,system,2025-10-07,6.25,2.1,,,,
+gpt-5-pro-2025-10-06,GPT-5 Pro,—,OpenAI,system,2025-10-06,18.33333333,7.14320425,,,,
+claude-sonnet-4-5-20250929-thinking-32k,Claude Sonnet 4.5,Thinking 32K,Anthropic,system,2025-09-29,13.61111111,0.75888565,,,,
+claude-sonnet-4-5-20250929-thinking-16k,Claude Sonnet 4.5,Thinking 16K,Anthropic,system,2025-09-29,6.94444444,0.3499046,,,,
+claude-sonnet-4-5-20250929-thinking-8k,Claude Sonnet 4.5,Thinking 8K,Anthropic,system,2025-09-29,6.94444444,0.23493265,,,,
+claude-sonnet-4-5-20250929-thinking-1k,Claude Sonnet 4.5,Thinking 1K,Anthropic,system,2025-09-29,5.83333333,0.1423774,,,,
+claude-sonnet-4-5-20250929,Claude Sonnet 4.5,—,Anthropic,system,2025-09-29,3.75,0.12950945,,,,
+grok-4-fast-reasoning,Grok 4 (Fast Reasoning),—,xAI,system,2025-09-19,5.27777778,0.06099421583333333,,,,
+gpt-5-2025-08-07-high,GPT-5,High,OpenAI,system,2025-08-07,9.86111111,0.7302,,,,
+gpt-5-2025-08-07-medium,GPT-5,Medium,OpenAI,system,2025-08-07,7.49,0.4486,,,,
+gpt-5-2025-08-07-low,GPT-5,Low,OpenAI,system,2025-08-07,1.94444444,0.1895903125,,,,
+gpt-5-2025-08-07-minimal,GPT-5,Minimal,OpenAI,system,2025-08-07,0,0.05618628125,,,,
+gpt-5-mini-2025-08-07-high,GPT-5 Mini,High,OpenAI,system,2025-08-07,4.44444444,0.1977,,,,
+gpt-5-mini-2025-08-07-medium,GPT-5 Mini,Medium,OpenAI,system,2025-08-07,4.02777778,0.0629,,,,
+gpt-5-mini-2025-08-07-low,GPT-5 Mini,Low,OpenAI,system,2025-08-07,0.83333333,0.01891611875,,,,
+gpt-5-mini-2025-08-07-minimal,GPT-5 Mini,Minimal,OpenAI,system,2025-08-07,1.66666667,0.00936545,,,,
+gpt-5-nano-2025-08-07-high,GPT-5 Nano,High,OpenAI,system,2025-08-07,2.5,0.0295,,,,
+gpt-5-nano-2025-08-07-medium,GPT-5 Nano,Medium,OpenAI,system,2025-08-07,0.83333333,0.012988887916666667,,,,
+gpt-5-nano-2025-08-07-low,GPT-5 Nano,Low,OpenAI,system,2025-08-07,0,0.0032460704166666667,,,,
+gpt-5-nano-2025-08-07-minimal,GPT-5 Nano,Minimal,OpenAI,system,2025-08-07,0,0.002436525,,,,
+jeremy_sept_2025,Grok 4 (Refinement),—,j_berman,system,2025-08-07,29.44,30.4,,,,
+qwen3-235b-a22b-instruct-2507,Qwen3-235B-A22B Instruct (25/07),—,Alibaba,system,2025-07-25,1.25,0.0043805715,,,,
+grok-4-0709,Grok 4 (Thinking),—,xAI,system,2025-07-09,15.975,2.1297909,,,,
+gemini-2-5-pro-2025-06-17-thinking-32k,Gemini 2.5 Pro,Thinking 32K,Google,system,2025-06-17,4.86111111,0.75695271875,,,,
+gemini-2-5-pro-2025-06-17-thinking-16k,Gemini 2.5 Pro,Thinking 16K,Google,system,2025-06-17,4.02777778,0.7144785729166667,,,,
+gemini-2-5-pro-2025-06-17-thinking-8k,Gemini 2.5 Pro,Thinking 8K,Google,system,2025-06-17,2.91666667,0.4438975520833333,,,,
+gemini-2-5-pro-2025-06-17-thinking-1k,Gemini 2.5 Pro,Thinking 1K,Google,system,2025-06-17,0,0.08853415625,,,,
+o3-pro-2025-06-10-high,o3-pro,High,OpenAI,system,2025-06-10,4.86111111,7.5516,,,,
+o3-pro-2025-06-10-medium,o3-pro,Medium,OpenAI,system,2025-06-10,1.94444444,4.7441,,,,
+o3-pro-2025-06-10-low,o3-pro,Low,OpenAI,system,2025-06-10,1.94444444,2.2293,,,,
+magistral-small-2506,Magistral Small,—,Mistral,system,2025-06-10,0,0.04835635,,,,
+magistral-medium-2506,Magistral Medium,—,Mistral,system,2025-06-10,0,0.09977936666666666,,,,
+magistral-medium-2506-thinking,Magistral Medium (Thinking),—,Mistral,system,2025-06-10,0,0.1147808,,,,
+deepseek_r1_0528-openrouter,DeepSeek R1 (05/28),—,DeepSeek,system,2025-05-28,1.11111111,0.052291472,,,,
+codex-mini-latest,Codex Mini (Latest),—,OpenAI,system,2025-05-23,1.25,0.23,,,,
+claude-sonnet-4-20250514-thinking-16k-bedrock,Claude Sonnet 4,Thinking 16K,Anthropic,system,2025-05-22,5.83333333,0.4776305,,,,
+claude-sonnet-4-20250514-thinking-8k-bedrock,Claude Sonnet 4,Thinking 8K,Anthropic,system,2025-05-22,2.08333333,0.2609613,,,,
+claude-sonnet-4-20250514-thinking-1k,Claude Sonnet 4,Thinking 1K,Anthropic,system,2025-05-22,0.83333333,0.14010775,,,,
+claude-sonnet-4-20250514,Claude Sonnet 4,—,Anthropic,system,2025-05-22,1.25,0.1250834,,,,
+claude-opus-4-20250514-thinking-16k,Claude Opus 4,Thinking 16K,Anthropic,system,2025-05-22,8.61111111,1.928428875,,,,
+claude-opus-4-20250514-thinking-8k,Claude Opus 4,Thinking 8K,Anthropic,system,2025-05-22,4.44444444,1.137629125,,,,
+claude-opus-4-20250514-thinking-1k,Claude Opus 4,Thinking 1K,Anthropic,system,2025-05-22,0,0.7315285,,,,
+claude-opus-4-20250514,Claude Opus 4,—,Anthropic,system,2025-05-22,1.25,0.628158875,,,,
+gemini-2-5-flash-preview-05-20-thinking-24k,Gemini 2.5 Flash (Preview),Thinking 24K,Google,system,2025-05-20,2.5,0.3137681975,,,,
+gemini-2-5-flash-preview-05-20-thinking-16k,Gemini 2.5 Flash (Preview),Thinking 16K,Google,system,2025-05-20,1.94444444,0.31201300583333336,,,,
+gemini-2-5-flash-preview-05-20-thinking-8k,Gemini 2.5 Flash (Preview),Thinking 8K,Google,system,2025-05-20,2.08333333,0.19609571708333337,,,,
+gemini-2-5-flash-preview-05-20-thinking-1k,Gemini 2.5 Flash (Preview),Thinking 1K,Google,system,2025-05-20,2.08333333,0.029201853333333333,,,,
+gemini-2-5-flash-preview-05-20,Gemini 2.5 Flash (Preview),—,Google,system,2025-05-20,1.66666667,0.056033725,,,,
+o3-2025-04-16-high,o3,High,OpenAI,system,2025-04-16,6.52777778,0.8339,,,,
+o3-2025-04-16-medium,o3,Medium,OpenAI,system,2025-04-16,2.98,0.4787,,,,
+o3-2025-04-16-low,o3,Low,OpenAI,system,2025-04-16,1.99,0.2343,,,,
+o4-mini-2025-04-16-high,o4-mini,High,OpenAI,system,2025-04-16,6.11111111,0.856,,,,
+o4-mini-2025-04-16-medium,o4-mini,Medium,OpenAI,system,2025-04-16,2.36,0.23108323333333333,,,,
+o4-mini-2025-04-16-low,o4-mini,Low,OpenAI,system,2025-04-16,1.67,0.05001058333333333,,,,
+gpt-4-1-nano-2025-04-14,GPT-4.1 Nano,—,OpenAI,system,2025-04-14,0,0.0036044783333333335,,,,
+gpt-4-1-mini-2025-04-14,GPT-4.1 Mini,—,OpenAI,system,2025-04-14,0,0.013882366666666666,,,,
+gpt-4-1-2025-04-14,GPT-4.1,—,OpenAI,system,2025-04-14,0.42,0.06911236666666666,,,,
+Llama-4-Maverick-17B-128E-Instruct-FP8-together,Llama 4 Maverick,—,Meta,system,2025-04-05,0,0.012129976333333334,,,,
+Llama-4-Scout-17B-16E-Instruct-together,Llama 4 Scout,—,Meta,system,2025-04-05,0,0.0062399345,,,,
+gpt-4-5-2025-02-27,GPT-4.5,—,OpenAI,system,2025-02-27,0.8,2.1,,,,
+Claude 3.7 Thinking 16K,Claude Sonnet 3.7,16K,Anthropic,system,2025-02-24,0.7,0.51,,,,
+Claude 3.7 Thinking 8K,Claude Sonnet 3.7,8K,Anthropic,system,2025-02-24,0.9,0.36,,,,
+Claude 3.7 Thinking 1K,Claude Sonnet 3.7,1K,Anthropic,system,2025-02-24,0.4,0.14,,,,
+Claude 3.7,Claude Sonnet 3.7,—,Anthropic,system,2025-02-24,0,0.12,,,,
+grok-3-openrouter,Grok 3,—,xAI,system,2025-02-19,0,0.14209675,,,,
+grok-3-mini-beta-low-openrouter,Grok 3 Mini,Low,xAI,system,2025-02-19,0.41666667,0.0130114,,,,
+Gemini 1.5 Pro,Gemini 1.5 Pro,—,Google,system,2025-02-15,0.8,0.04,,,,
+Gemini 2.0 Flash,Gemini 2.0 Flash,—,Google,system,2025-02-02,1.3,0.004,,,,
+o3-mini-2025-01-31-medium,o3-mini,Medium,OpenAI,system,2025-01-31,2.08,0.2842684166666667,,,,
+o3-mini-2025-01-31-low,o3-mini,Low,OpenAI,system,2025-01-31,0,0.0623,,,,
+R1,DeepSeek R1,—,DeepSeek,system,2025-01-20,1.3,0.08,,,,
+gpt-4o-2024-11-20,GPT-4o,—,OpenAI,system,2024-11-20,0,0.08,,,,
+ARChitects,ARChitects,—,ARC Prize 2024,prior_competition,2024-11-03,2.5,0.2,,,,
+NVARC_2025,NVARC,—,ARC Prize 2025,prior_competition,2024-11-03,27.64,0.2,,,,
+o1-mini-2024-09-12,o1-mini,—,OpenAI,system,2024-09-12,0.83,0.19070520333333332,,,,
+o1-preview-2024-09-12,o1-preview,—,OpenAI,system,2024-09-12,1.25,2.125498,,,,
+gpt-4o-mini-2024-07-18,GPT-4o Mini,—,OpenAI,system,2024-07-18,0,0.01,,,,
+Icecuber,Icecuber,—,ARC Prize 2024,prior_competition,2023-11-03,1.6,0.13,,,,
+2025_human_panel,Human Panel,—,Human,human,,100,17,,,,

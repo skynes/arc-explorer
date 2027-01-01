@@ -1,0 +1,11 @@
+rank,model,effort,resolved_pct,plus_minus_pp,pass_at_3_pct,usd_per_problem,tokens_per_problem,cached_pct
+1,Gemini 4 Neon,high,82.7,0.33,87.0,3.93,10893491,94.9
+2,GPT-6.3 Astra,high,79.3,0.88,83.0,1.87,1808507,93.1
+3,GPT-6.2 Astra,high,78.3,2.33,84.0,2.30,2271102,94.0
+4,Fable 5.2,high,78.0,0.58,84.0,6.83,8463407,95.1
+5,GPT-6.2 Sol,high,72.7,1.20,81.0,0.51,1835003,92.5
+6,Opus 5.5,high,68.3,0.67,82.0,1.31,2206774,93.0
+7,DeepSeek-V4.1 Flash,max,55.0,1.53,73.0,0.15,13714808,96.7
+8,GLM-5.4,max,48.7,1.20,73.0,2.58,8514925,96.6
+9,Kimi K3.1 Pro,max,43.8,1.17,64.0,1.32,2915277,88.4
+10,Qwen4-35B-A3B,xhigh,29.7,2.40,49.0,0.14,29913571,98.6

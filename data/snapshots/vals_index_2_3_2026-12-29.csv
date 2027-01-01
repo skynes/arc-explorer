@@ -1,0 +1,42 @@
+rank,model,accuracy_pct,usd_per_test,tokens_display,duration_display
+1,GPT-6.3 Astra,71.74,19.70,16.75m,56m38s
+2,Claude Fable 5.2,70.35,17.93,31.31m,43m42s
+3,Claude Opus 5.6,70.03,10.98,14.70m,28m40s
+4,Gemini 4 Neon,69.76,7.36,15.12m,31m17s
+5,Claude Sonnet 5.5,69.67,16.17,78.57m,1h26m
+6,Gemini 4 Carbon,69.27,10.51,18.27m,47m46s
+7,Claude Opus 5.5,68.60,24.93,59.83m,1h23m
+8,Claude Sonnet 5.6,68.28,6.10,19.32m,26m05s
+9,Gemini 4 Hydrogen,67.30,7.69,41.21m,32m11s
+10,GPT-6.2 Astra,66.91,10.66,7.17m,52m08s
+11,GPT-6.2 Sol,65.00,3.17,8.37m,41m39s
+12,Gemini Helium,63.55,1.66,5.37m,9m10s
+13,Wonder,63.27,10.64,33.18m,35m22s
+14,GPT-6.1 Sol,62.55,3.45,9.40m,44m25s
+15,MiniMax-M4,61.90,2.35,26.91m,1h00m
+16,Muse Ember 1.1,61.72,0.14,39.25m,29m11s
+17,DeepSeek V4.1 Flash 1214,61.46,0.87,70.06m,37m52s
+18,Kimi K3.1 Pro,61.15,6.42,20.12m,1h04m
+19,Mistral 5 Flash,60.25,0.88,26.30m,29m28s
+20,GPT-6.1 Terra,59.84,2.93,17.58m,39m46s
+21,DeepSeek V4.1 Flash 1017,59.70,0.66,43.89m,39m51s
+22,Mistral 5 Nano,58.87,0.50,31.28m,27m57s
+23,Muse Ember,58.41,0.15,23.13m,15m02s
+24,Ergo 1.0 (12/11/26),57.48,2.43,49.05m,43m39s
+25,Claude Haiku 5.5,57.18,3.17,38.13m,50m03s
+26,Muse Glimmer 1.5 30B,56.78,0.71,13.74m,44m58s
+27,Ergo 1.0,56.59,2.18,39.35m,57m51s
+28,GLM 5.4,56.09,6.39,23.94m,39m44s
+29,Mistral Large 4,54.58,3.71,23.42m,47m43s
+30,Inkling 2 Small,54.39,3.51,108.42m,50m37s
+31,Step 5 Preview,53.28,3.59,33.65m,1h05m
+32,MiniMax-M3.1-Flash,51.88,0.66,31.79m,43m37s
+33,Kimi K3,51.15,6.97,15.32m,1h15m
+34,GLM 5.3 Flash,49.57,2.05,62.40m,1h03m
+35,Muse Spark Open,45.58,4.75,10.00m,1h22m
+36,Inkling 2 Mini,44.10,3.20,107.56m,47m14s
+37,Beam 1.0,41.65,,5.95m,7m28s
+38,Mercury 3,41.57,0.48,20.32m,22m04s
+39,Nemotron 3.5 Super VL,29.68,0.63,10.97m,8m34s
+40,Inkling,28.31,1.85,7.55m,17m11s
+41,Inkling Small,26.62,0.40,5.38m,16m23s

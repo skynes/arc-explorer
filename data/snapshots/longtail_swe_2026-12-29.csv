@@ -1,0 +1,12 @@
+rank,model,effort,context,pass1_pct,sem_pp,pass3_pct,all3_pct,mean_tokens_display,mean_steps
+1,Opus 5.5,high,1M,82.0,1.2,89.6,74.3,4.5M,53
+2,GPT 6.1 Sol,high,1M,81.8,0.7,85.6,76.7,1.8M,27
+3,Kimi K3.1 Pro,max,1M,77.2,1.5,87.1,64.4,5.6M,50
+4,GPT 5.6 Sol,high,1M,76.2,1.3,87.6,63.9,2.8M,34
+5,DeepSeek V4.1 Flash 1017,max,1M,75.9,0.9,86.1,64.4,21.2M,159
+6,Kimi K3,max,1M,72.1,1.4,82.2,60.4,17.9M,154
+7,GPT 5.6 Luna,xhigh,1M,71.8,0.6,84.2,57.4,13.0M,77
+8,DeepSeek V4 Flash,high,1M,56.8,1.6,72.8,39.6,26.5M,200
+9,GLM-5.3-Flash,max,262K,48.4,0.8,70.3,23.8,38.3M,314
+10,Qwen 3.8 27B,xhigh,262K,42.9,0.8,62.9,20.8,23.1M,214
+11,Qwen 3.6 27B,thinking,262K,16.5,0.7,23.8,9.4,7.2M,113

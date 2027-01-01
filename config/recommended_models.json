@@ -6,7 +6,7 @@
     "name": "ARC-AGI-2",
     "evaluation": "ARC Prize Verified semi-private",
     "source": "https://arcprize.org/leaderboard",
-    "note": "Escalation scores are effort-specific. ARC-AGI-3 Standard is reported separately, never averaged with ARC-AGI-2."
+    "note": "Static reasoning only. Never combine ARC-AGI-2 and agent scores."
   },
   "deepseek_comparison": "results/deepseek_flash_2026-12-29.ru.md",
   "economy": {
@@ -20,7 +20,8 @@
       "output_usd_per_million_tokens": 0.18,
       "model_page": "https://openrouter.ai/deepseek/deepseek-v4-flash-0731"
     },
-    "route_hint": "Lowest ARC cost per solve among these reasoning routes; check provider rates first."
+    "route_hint": "Lowest ARC cost per solve among these reasoning routes; check provider rates first.",
+    "arc_model_id": "deepseek-v4-flash-0731-max"
   },
   "default-efficient": {
     "name": "DeepSeek V4.1 Flash 1214",
@@ -33,7 +34,8 @@
       "output_usd_per_million_tokens": 0.1,
       "model_page": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214"
     },
-    "route_hint": "Use for well-defined tasks with a smaller reasoning budget."
+    "route_hint": "Use for well-defined tasks with a smaller reasoning budget.",
+    "arc_model_id": "deepseek-v4-1-flash-1214-low"
   },
   "default": {
     "name": "DeepSeek V4.1 Flash 1214",
@@ -46,47 +48,124 @@
       "output_usd_per_million_tokens": 0.1,
       "model_page": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214"
     },
-    "route_hint": "Use for general tasks. Check tool reliability, latency and provider pricing before deployment.",
+    "route_hint": "General static tasks; no ARC-AGI-3 result for High. Use agent routes for interactive work.",
     "reason": "Higher ARC-AGI-2 score than 1214 Low at lower task cost than 1214 Max.",
     "community_arc_score_pct": null,
-    "arc_median_pct": 78.89
+    "arc_median_pct": 78.89,
+    "arc_model_id": "deepseek-v4-1-flash-1214-high"
   },
   "thinking-efficient": {
     "name": "GPT-6.1 Sol",
     "openrouter_id": "openai/gpt-6.1-sol",
     "reasoning_effort": "high",
-    "official_arc_score_pct": 91.7,
-    "official_arc_cost_usd_per_task": 0.135,
-    "route_hint": "Lower-cost reasoning before escalating to Max."
+    "official_arc_score_pct": 91.67,
+    "official_arc_cost_usd_per_task": 0.134687,
+    "route_hint": "Lower-cost reasoning before escalating to Max.",
+    "arc_model_id": "openai-gpt-6-1-sol-high"
   },
   "thinking": {
     "name": "GPT-6.1 Sol",
     "openrouter_id": "openai/gpt-6.1-sol",
     "reasoning_effort": "max",
     "reason": "Retained OpenAI escalation. Validate Claude Opus 5.6 Low on production workloads before switching providers.",
-    "official_arc_score_pct": 94.2,
-    "official_arc_cost_usd_per_task": 0.254,
+    "official_arc_score_pct": 94.17,
+    "official_arc_cost_usd_per_task": 0.25375,
     "openrouter": {
       "input_usd_per_million_tokens": 2.0,
       "output_usd_per_million_tokens": 10.0,
       "model_page": "https://openrouter.ai/openai/gpt-6.1-sol"
     },
-    "route_hint": "Escalate for hard tasks, repeated default-model failure, or low-confidence results; prioritize quality over cost within the high-quality tier."
+    "route_hint": "Escalate for hard tasks, repeated default-model failure, or low-confidence results; prioritize quality over cost within the high-quality tier.",
+    "arc_model_id": "openai-gpt-6-1-sol-max"
   },
   "frontier": {
-    "name": "GPT-6.3 Astra",
-    "openrouter_id": "openai/gpt-6.3-astra",
-    "reasoning_effort": "max",
-    "official_arc_score_pct": 95.8,
-    "official_arc_cost_usd_per_task": 0.66,
-    "route_hint": "Highest ARC-AGI-2 score in the selected comparison, not the ARC-AGI-3 leader."
+    "name": "GPT-6.2 Astra",
+    "openrouter_id": "openai/gpt-6.2-astra",
+    "reasoning_effort": "xhigh",
+    "official_arc_score_pct": 95.83,
+    "official_arc_cost_usd_per_task": 0.499623,
+    "route_hint": "Lowest cost among tied ARC-AGI-2 leaders. Not the agent frontier.",
+    "arc_model_id": "openai-gpt-6-2-astra-xhigh"
   },
   "secondary_escalation": {
-    "name": "GPT-6.3 Astra",
-    "openrouter_id": "openai/gpt-6.3-astra",
+    "name": "GPT-6.2 Astra",
+    "openrouter_id": "openai/gpt-6.2-astra",
+    "reasoning_effort": "xhigh",
+    "official_arc_score_pct": 95.83,
+    "official_arc_cost_usd_per_task": 0.499623,
+    "route_hint": "Compatibility alias for frontier.",
+    "arc_model_id": "openai-gpt-6-2-astra-xhigh"
+  },
+  "agent_benchmark": {
+    "name": "ARC-AGI-3",
+    "evaluation": "Semi-Private",
+    "primary": "standard",
+    "secondary": "adapter",
+    "cost_unit": "USD per run",
+    "note": "Adapter requires a compatible harness, not just an effort setting. Agent recommendations are provisional."
+  },
+  "rankings": {
+    "reasoning": "results/arc_reasoning_2026-12-29.csv",
+    "agents": "results/arc_agents_2026-12-29.csv"
+  },
+  "routes": {
+    "reasoning": [
+      "economy",
+      "default-efficient",
+      "default",
+      "thinking-efficient",
+      "thinking",
+      "frontier"
+    ],
+    "agents": [
+      "agent-efficient",
+      "agent",
+      "agent-advanced",
+      "agent-frontier"
+    ]
+  },
+  "agent-efficient": {
+    "name": "GPT-6.1 Sol",
+    "openrouter_id": "openai/gpt-6.1-sol",
+    "reasoning_effort": "high",
+    "arc_model_id": "openai-gpt-6-1-sol-high",
+    "standard_pct": 26.72,
+    "standard_run_usd": 9757.62,
+    "adapter_pct": 94.99,
+    "adapter_run_usd": 5403.98,
+    "route_hint": "Lower effort experiment only. Max was cheaper per ARC run."
+  },
+  "agent": {
+    "name": "GPT-6.1 Sol",
+    "openrouter_id": "openai/gpt-6.1-sol",
     "reasoning_effort": "max",
-    "official_arc_score_pct": 95.8,
-    "official_arc_cost_usd_per_task": 0.66,
-    "route_hint": "Compatibility alias for frontier."
+    "arc_model_id": "openai-gpt-6-1-sol-max",
+    "standard_pct": 52.73,
+    "standard_run_usd": 7632.48,
+    "adapter_pct": 96.18,
+    "adapter_run_usd": 3816.8,
+    "route_hint": "Default interactive candidate. Verify state handling on your workload."
+  },
+  "agent-advanced": {
+    "name": "Claude Opus 5.6",
+    "openrouter_id": "anthropic/claude-opus-5.6",
+    "reasoning_effort": "low",
+    "arc_model_id": "anthropic-claude-opus-5-6-low",
+    "standard_pct": 76.64,
+    "standard_run_usd": 15108.57,
+    "adapter_pct": 99.13,
+    "adapter_run_usd": 8683.97,
+    "route_hint": "Lower effort Opus alternative, not proven cheaper than XHigh."
+  },
+  "agent-frontier": {
+    "name": "Claude Opus 5.6",
+    "openrouter_id": "anthropic/claude-opus-5.6",
+    "reasoning_effort": "xhigh",
+    "arc_model_id": "anthropic-claude-opus-5-6-xhigh",
+    "standard_pct": 86.56,
+    "standard_run_usd": 12008.19,
+    "adapter_pct": 100.0,
+    "adapter_run_usd": 7612.66,
+    "route_hint": "Highest ARC-AGI-3 Standard score; also first on Adapter after cost tie-break."
   }
 }

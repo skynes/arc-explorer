@@ -1,0 +1,6 @@
+rank,ram_class_gb,device,model,runtime,backend,quant,prefill_tps,decode_tps,source
+1,4,Redmi 9A,smollm2-135m,llama.cpp,cpu,Q4_0,11.64,5.76,local_android_2026-12-29.csv
+2,4,Redmi 9A,gemma3-270m,llama.cpp,cpu,Q4_0,11.72,4.65,local_android_2026-12-29.csv
+3,4,Redmi 9A,smollm2-360m,llama.cpp,cpu,Q4_0,5.39,2.95,local_android_2026-12-29.csv
+4,4,Redmi 9A,qwen3-0.6b,llama.cpp,cpu,Q4_0,3.31,1.68,local_android_2026-12-29.csv
+5,4,Redmi 9A,qwen3-1.7b,llama.cpp,cpu,Q4_0,1.78,1.07,local_android_2026-12-29.csv

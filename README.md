@@ -1,23 +1,42 @@
 # ARC-explorer
 
+[Five external benchmarks (RU)](results/five_benchmarks_2026-12-29.ru.md) · [CSV](results/external_routes_2026-12-29.csv)
+
+[Six benchmarks: hidden rules, tools and memory (RU)](results/p0_benchmarks_2026-12-29.ru.md)
+
+[Seven benchmarks: coding, UI, search and user sessions (RU)](results/p1_benchmarks_2026-12-29.ru.md) · [Research references (RU)](references/README.md)
+
+[Four agent environments (RU)](results/agent_environments_2026-12-29.ru.md) · [On-device AI: recommendations and comparison (RU)](references/local-ai/README.md)
+
 ## Routing and ARC results · 2026-12-29
 
 Use DeepSeek V4.1 Flash 1214 High by default. [Sol / Astra / Opus](results/model_comparison_2026-12-29.md) · [JSON](config/recommended_models.json)
 
 DeepSeek research (RU): [ARC costs](results/deepseek_flash_2026-12-29.ru.md) · [Public Eval](results/deepseek_public_2026-12-29.ru.md) · [providers and user reports](results/deepseek_providers_2026-12-29.ru.md)
 
-| Route | Model | Effort | ARC-AGI-2 | USD/task | ARC-AGI-3 Standard |
-|---|---|---|---:|---:|---:|
-| `economy` | DeepSeek V4 Flash 0731 | Max | 61.39% | $0.042 | — |
-| `default-efficient` | DeepSeek V4.1 Flash 1214 | Low | 73.19% | $0.061 | — |
-| `default` | DeepSeek V4.1 Flash 1214 | High | 78.89% | $0.075 | — |
-| `thinking-efficient` | GPT-6.1 Sol | High | 91.67% | $0.135 | 26.72% |
-| `thinking` | GPT-6.1 Sol | Max | 94.17% | $0.254 | 52.73% |
-| `frontier` | GPT-6.3 Astra | Max | 95.83% | $0.660 | 82.96% |
-| Candidate · ARC-AGI-2 | Claude Opus 5.6 | Low | 95.00% | $0.214 | 76.64% |
-| Candidate · ARC-AGI-3 | Claude Opus 5.6 | XHigh | 93.75% | $0.275 | 86.56% |
+### 1. [Static reasoning · ARC-AGI-2](results/arc_reasoning_2026-12-29.csv)
 
-`last.json` only lists the default and thinking IDs. Use the full configuration for reasoning effort. A dash means no matching Standard result.
+| Route | Model | Effort | ARC-AGI-2 | USD/task |
+|---|---|---|---:|---:|
+| `economy` | DeepSeek V4 Flash 0731 | Max | 61.39% | $0.042 |
+| `default-efficient` | DeepSeek V4.1 Flash 1214 | Low | 73.19% | $0.061 |
+| `default` | DeepSeek V4.1 Flash 1214 | High | 78.89% | $0.075 |
+| `thinking-efficient` | GPT-6.1 Sol | High | 91.67% | $0.135 |
+| `thinking` | GPT-6.1 Sol | Max | 94.17% | $0.254 |
+| `frontier` | GPT-6.2 Astra | XHigh | 95.83% | $0.500 |
+
+### 2. [Interactive agents · ARC-AGI-3](results/arc_agents_2026-12-29.csv)
+
+| Route | Model | Effort | Standard | USD/run | Adapter | USD/run |
+|---|---|---|---:|---:|---:|---:|
+| `agent-efficient` | GPT-6.1 Sol | High | 26.72% | $9758 | 94.99% | $5404 |
+| `agent` | GPT-6.1 Sol | Max | 52.73% | $7632 | 96.18% | $3817 |
+| `agent-advanced` | Claude Opus 5.6 | Low | 76.64% | $15109 | 99.13% | $8684 |
+| `agent-frontier` | Claude Opus 5.6 | XHigh | 86.56% | $12008 | 100.00% | $7613 |
+
+Agent routes are provisional. Standard is the baseline; Adapter needs compatible state management. Lower effort did not reduce run costs here. `last.json` only holds static default and thinking IDs.
+
+[ConceptARC-100 · BALROG · Terminal-Bench 4.1](results/related_benchmarks_2026-12-29.ru.md) · [ARC Prize 2026](results/arc_year_2026-12-29.ru.md)
 
 Sol Max stays `thinking` pending a workload check of Opus 5.6 Low, which was cheaper and more accurate on ARC-AGI-2.
 
@@ -108,7 +127,7 @@ Each run can record score, token usage, reported cost, provider, retries, errors
 - **GPT-6.1 Sol** is the highest-quality option in this table and remains the `thinking` escalation model, but it is expensive.
 - Use DeepSeek V4.1 Flash 1214 High by default. `default-efficient` → 1214 Low.
 - **GPT-6 Luna** is retained as a general-agent compatibility fallback when predictable behavior, tool workflows, or output-heavy economics matter more than the current ARC/value ranking.
-- **GPT-6.3 Astra** is the current frontier escalation in the 2026-12-14 external snapshot; the historical ARC table still records the older GPT-6 Astra row separately.
+- **GPT-6.3 Astra** was the frontier candidate in the 2026-12-14 external snapshot; the historical ARC table still records the older GPT-6 Astra row separately.
 - `economy` → 0731 Max minimizes ARC cost per solve among these routes, not necessarily API spend.
 - **MiMo-V2.6-Flash** remains an unverified community candidate; its low estimated cost is attractive but its evidence is only one independent observation.
 - **Space Bunny Alpha** is an experimental free-preview candidate from an anonymous provider and is not a production recommendation.
@@ -125,7 +144,7 @@ DeepSeek research (RU): [ARC costs](results/deepseek_flash_2026-12-29.ru.md) · 
 `default` and `thinking` are role-based routes, not a claim that one model wins every workload.
 
 - **Default = cheapest effective model.** For this snapshot, the effectiveness floor is `Σ ARC median ≥ 65%` plus at least official or independent evidence; community-only/free-preview rows do not qualify for the production default. Compute `Σ ARC median` as the median of official and community scores when both exist, or the available score otherwise. Among qualifying models, choose the lowest estimated cost for the standard `20k input / 4k output` profile. Re-check tool calling, structured output, latency, provider reliability, and current price before production use.
-- Keep effort-specific ARC-AGI-2 scores and task costs separate from ARC-AGI-3 Standard scores and total run costs. Exclude Provider Adapter results.
+- Sort each protocol by score, then lower cost. Never average ARC-2, Standard and Adapter.
 - Compare actual provider prices before using an economy route.
 
 ## Research snapshots

@@ -1,0 +1,4 @@
+model,interface,successes,tasks,success_pct
+gemini-3-flash-preview,Browser Use text,873,1260,69.3
+qwen-3.5-plus,vision,619,1260,49.1
+kimi-k2.5,vision,578,1260,45.9

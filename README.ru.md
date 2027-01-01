@@ -1,23 +1,50 @@
 # ARC-explorer
 
+[Карта источников и очередь проверки](results/benchmark_catalog_2026-12-29.ru.md) · [Каталог CSV](data/snapshots/benchmark_catalog_2026-12-29.csv)
+
+[Пять внешних проверок: LiveBench, Vending-Bench, HLE-Diamond, Vals и Artificial Analysis](results/five_benchmarks_2026-12-29.ru.md) · [CSV](results/external_routes_2026-12-29.csv)
+
+[Шесть проверок: скрытые правила, инструменты и память](results/p0_benchmarks_2026-12-29.ru.md)
+
+[Семь проверок: код, интерфейсы, поиск и сессии пользователей](results/p1_benchmarks_2026-12-29.ru.md) · [Справочник проектов и источников](references/README.md)
+
+[Четыре агентные среды](results/agent_environments_2026-12-29.ru.md) · [Локальный ИИ на устройствах: рекомендации и сравнение](references/local-ai/README.md)
+
+[Пять рейтингов Android: 4, 6, 8, 12 и 16+ ГБ RAM](results/local_ai_ram_2026-12-29.ru.md)
+
+[OCR и голос: модели и сценарии](results/local_ocr_voice_2026-12-29.ru.md) · [Neron Bench: предложение](references/local-ai/neron-bench.ru.md)
+
+[Итоги ARC Prize 2026: призёры, модели и все заявки сообщества по ARC-AGI-2 и ARC-AGI-3](results/arc_year_2026-12-29.ru.md)
+
 ## Маршруты и результаты ARC · 2026-12-29
 
 Основной маршрут — DeepSeek V4.1 Flash 1214 High. [Sol / Astra / Opus](results/model_comparison_2026-12-29.ru.md) · [JSON](config/recommended_models.json)
 
 Исследования DeepSeek: [экономика ARC](results/deepseek_flash_2026-12-29.ru.md) · [Public Eval](results/deepseek_public_2026-12-29.ru.md) · [провайдеры и пользовательские замеры](results/deepseek_providers_2026-12-29.ru.md)
 
-| Маршрут | Модель | Режим | ARC-AGI-2 | USD/задачу | ARC-AGI-3 Standard |
-|---|---|---|---:|---:|---:|
-| `economy` | DeepSeek V4 Flash 0731 | Max | 61.39% | $0.042 | — |
-| `default-efficient` | DeepSeek V4.1 Flash 1214 | Low | 73.19% | $0.061 | — |
-| `default` | DeepSeek V4.1 Flash 1214 | High | 78.89% | $0.075 | — |
-| `thinking-efficient` | GPT-6.1 Sol | High | 91.67% | $0.135 | 26.72% |
-| `thinking` | GPT-6.1 Sol | Max | 94.17% | $0.254 | 52.73% |
-| `frontier` | GPT-6.3 Astra | Max | 95.83% | $0.660 | 82.96% |
-| Кандидат · ARC-AGI-2 | Claude Opus 5.6 | Low | 95.00% | $0.214 | 76.64% |
-| Кандидат · ARC-AGI-3 | Claude Opus 5.6 | XHigh | 93.75% | $0.275 | 86.56% |
+### 1. [Статические задачи · ARC-AGI-2](results/arc_reasoning_2026-12-29.csv)
 
-В `last.json` только ID для `default` и `thinking`. Режимы рассуждения указаны в полной конфигурации. Прочерк означает отсутствие результата Standard для этого режима.
+| Маршрут | Модель | Режим | ARC-AGI-2 | USD/задачу |
+|---|---|---|---:|---:|
+| `economy` | DeepSeek V4 Flash 0731 | Max | 61.39% | $0.042 |
+| `default-efficient` | DeepSeek V4.1 Flash 1214 | Low | 73.19% | $0.061 |
+| `default` | DeepSeek V4.1 Flash 1214 | High | 78.89% | $0.075 |
+| `thinking-efficient` | GPT-6.1 Sol | High | 91.67% | $0.135 |
+| `thinking` | GPT-6.1 Sol | Max | 94.17% | $0.254 |
+| `frontier` | GPT-6.2 Astra | XHigh | 95.83% | $0.500 |
+
+### 2. [Интерактивные агенты · ARC-AGI-3](results/arc_agents_2026-12-29.csv)
+
+| Маршрут | Модель | Режим | Standard | USD/run | Adapter | USD/run |
+|---|---|---|---:|---:|---:|---:|
+| `agent-efficient` | GPT-6.1 Sol | High | 26.72% | $9758 | 94.99% | $5404 |
+| `agent` | GPT-6.1 Sol | Max | 52.73% | $7632 | 96.18% | $3817 |
+| `agent-advanced` | Claude Opus 5.6 | Low | 76.64% | $15109 | 99.13% | $8684 |
+| `agent-frontier` | Claude Opus 5.6 | XHigh | 86.56% | $12008 | 100.00% | $7613 |
+
+Маршруты агентов предварительные. Основной режим — Standard. Для Adapter нужна поддержка сохранения состояния. Меньший уровень рассуждения здесь не снизил стоимость прогона. В `last.json` остаются только ID статических `default` и `thinking`.
+
+[ConceptARC-100 · BALROG · Terminal-Bench 4.1](results/related_benchmarks_2026-12-29.ru.md) · [ARC Prize 2026](results/arc_year_2026-12-29.ru.md)
 
 Sol Max остаётся в `thinking` до проверки Opus 5.6 Low на рабочих задачах. На ARC-AGI-2 Opus Low оказался дешевле и точнее.
 
@@ -103,7 +130,7 @@ python -m pytest -q
 `default` и `thinking` — это роли маршрутизации, а не утверждение, что одна модель выигрывает любую нагрузку.
 
 - **Default = самая дешёвая эффективная модель.** В этом срезе порог эффективности — `Σ ARC median ≥ 65%` и хотя бы official или independent evidence; community-only/free-preview строки не подходят для production default. `Σ ARC median` — медиана official и community, если доступны обе оценки, иначе доступная оценка. Среди прошедших порог кандидатов выбирается минимальная оценочная стоимость для профиля `20k input / 4k output`. Перед production нужно перепроверить tool calling, structured output, latency, стабильность provider и цену.
-- Сравниваем режимы отдельно. Не смешиваем баллы и цену задачи ARC-AGI-2 с баллами и ценой полного прогона ARC-AGI-3 Standard. Исключаем Provider Adapter.
+- Сортируем по баллу, при равенстве — по меньшей стоимости. Не усредняем ARC-2, Standard и Adapter.
 - Перед выбором бюджетного маршрута сравните фактические тарифы провайдеров.
 
 ## Отчёты

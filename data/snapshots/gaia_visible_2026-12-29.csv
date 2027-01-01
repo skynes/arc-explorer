@@ -1,0 +1,101 @@
+agent,family,organization,avg_pct,level1_pct,level2_pct,level3_pct,submitted
+Keen AgenticOS V1.1,Deepseek，Kimi，Claude,KeenData,94.35,97.85,93.71,89.8,2026-11-03
+Shadow Harness V8.01,GPT Claude Grok Gemini DeepSeek,Shadow,94.02,98.92,91.82,91.84,2026-10-12
+OmniSeek_Preview_v1.2,"Qwen4-Max, GPT-5.5, Gemini3.7 Flash",Alibaba Enterprise Intelligence & HKUST(GZ),94.02,98.92,92.45,89.8,2026-11-27
+Kun Agent v1.1,"GPT, Gemini",DIDI Fintech,94.02,98.92,90.57,95.92,2026-11-16
+Keen AgenticOS V1.0,Deepseek，Kimi，Claude,KeenData,94.02,96.77,93.71,89.8,2026-10-29
+Ops-Agentic-Search-2.0,"Qwen3.8 max, DeepSeek v4 pro, Claude Opus 5",,93.69,98.92,93.08,85.71,2026-09-22
+OmniSeek_Preview_v1.1,"Qwen3.8 Max, GPT-5.5, Gemini3.7 Flash",Alibaba Enterprise Intelligence & HKUST(GZ),93.36,98.92,91.19,89.8,2026-10-30
+CustomGPT.ai Research Lab v44,"CustomGPT.ai enterprise agent, Claude, Gemini, GPT",CustomGPT.ai,93.36,97.85,91.82,89.8,2026-06-03
+Kun Agent v1.0,,DIDI Fintech FTE,93.36,96.77,90.57,95.92,2026-11-16
+Co-Sight Pro v1.0.1,"ZTE Nebula LLM, Gemini 3.1 Pro, GPT 5.5, Claude Opus 4.7",ZTE-AICloud,93.02,97.85,91.82,87.76,2026-05-16
+Shadow Harness V3.01,GPT Claude Grok Gemini DeepSeek,Shadow,93.02,97.85,91.19,89.8,2026-10-11
+1028-9,,,93.02,95.7,92.45,89.8,2026-10-28
+1028-7,,,93.02,95.7,92.45,89.8,2026-10-28
+Shadow Harness V2.01,GPT Claude Grok Gemini DeepSeek,Shadow,93.02,97.85,91.19,89.8,2026-10-10
+Shadow Harness V7.01,GPT Claude Grok Gemini DeepSeek,Shadow,93.02,97.85,91.19,89.8,2026-10-12
+Shadow Harness V5.01,GPT Claude Gemini DeepSeek Grok,Shadow,93.02,97.85,91.19,89.8,2026-10-11
+Shadow Harness V6.01,GPT Claude Gemini DeepSeek Grok,Shadow,93.02,97.85,91.19,89.8,2026-10-12
+Shadow Harness V4.01,GPT Claude Gemini DeepSeek,Shadow,93.02,97.85,91.19,89.8,2026-10-11
+,,DDDD1111,93.02,96.77,91.82,89.8,2026-07-08
+Keen AgenticOS,Deeepseek ，Kimi，Claude,KeenData,93.02,95.7,92.45,89.8,2026-10-29
+Shadow Harness V1.05,GPT Claude Grok Gemini DeepSeek,Shadow,92.69,97.85,91.19,87.76,2026-10-08
+1028-8,,,92.69,95.7,91.82,89.8,2026-10-28
+Shadow Harness V 1.04,GPT Claude Gemini DeepSeek,Shadow,92.69,97.85,91.19,87.76,2026-10-08
+1028-1,,,92.69,95.7,91.82,89.8,2026-10-28
+Shadow Harness V1.07,Grok GPT Claude DeepSeek,Shadow,92.69,97.85,91.19,87.76,2026-10-09
+SHAPARTNER V1.01,GPT Claude Gemini DeepSeek,SHAPARTNER,92.36,95.7,91.19,89.8,2026-10-10
+OPS-Agentic-Search,"Qwen, Claude 4.6, GPT 5, DeepSeek 3.2, Gemini 3 Pro, Kimi K2.5",Alibaba Cloud,92.36,98.92,90.57,85.71,2026-03-11
+1027-8,,,92.36,95.7,91.19,89.8,2026-10-27
+1027-6,,,92.36,95.7,91.19,89.8,2026-10-27
+1026-1,,,92.36,95.7,91.19,89.8,2026-10-26
+1026-4,,,92.36,95.7,91.19,89.8,2026-10-26
+1023-9,,,92.36,95.7,91.19,89.8,2026-10-23
+1026-7,,,92.36,95.7,91.19,89.8,2026-10-26
+1026-8,,,92.36,95.7,91.19,89.8,2026-10-26
+1027-2,,,92.36,95.7,91.19,89.8,2026-10-27
+SHAPARTNER V1.02,GPT Claude Gemini DeepSeek Grok,SHAPARTNER,92.36,96.77,91.19,87.76,2026-10-10
+1027-1,,,92.36,95.7,91.19,89.8,2026-10-27
+Shadow Harness V14,GPT Claude Grok,Shadow,92.36,97.85,91.19,85.71,2026-09-22
+1028-2,,,92.36,95.7,91.19,89.8,2026-10-28
+1026-9,,,92.36,95.7,91.19,89.8,2026-10-26
+1027-7,,,92.36,95.7,91.19,89.8,2026-10-27
+1027-9,,,92.36,95.7,91.19,89.8,2026-10-27
+1023-6,,,92.03,95.7,91.19,87.76,2026-10-23
+Co-Sight Pro v1.0.0,"ZTE Nebula LLM, claude-opus-4.7, gemini-3.1-pro-preview",ZTE-AICloud,92.03,96.77,90.57,87.76,2026-05-11
+Shadow Harness V13,Claude GPT Grok,Shadow Harness,92.03,97.85,91.19,83.67,2026-09-21
+1023-4,,,92.03,95.7,91.19,87.76,2026-10-23
+1028-5,,,92.03,95.7,90.57,89.8,2026-10-28
+1028-6,,,92.03,95.7,90.57,89.8,2026-10-28
+Favonis Agent (2026-11),Favon,Favonis,92.03,96.77,91.19,85.71,2026-11-27
+AuraAi,Claude,AI,92.03,96.77,89.94,89.8,2026-05-27
+CustomGPT.ai Research Lab v43,Claude,CustomGPT.ai,92.03,96.77,90.57,87.76,2026-05-23
+OmniSeek_Preview_v1,"Qwen3.8 Max, GPT-5.5, Gemini3.7 Flash",Alibaba Enterprise Intelligence & HKUST(GZ),92.03,98.92,88.68,89.8,2026-10-23
+CustomGPT.ai Research Lab v41,"Claude, GPT, Gemini",CustomGPT.ai,92.03,96.77,89.94,89.8,2026-05-22
+Cobra Agent Orch,"GPT 5.5, Gemini 3 Pro, Claude Opus 4.8",Dalpha Inc,92.03,98.92,88.68,89.8,2026-06-23
+SHAPARTNER V11,GPT Claude Gemini DeepSeek,SHAPARTNER,92.03,97.85,90.57,85.71,2026-09-22
+CustomGPT.ai Research Lab V42,CustomGPT.ai Enterprise Agents,CustomGPT.ai,92.03,96.77,89.94,89.8,2026-05-22
+1023-7,,,91.69,95.7,91.19,85.71,2026-10-23
+1023-5,,,91.69,95.7,91.19,85.71,2026-10-23
+1023-3,,,91.69,95.7,91.19,85.71,2026-10-23
+Cobra Agent_v3.2,GPT 5.5,Dalpha Inc,91.69,98.92,88.68,87.76,2026-06-23
+agent V1.0,claude,,91.69,92.47,91.82,89.8,2026-10-13
+1023-8,,,91.69,95.7,91.19,85.71,2026-10-23
+work1.0,gpt,,91.69,92.47,91.82,89.8,2026-10-13
+1020-9,,,91.69,95.7,91.19,85.71,2026-10-20
+gangkou-2,,,91.69,95.7,91.19,85.71,2026-10-22
+Shadow Harness V11,Claude GPT Grok,Shadow,91.69,97.85,90.57,83.67,2026-09-19
+Shadow Harness V15,Claude GPT Gemini,Shadow,91.69,97.85,90.57,83.67,2026-09-23
+Shadow Harness V1.06,GPT Claude Gemini DeepSeek,Shadow,91.69,95.7,91.19,85.71,2026-10-08
+Shadow Harness V1.03,Grok GPT,Shadow,91.69,97.85,90.57,83.67,2026-10-07
+pdd,calude,,91.69,92.47,91.82,89.8,2026-10-13
+gangkou,,,91.69,95.7,91.19,85.71,2026-10-22
+gangkou2,,,91.69,95.7,91.19,85.71,2026-10-22
+1023-2,,,91.69,95.7,91.19,85.71,2026-10-23
+CustomGPT.ai Research Lab v39,Claude,CustomGPT.ai,91.69,96.77,89.94,87.76,2026-05-21
+openJiuwen-deepagent,"GPT5, Gemini-3-Pro",openJiuwen,91.69,98.92,88.68,87.76,2026-02-09
+Shadow Harness V1.09,GPT Claude Gemini DeepSeek Grok,Shadow,91.69,94.62,91.19,87.76,2026-10-09
+Cobra Agent_v3.3,GPT 5.5,Dalpha Inc,91.69,98.92,88.68,87.76,2026-06-23
+Cobra Agent_v3.2.2,GPT 5.5,Dalpha Inc,91.69,98.92,88.68,87.76,2026-06-23
+Cobra Agent_v3.2.3,GPT 5.5,Dalpha Inc,91.69,98.92,88.68,87.76,2026-06-23
+Cobra Agent_v3.1,GPT 5.5,Dalpha Inc,91.69,98.92,88.68,87.76,2026-06-23
+Cobra Agent_v3.2.1,GPT 5.5,Dalpha Inc,91.69,98.92,88.68,87.76,2026-06-23
+DTRSI-V17,GPT Claude,Ant Digital Technologies,91.69,97.85,89.31,87.76,2026-11-13
+Lemon,"GPT5, Gemini-3-pro, o3",LR AILab of Lenovo CTO Org,91.36,96.77,89.31,87.76,2026-02-06
+CustomGPT.ai Research Lab v34,Claude,CustomGPT.ai,91.36,96.77,89.31,87.76,2026-05-19
+1021-1,,,91.36,94.62,91.19,85.71,2026-10-21
+CustomGPT.ai Research Lab v35,Claude,CustomGPT.ai,91.36,96.77,89.31,87.76,2026-05-20
+1020-8,,,91.36,94.62,91.19,85.71,2026-10-20
+1021-4,,,91.36,94.62,91.19,85.71,2026-10-21
+hengliang,,,91.36,95.7,91.19,83.67,2026-10-22
+1026-3,,,91.36,95.7,89.31,89.8,2026-10-26
+DTRSI-V13,GPT Claude,Ant Digital Technologies,91.36,97.85,88.68,87.76,2026-11-11
+Cobra Agent_v3.4,GPT 5.5,Dalpha Inc,91.36,98.92,87.42,89.8,2026-06-23
+Cobra Agent_v3.0,GPT 5.5,Dalpha Inc,91.36,98.92,88.05,87.76,2026-06-22
+1021-5,,,91.36,94.62,91.19,85.71,2026-10-21
+Cobra Agent_2.7,GPT 5.5,Dalpha Inc,91.36,98.92,88.05,87.76,2026-06-19
+Shadow Harness V1.02,Claude GPT,Shadow,91.36,97.85,89.94,83.67,2026-10-07
+Cobra Agent_v2.7,GPT 5.5,Dalpha Inc,91.36,98.92,88.05,87.76,2026-06-22
+1020-6,,,91.36,94.62,91.19,85.71,2026-10-20
+Shapartner V6,Grok Claude,Shapartne,91.03,96.77,89.94,83.67,2026-09-19
+Shadow Harness V9,Claude GPT Grok,Shadow,91.03,96.77,90.57,81.63,2026-09-18

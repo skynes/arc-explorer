@@ -1,0 +1,7 @@
+rank,ram_class_gb,device,model,runtime,backend,quant,prefill_tps,decode_tps,source
+1,8,Galaxy S23,smollm2-135m,llama.cpp,cpu,Q4_0,793.38,204.47,local_android_2026-12-29.csv
+2,8,Galaxy S23,gemma3-270m,llama.cpp,cpu,Q4_0,799.19,132.53,local_android_2026-12-29.csv
+3,8,Galaxy S23,smollm2-360m,llama.cpp,cpu,Q4_0,366.37,95.24,local_android_2026-12-29.csv
+4,8,Galaxy S23,qwen3-0.6b,llama.cpp,cpu,Q4_0,231.98,49.8,local_android_2026-12-29.csv
+5,8,Galaxy S23,qwen3-1.7b,llama.cpp,cpu,Q4_0,119.22,24.37,local_android_2026-12-29.csv
+6,8,Galaxy S23,qwen3-4b-instruct-2507,llama.cpp,cpu,Q4_0,44.5,10.85,local_android_2026-12-29.csv

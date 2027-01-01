@@ -1,0 +1,7 @@
+rank,ram_class_gb,device,model,runtime,backend,quant,prefill_tps,decode_tps,source
+1,12,OnePlus 8 Pro,smollm2-135m,llama.cpp,cpu,Q4_0,922.28,151.48,local_android_2026-12-29.csv
+2,12,OnePlus 8 Pro,gemma3-270m,llama.cpp,cpu,Q4_0,1012.74,83.98,local_android_2026-12-29.csv
+3,12,OnePlus 8 Pro,smollm2-360m,llama.cpp,cpu,Q4_0,377.22,75.54,local_android_2026-12-29.csv
+4,12,OnePlus 8 Pro,qwen3-0.6b,llama.cpp,cpu,Q4_0,262.03,47.64,local_android_2026-12-29.csv
+5,12,OnePlus 8 Pro,qwen3-1.7b,llama.cpp,cpu,Q4_0,106.17,21.82,local_android_2026-12-29.csv
+6,12,OnePlus 8 Pro,qwen3-4b-instruct-2507,llama.cpp,cpu,Q4_0,41.37,9.91,local_android_2026-12-29.csv

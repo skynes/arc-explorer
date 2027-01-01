@@ -1,0 +1,340 @@
+model_id,model,effort,arc2_rank,arc2_pct,arc2_task_usd
+openai-gpt-6-2-astra-xhigh,GPT-6.2 Astra,XHigh,1,95.83333333,0.4996228
+openai-gpt-6-3-astra-max,GPT-6.3 Astra,Max,2,95.83333333,0.6603951333333337
+openai-gpt-6-2-astra-max,GPT-6.2 Astra,Max,3,95.83333333,0.9695151333333332
+anthropic-claude-opus-5-6-max,Claude Opus 5.6,Max,4,95.41666667,0.7438952999999999
+anthropic-claude-opus-5-6-low,Claude Opus 5.6,Low,5,95.0,0.2135303666666667
+openai-gpt-6-astra-max,GPT-6 Astra,Max,6,95.0,1.1194680833333333
+openai-gpt-6-2-astra-high,GPT-6.2 Astra,High,7,94.58333333,0.4082521333333333
+openai-gpt-6-1-sol-max,GPT-6.1 Sol,Max,8,94.16666667,0.2537497833333333
+google-gemini-4-carbon-medium,Gemini 4 Carbon,Medium,9,94.16666667,0.37522218333333335
+openai-gpt-6-3-astra-xhigh,GPT-6.3 Astra,XHigh,10,94.16666667,0.4155381333333333
+anthropic-claude-opus-5-6-xhigh,Claude Opus 5.6,XHigh,11,93.75,0.2754383000000001
+google-gemini-4-neon-low,Gemini 4 Neon,Low,12,93.75,0.3222297
+google-gemini-4-neon-medium,Gemini 4 Neon,Medium,13,93.75,0.594503275
+anthropic-claude-fable-5-2-xhigh,Claude Fable 5.2,XHigh,14,93.75,0.9832189333333332
+google-gemini-4-neon-xhigh,Gemini 4 Neon,XHigh,15,93.75,2.6909847
+anthropic-claude-opus-5-6-high,Claude Opus 5.6,High,16,93.33333333,0.2329679666666668
+openai-gpt-6-2-astra-medium,GPT-6.2 Astra,Medium,17,93.33333333,0.30885013333333333
+openai-gpt-6-3-astra-high,GPT-6.3 Astra,High,18,93.33333333,0.34702499999999986
+anthropic-claude-opus-5-5-high,Claude Opus 5.5,High,19,93.33333333,0.4078964666666667
+openai-gpt-6-astra-xhigh,GPT-6 Astra,XHigh,20,93.33333333,0.8286855833333333
+google-gemini-4-neon-high,Gemini 4 Neon,High,21,93.33333333,1.11844325
+anthropic-claude-opus-5-6-medium,Claude Opus 5.6,Medium,22,92.5,0.2181861333333334
+anthropic-claude-opus-5-5-xhigh,Claude Opus 5.5,XHigh,23,92.5,0.6709066333333333
+google-gemini-4-hydrogen-xhigh,Gemini 4 Hydrogen,XHigh,24,92.5,1.2632810375
+openai-gpt-5-6-sol-max,GPT-5.6 Sol,Max,25,92.5,1.4403327916666666
+anthropic-claude-fable-5-2-max,Claude Fable 5.2,Max,26,92.5,2.813521
+anthropic-claude-sonnet-5-6-high,Claude Sonnet 5.6,High,27,92.08333333,0.19572961666666677
+openai-gpt-6-astra-medium,GPT-6 Astra,Medium,28,92.08333333,0.48009266666666667
+openai-gpt-6-astra-high,GPT-6 Astra,High,29,92.08333333,0.6680793333333334
+google-gemini-4-carbon-high,Gemini 4 Carbon,High,30,92.08333333,0.6838793166666667
+openai-gpt-6-1-sol-high,GPT-6.1 Sol,High,31,91.66666667,0.1346867
+openai-gpt-6-1-sol-xhigh,GPT-6.1 Sol,XHigh,32,91.66666667,0.1780897
+openai-gpt-6-2-astra-low,GPT-6.2 Astra,Low,33,91.66666667,0.27486446666666664
+anthropic-claude-opus-5-5-max,Claude Opus 5.5,Max,34,91.66666667,1.8517409666666669
+google-gemini-4-argon-high,Gemini 4 Argon,High,35,91.25,0.3248761333333333
+anthropic-claude-sonnet-5-6-max,Claude Sonnet 5.6,Max,36,91.25,0.7517141666666671
+anthropic-claude-opus-5-max,Claude Opus 5,Max,37,90.42,2.06
+anthropic-claude-fable-5-2-high,Claude Fable 5.2,High,38,90.41666667,0.9076362666666666
+google-gemini-4-hydrogen-high,Gemini 4 Hydrogen,High,39,90.0,0.45900425
+openai-gpt-5-6-sol-xhigh,GPT-5.6 Sol,XHigh,40,90.0,1.0419059583333334
+anthropic-claude-fable-5-1-xhigh,Claude Fable 5.1,XHigh,41,90.0,3.1202169166666667
+anthropic-claude-fable-5-1-max,Claude Fable 5.1,Max,42,90.0,4.492348833333334
+openai-gpt-6-3-astra-medium,GPT-6.3 Astra,Medium,43,89.58333333,0.3088864666666665
+openai-gpt-6-sol-max,GPT-6 Sol,Max,44,89.58333333,0.43889828333333336
+anthropic-claude-fable-5-2-medium,Claude Fable 5.2,Medium,45,89.58333333,0.6268079333333333
+google-gemini-4-hydrogen-medium,Gemini 4 Hydrogen,Medium,46,89.16666667,0.283895475
+anthropic-claude-sonnet-5-6-xhigh,Claude Sonnet 5.6,XHigh,47,89.16666667,0.2986535333333331
+google-gemini-3-8-flash-high,Gemini 3.8 Flash,High,48,89.16666667,0.3997294125
+anthropic-claude-fable-5-max,Claude Fable 5,Max,49,89.16666667,5.449076
+anthropic-claude-fable-5-1-high,Claude Fable 5.1,High,50,88.75,1.6673061666666666
+anthropic-claude-fable-5-xhigh,Claude Fable 5,XHigh,51,88.33333333,3.0043564166666665
+anthropic-claude-opus-5-high,Claude Opus 5,High,52,88.33,1.45
+anthropic-claude-opus-5-5-medium,Claude Opus 5.5,Medium,53,87.5,0.3369188
+anthropic-claude-fable-5-high,Claude Fable 5,High,54,87.5,2.435876416666667
+google-gemini-4-argon-medium,Gemini 4 Argon,Medium,55,87.08333333,0.13732313333333335
+openai-gpt-6-1-sol-medium,GPT-6.1 Sol,Medium,56,86.66666667,0.10037736666666666
+anthropic-claude-fable-5-2-low,Claude Fable 5.2,Low,57,86.66666667,0.5158499333333333
+openai-gpt-6-3-astra-low,GPT-6.3 Astra,Low,58,86.25,0.2992461333333331
+anthropic-claude-fable-5-1-medium,Claude Fable 5.1,Medium,59,86.25,1.2239411666666666
+openai-gpt-6-2-sol-high,GPT-6.2 Sol,High,60,85.83333333,0.1325532
+openai-gpt-6-2-sol-xhigh,GPT-6.2 Sol,XHigh,61,85.83333333,0.17421611666666667
+openai-gpt-6-2-sol-max,GPT-6.2 Sol,Max,62,85.83333333,0.26108628333333334
+openai-gpt-6-astra-low,GPT-6 Astra,Low,63,85.41666667,0.4162418333333333
+openai-gpt-5-6-sol-high,GPT-5.6 Sol,High,64,85.41666667,0.73574025
+gpt-5-5-2026-04-22-thinking-xhigh,GPT-5.5,XHigh,65,85.0,1.87
+anthropic-claude-sonnet-5-6-medium,Claude Sonnet 5.6,Medium,66,84.58333333,0.15229428333333334
+google-gemini-3-7-flash-high,Gemini 3.7 Flash,High,67,84.58333333,0.24944951875
+gpt-5-5-pro-2026-04-23-high,GPT-5.5 Pro,High,68,84.58333333,10.50794175
+gemini_3_deep_think_022026,Gemini 3 Deep Think (2/26),—,69,84.58333333,13.6213
+gpt-5-5-pro-2026-04-23-xhigh,GPT-5.5 Pro,XHigh,70,84.16666667,10.58515575
+anthropic-claude-sonnet-5-5-xhigh,Claude Sonnet 5.5,XHigh,71,83.88888889,0.5461994833333333
+gpt-5-5-2026-04-22-thinking-high,GPT-5.5,High,72,83.33,1.45
+gpt-5-4-pro-xhigh,GPT-5.4 Pro,XHigh,73,83.33,16.41
+openai-gpt-6-2-sol-medium,GPT-6.2 Sol,Medium,74,82.91666667,0.10316451666666666
+google-gemini-3-8-flash-medium,Gemini 3.8 Flash,Medium,75,82.91666667,0.247787675
+openai-gpt-5-6-terra-max,GPT-5.6 Terra,Max,76,82.5,1.068119875
+anthropic-claude-fable-5-medium,Claude Fable 5,Medium,77,82.5,1.9269780833333336
+thinky-inkling-2-small-xhigh,Inkling 2 Small,XHigh,78,81.66666667,0.27194635
+deepseek-v4-1-flash-1214-max,DeepSeek V4.1 Flash 1214,Max,79,80.83333333,0.1054102875
+anthropic-claude-sonnet-5-6-low,Claude Sonnet 5.6,Low,80,79.58333333,0.1224776
+deepseek-v4-1-flash-1214-high,DeepSeek V4.1 Flash 1214,High,81,78.88888889,0.07523961250000001
+anthropic-claude-fable-5-1-low,Claude Fable 5.1,Low,82,78.33333333,0.9523265833333332
+deepseek-v4-1-flash-1017-max,DeepSeek V4.1 Flash 1017,Max,83,78.05555556,0.163116895
+openai-gpt-6-sol-xhigh,GPT-6 Sol,XHigh,84,78.05555556,0.2772293333333333
+google-gemini-3-8-flash-low,Gemini 3.8 Flash,Low,85,77.5,0.15445401875
+gemini-3-1-pro-preview,Gemini 3.1 Pro (Preview),—,86,77.08333333,0.9381853666666666
+dots-studio-dots3-note-prev-max,Dots3-Note Preview,Max,87,76.80555556,0.07665574466666666
+anthropic-claude-fable-5-low,Claude Fable 5,Low,88,76.80555556,1.4489280833333331
+openai-gpt-6-1-sol-low,GPT-6.1 Sol,Low,89,76.66666667,0.08553803333333333
+claude-4-7-max,Claude Opus 4.7,Max,90,75.83,7.43
+openai-gpt-5-6-terra-xhigh,GPT-5.6 Terra,XHigh,91,74.16666667,0.6924706875
+gpt-5-4-xhigh,GPT-5.4,XHigh,92,73.95,1.52
+deepseek-v4-1-flash-1017-low,DeepSeek V4.1 Flash 1017,Low,93,73.61111111,0.133540355
+deepseek-v4-1-flash-1214-low,DeepSeek V4.1 Flash 1214,Low,94,73.19444444,0.0612193625
+deepseek-v4-1-flash-max,DeepSeek V4.1 Flash,Max,95,72.91666667,0.129383785
+johan_land_gpt_5_2_refine,GPT-5.2 (Refinement),—,96,72.9,38.99
+gemini-3-5-flash-high,Gemini 3.5 Flash,High,97,72.08333333,0.8502614
+anthropic-opus-4-8-high,Claude Opus 4.8,High,98,72.08333333,2.742477
+anthropic-opus-4-8-medium,Claude Opus 4.8,Medium,99,71.66666667,2.389620125
+gpt-5-5-2026-04-22-thinking-medium,GPT-5.5,Medium,100,70.42,0.86
+anthropic-claude-opus-5-5-low,Claude Opus 5.5,Low,101,70.13888889,0.2412718
+claude-opus-4-6-thinking-120K-high,Claude Opus 4.6 (120K),High,102,69.16666667,3.471947375
+openai-gpt-6-sol-high,GPT-6 Sol,High,103,68.88888889,0.2027366833333333
+claude-opus-4-6-thinking-120K-max,Claude Opus 4.6 (120K),Max,104,68.75,3.6409827916666666
+deepseek-v4-1-flash-1017-high,DeepSeek V4.1 Flash 1017,High,105,68.61111111,0.146937565
+claude-4-7-high,Claude Opus 4.7,High,106,68.33,3.17
+deepseek-v4-1-flash-high,DeepSeek V4.1 Flash,High,107,67.5,0.1334164925
+gpt-5-4-high,GPT-5.4,High,108,67.5,1.02
+claude-4-7-medium,Claude Opus 4.7,Medium,109,67.5,2.96
+anthropic-claude-sonnet-5-5-high,Claude Sonnet 5.5,High,110,67.36111111,0.27675473333333334
+openai-gpt-5-6-sol-medium,GPT-5.6 Sol,Medium,111,67.08333333,0.46686104166666664
+openai-gpt-5-6-terra-high,GPT-5.6 Terra,High,112,67.08333333,0.5507287916666667
+xai-grok-4-6-xhigh,Grok 4.6,XHigh,113,67.08333333,0.7574904499999999
+claude-opus-4-6-thinking-120K-medium,Claude Opus 4.6 (120K),Medium,114,66.25,2.6755115833333334
+zai-glm-5-3-flash-max,GLM-5.3-Flash,Max,115,65.83333333,0.09331568458333334
+google-gemini-4-hydrogen-low,Gemini 4 Hydrogen,Low,116,65.83333333,0.1417591625
+grok-4.20-beta-0309b-reasoning,Grok 4.20 (Reasoning),—,117,65.14,0.92
+xai-grok-4-6-high,Grok 4.6,High,118,65.13888889,0.7338575666666665
+claude-opus-4-6-thinking-120K-low,Claude Opus 4.6 (120K),Low,119,64.58333333,2.2507308333333333
+google-gemini-3-7-flash-medium,Gemini 3.7 Flash,Medium,120,63.75,0.115828425
+anthropic-opus-4-8-low,Claude Opus 4.8,Low,121,62.22222222,1.6817550833333332
+claude-4-7-low,Claude Opus 4.7,Low,122,62.08,2.38
+inception-mercury-3-preview-high,Mercury 3 Preview,High,123,61.80555556,0.058145909583333336
+deepseek-v4-flash-0731-max,DeepSeek V4 Flash 0731,Max,124,61.38888889,0.041630344166666666
+xai-grok-4-7-xhigh,Grok 4.7,XHigh,125,61.38888889,2.0149060666666667
+anthropic-claude-haiku-5-5-xhigh,Claude Haiku 5.5,XHigh,126,61.25,0.08498917333333333
+deepseek-v4-pro-0813-max,DeepSeek V4 Pro 0813,Max,127,61.25,0.597610915
+xai-grok-4-6-medium,Grok 4.6,Medium,128,61.25,0.6586968666666668
+deepseek-v4-1-flash-low,DeepSeek V4.1 Flash,Low,129,60.55555556,0.119041625
+gemini-3-6-flash-high,Gemini 3.6 Flash,High,130,60.41666667,0.30303983125
+moonshot-kimi-k3-max,Kimi K3,Max,131,60.41666667,1.592694025
+claude_sonnet_4_6_high,Claude Sonnet 4.6,High,132,60.41666667,2.6965669
+deepseek-v4-pro-0813-high,DeepSeek V4 Pro 0813,High,133,59.72222222,0.596943204
+openai-gpt-5-6-luna-max-2026-07-30,GPT-5.6 Luna 2026-07-30,Max,134,59.58333333,0.176717125
+openai-gpt-6-astra-none,GPT-6 Astra,None,135,59.58333333,0.3696743333333333
+openai-gpt-6-luna-max,GPT-6 Luna,Max,136,59.30555556,0.06181100083333333
+xai-grok-4-7-medium,Grok 4.7,Medium,137,58.75,1.4759098
+xai-grok-4-7-high,Grok 4.7,High,138,58.33333333,1.5490131
+claude_sonnet_4_6_max,Claude Sonnet 4.6,Max,139,58.33333333,2.7178665
+openai-gpt-5-6-luna-max,GPT-5.6 Luna,Max,140,58.05555556,0.6502344666666666
+openai-gpt-6-2-sol-low,GPT-6.2 Sol,Low,141,57.91666667,0.07575845
+openai-gpt-6-sol-medium,GPT-6 Sol,Medium,142,57.77777778,0.14762708333333333
+meta-muse-spark-open-xhigh,Muse Spark Open,XHigh,143,57.5,0.72848575
+deepseek-v4-flash-0731-high,DeepSeek V4 Flash 0731,High,144,57.22222222,0.0460376475
+deepseek-v4-pro-0813-low,DeepSeek V4 Pro 0813,Low,145,56.25,0.370258812
+gpt-5-4-medium,GPT-5.4,Medium,146,55.42,0.68
+amazon-ergo-1-0-standard,Amazon Ergo 1.0,—,147,55.41666667,0.5801938541666666
+moonshot-kimi-k3-high,Kimi K3,High,148,55.0,0.947222925
+gpt-5-2-pro-2025-12-11-high,GPT-5.2 Pro,High,149,54.16666667,15.589999074999998
+poetiq-arc-agi-gemini-3-d_v1,Gemini 3 Pro (Refinement),—,150,54.0,30.568
+google-gemini-3-7-flash-low,Gemini 3.7 Flash,Low,151,52.91666667,0.07938655
+gpt-5-2-2025-12-11-thinking-xhigh,GPT-5.2,XHigh,152,52.91666667,1.8349040208333336
+xai-grok-4-5-medium,Grok 4.5,Medium,153,52.63888889,0.7496696666666667
+xai-grok-4-5-high,Grok 4.5,High,154,52.63888889,0.7845444666666667
+gemini-3-6-flash-medium,Gemini 3.6 Flash,Medium,155,50.41666667,0.22775455
+zai-glm-5-3-flash-high,GLM-5.3-Flash,High,156,50.13888889,0.07734862875
+google-gemini-4-carbon-low,Gemini 4 Carbon,Low,157,49.58333333,0.09848505
+thinky-inkling-2-mini-xhigh,Inkling 2 Mini,XHigh,158,49.30555556,0.14446424166666666
+openai-gpt-5-6-luna-xhigh,GPT-5.6 Luna,XHigh,159,47.63888889,0.5425986333333334
+meta-muse-spark-open-high,Muse Spark Open,High,160,47.5,0.6244857354166666
+deepseek-v4-flash-0731-low,DeepSeek V4 Flash 0731,Low,161,45.97222222,0.0206284715
+gemini-3-deep-think-preview,Gemini 3 Deep Think (Preview) ²,—,162,45.13888889,77.16309638
+openai-gpt-5-6-luna-xhigh-2026-07-30,GPT-5.6 Luna 2026-07-30,XHigh,163,43.47222222,0.13048743
+gpt-5-2-2025-12-11-thinking-high,GPT-5.2,High,164,43.33333333,1.39304108125
+openai-gpt-5-6-sol-low,GPT-5.6 Sol,Low,165,42.5,0.3199215
+alibaba-qwen3-8-27b-xhigh,Qwen3.8-27B,XHigh,166,42.36111111,0.44693965104166666
+google-gemini-4-argon-low,Gemini 4 Argon,Low,167,42.08333333,0.0738108
+openai-gpt-6-luna-xhigh,GPT-6 Luna,XHigh,168,41.94444444,0.032297893333333334
+inception-mercury-3-preview-medium,Mercury 3 Preview,Medium,169,41.80555556,0.0296202875
+inception-mercury-3-preview-low,Mercury 3 Preview,Low,170,40.97222222,0.029532382083333333
+thinky-inkling-small-xhigh,Inkling Small,XHigh,171,40.13888889,0.2325520125
+gpt-5-2-pro-2025-12-11-medium,GPT-5.2 Pro,Medium,172,38.47222222,8.9928
+claude-opus-4-5-20251101-thinking-64k,Claude Opus 4.5,64K,173,37.63888889,2.4023670416666665
+openai-gpt-5-6-terra-medium,GPT-5.6 Terra,Medium,174,37.5,0.26727775
+thinky-inkling,Inkling,—,175,36.52777778,0.6420766277310923
+gemini-3-flash-preview-thinking-high,Gemini 3 Flash (Preview),High,176,33.61111111,0.231405225
+openai-gpt-5-6-luna-high-2026-07-30,GPT-5.6 Luna 2026-07-30,High,177,33.33333333,0.06253926
+gpt-5-5-2026-04-22-thinking-low,GPT-5.5,Low,178,33.33,0.35
+thinky-inkling-small-high,Inkling Small,High,179,33.05555556,0.132909555
+xai-grok-4-5-low,Grok 4.5,Low,180,33.05555556,0.4012832
+anthropic-claude-sonnet-5-5-medium,Claude Sonnet 5.5,Medium,181,32.77777778,0.15537473333333332
+openai-gpt-6-sol-low,GPT-6 Sol,Low,182,31.52777778,0.10085821666666668
+openai-gpt-6-luna-high,GPT-6 Luna,High,183,31.38888889,0.02336191
+gemini-3-pro-preview,Gemini 3 Pro,—,184,31.11111111,0.8109162166666667
+anthropic-claude-haiku-5-5-high,Claude Haiku 5.5,High,185,30.69444444,0.046677990833333335
+gemini-3-6-flash-low,Gemini 3.6 Flash,Low,186,30.41666667,0.11148908125
+jeremy_sept_2025,Grok 4 (Refinement),—,187,29.44,30.4
+openai-gpt-5-6-luna-high,GPT-5.6 Luna,High,188,29.30555556,0.2889863
+gpt-5-4-low,GPT-5.4,Low,189,29.17,0.27
+zai-glm-5-3-flash-low,GLM-5.3-Flash,Low,190,27.91666667,0.05822348833333333
+xai-grok-4-6-low,Grok 4.6,Low,191,27.63888889,0.21240221666666667
+meta-muse-spark-open-medium,Muse Spark Open,Medium,192,27.5,0.2514419854166667
+gpt-5-2-2025-12-11-thinking-medium,GPT-5.2,Medium,193,26.66666667,0.7593592416666667
+anthropic-claude-sonnet-5-5-low,Claude Sonnet 5.5,Low,194,24.02777778,0.10923548333333331
+reflection-beam-1-0-xhigh,Beam 1.0,XHigh,195,23.47222222,0.6095804058333333
+alibaba-qwen3-8-27b-low,Qwen3.8-27B,Low,196,22.77777778,0.23800800770833333
+claude-opus-4-5-20251101-thinking-16k,Claude Opus 4.5,16K,197,22.77777778,0.786674875
+glm-5.2,GLM-5.2,—,198,22.775,0.2501
+reflection-beam-1-0-high,Beam 1.0,High,199,20.0,0.347792715
+gpt-5-4-mini-xhigh,GPT-5.4 Mini,XHigh,200,18.9,0.75
+openai-gpt-5-6-terra-low,GPT-5.6 Terra,Low,201,18.75,0.170621375
+gpt-5-pro-2025-10-06,GPT-5 Pro,—,202,18.33333333,7.14320425
+openai-gpt-6-luna-medium,GPT-6 Luna,Medium,203,18.05555556,0.012202668333333331
+gpt-5-1-2025-11-13-thinking-high,GPT-5.1,High,204,17.63888889,1.1606858125
+xai-grok-4-7-low,Grok 4.7,Low,205,16.66666667,0.1736976
+grok-4-0709,Grok 4 (Thinking),—,206,15.975,2.1297909
+claude-opus-4-5-20251101-thinking-8k,Claude Opus 4.5,8K,207,13.88888889,0.47843545833333334
+thinky-inkling-small-medium,Inkling Small,Medium,208,13.61111111,0.063789865
+claude-sonnet-4-5-20250929-thinking-32k,Claude Sonnet 4.5,Thinking 32K,209,13.61111111,0.75888565
+alibaba-qwen3-8-27b-medium,Qwen3.8-27B,Medium,210,13.19444444,0.28626693479166665
+gpt-5-4-mini-high,GPT-5.4 Mini,High,211,13.19,0.56
+gemini-3-flash-preview-thinking-medium,Gemini 3 Flash (Preview),Medium,212,12.77777778,0.08240902916666666
+moonshot-kimi-k3-low,Kimi K3,Low,213,12.36111111,0.254138675
+meta-muse-spark-open-low,Muse Spark Open,Low,214,12.22222222,0.106509725
+kimi-k2.5,Kimi K2.5,—,215,11.81,0.28
+gemini-3-5-flash-lite-high,Gemini 3.5 Flash-Lite,High,216,10.27777778,0.1389963825
+gpt-5-2025-08-07-high,GPT-5,High,217,9.86111111,0.7302
+gpt-5-2-2025-12-11-thinking-low,GPT-5.2,Low,218,9.72222222,0.2641757708333333
+anthropic-claude-haiku-5-5-medium,Claude Haiku 5.5,Medium,219,9.44444444,0.0149749575
+gemini-3-5-flash-minimal,Gemini 3.5 Flash,Minimal,220,8.88888889,0.10741065
+claude-opus-4-20250514-thinking-16k,Claude Opus 4,Thinking 16K,221,8.61111111,1.928428875
+claude-opus-4-5-20251101-thinking-none,Claude Opus 4.5,None,222,7.77777778,0.21516408333333337
+gpt-5-2025-08-07-medium,GPT-5,Medium,223,7.49,0.4486
+openai-gpt-5-6-luna-medium-2026-07-30,GPT-5.6 Luna 2026-07-30,Medium,224,7.36111111,0.02209704
+openai-gpt-5-6-luna-medium,GPT-5.6 Luna,Medium,225,7.36111111,0.10647334166666668
+claude-sonnet-4-5-20250929-thinking-8k,Claude Sonnet 4.5,Thinking 8K,226,6.94444444,0.23493265
+claude-sonnet-4-5-20250929-thinking-16k,Claude Sonnet 4.5,Thinking 16K,227,6.94444444,0.3499046
+gpt-5-1-2025-11-13-thinking-medium,GPT-5.1,Medium,228,6.52777778,0.41714003125
+o3-2025-04-16-high,o3,High,229,6.52777778,0.8339
+reflection-beam-1-0-medium,Beam 1.0,Medium,230,6.38888889,0.18042641083333333
+trm-2025-10-07,Tiny Recursion Model (TRM),—,231,6.25,2.1
+o4-mini-2025-04-16-high,o4-mini,High,232,6.11111111,0.856
+claude-sonnet-4-5-20250929-thinking-1k,Claude Sonnet 4.5,Thinking 1K,233,5.83333333,0.1423774
+claude-sonnet-4-20250514-thinking-16k-bedrock,Claude Sonnet 4,Thinking 16K,234,5.83333333,0.4776305
+gpt-5-4-nano-xhigh,GPT-5.4 Nano,XHigh,235,5.69,0.16
+gemini-3-5-flash-lite-medium,Gemini 3.5 Flash-Lite,Medium,236,5.27777778,0.04367807
+grok-4-fast-reasoning,Grok 4 (Fast Reasoning),—,237,5.27777778,0.06099421583333333
+openai-gpt-5-6-luna-low,GPT-5.6 Luna,Low,238,5.13888889,0.067077375
+thinky-inkling-small-low,Inkling Small,Low,239,4.86111111,0.055898155
+gemini-2-5-pro-2025-06-17-thinking-32k,Gemini 2.5 Pro,Thinking 32K,240,4.86111111,0.75695271875
+o3-pro-2025-06-10-high,o3-pro,High,241,4.86111111,7.5516
+minimax-m2.5,MiniMax M2.5,—,242,4.86,0.17
+glm-5,GLM-5,—,243,4.86,0.27
+openai-gpt-6-luna-low,GPT-6 Luna,Low,244,4.58333333,0.005273818333333334
+gpt-5-mini-2025-08-07-high,GPT-5 Mini,High,245,4.44444444,0.1977
+claude-opus-4-20250514-thinking-8k,Claude Opus 4,Thinking 8K,246,4.44444444,1.137629125
+gpt-5-4-mini-medium,GPT-5.4 Mini,Medium,247,4.44,0.33
+deepseek-v3.2,DeepSeek V3.2,—,248,4.03,0.12
+thinky-inkling-small-minimal,Inkling Small,Minimal,249,4.02777778,0.053033955
+gpt-5-mini-2025-08-07-medium,GPT-5 Mini,Medium,250,4.02777778,0.0629
+claude-haiku-4-5-20251001-thinking-32k,Claude Haiku 4.5,Thinking 32K,251,4.02777778,0.37663555
+gemini-2-5-pro-2025-06-17-thinking-16k,Gemini 2.5 Pro,Thinking 16K,252,4.02777778,0.7144785729166667
+claude-sonnet-4-5-20250929,Claude Sonnet 4.5,—,253,3.75,0.12950945
+openai-gpt-5-6-luna-low-2026-07-30,GPT-5.6 Luna 2026-07-30,Low,254,3.61111111,0.01362986
+gpt-5-4-nano-high,GPT-5.4 Nano,High,255,3.61,0.13
+gemini-3-flash-preview-thinking-minimal,Gemini 3 Flash (Preview),Minimal,256,3.33333333,0.02051575
+o3-2025-04-16-medium,o3,Medium,257,2.98,0.4787
+gemini-2-5-pro-2025-06-17-thinking-8k,Gemini 2.5 Pro,Thinking 8K,258,2.91666667,0.4438975520833333
+anthropic-claude-haiku-5-5-low,Claude Haiku 5.5,Low,259,2.77777778,0.0079864325
+reflection-beam-1-0-low,Beam 1.0,Low,260,2.77777778,0.1001056
+claude-haiku-4-5-20251001-thinking-16k,Claude Haiku 4.5,Thinking 16K,261,2.77777778,0.13921084166666667
+gemini-3-6-flash-minimal,Gemini 3.6 Flash,Minimal,262,2.63888889,0.03542026875
+gpt-5-nano-2025-08-07-high,GPT-5 Nano,High,263,2.5,0.0295
+gemini-2-5-flash-preview-05-20-thinking-24k,Gemini 2.5 Flash (Preview),Thinking 24K,264,2.5,0.3137681975
+o4-mini-2025-04-16-medium,o4-mini,Medium,265,2.36,0.23108323333333333
+deepseek-v4-flash-0731-none,DeepSeek V4 Flash 0731,None,266,2.08333333,0.003760936833333333
+deepseek-v4-1-flash-1017-none,DeepSeek V4.1 Flash 1017,None,267,2.08333333,0.010167875
+gemini-2-5-flash-preview-05-20-thinking-1k,Gemini 2.5 Flash (Preview),Thinking 1K,268,2.08333333,0.029201853333333333
+gemini-2-5-flash-preview-05-20-thinking-8k,Gemini 2.5 Flash (Preview),Thinking 8K,269,2.08333333,0.19609571708333337
+claude-sonnet-4-20250514-thinking-8k-bedrock,Claude Sonnet 4,Thinking 8K,270,2.08333333,0.2609613
+o3-mini-2025-01-31-medium,o3-mini,Medium,271,2.08,0.2842684166666667
+o3-2025-04-16-low,o3,Low,272,1.99,0.2343
+nvidia-nemotron-3-5-super-vl-120b-a12b-medium,Nemotron 3.5 Super VL,Medium,273,1.94444444,0.017309603333333333
+gpt-5-1-2025-11-13-thinking-low,GPT-5.1,Low,274,1.94444444,0.12903397916666667
+gpt-5-2025-08-07-low,GPT-5,Low,275,1.94444444,0.1895903125
+gemini-2-5-flash-preview-05-20-thinking-16k,Gemini 2.5 Flash (Preview),Thinking 16K,276,1.94444444,0.31201300583333336
+o3-pro-2025-06-10-low,o3-pro,Low,277,1.94444444,2.2293
+o3-pro-2025-06-10-medium,o3-pro,Medium,278,1.94444444,4.7441
+gpt-5-4-nano-medium,GPT-5.4 Nano,Medium,279,1.94,0.06
+o4-mini-2025-04-16-low,o4-mini,Low,280,1.67,0.05001058333333333
+deepseek-v4-1-flash-1214-none,DeepSeek V4.1 Flash 1214,None,281,1.66666667,0.008406629166666667
+gpt-5-mini-2025-08-07-minimal,GPT-5 Mini,Minimal,282,1.66666667,0.00936545
+gemini-2-5-flash-preview-05-20,Gemini 2.5 Flash (Preview),—,283,1.66666667,0.056033725
+openai-gpt-6-sol-none,GPT-6 Sol,None,284,1.66666667,0.0740642
+claude-haiku-4-5-20251001-thinking-8k,Claude Haiku 4.5,Thinking 8K,285,1.66666667,0.09088984166666668
+gpt-5-4-nano-low,GPT-5.4 Nano,Low,286,1.53,0.01
+gemini-3-5-flash-lite-low,Gemini 3.5 Flash-Lite,Low,287,1.52777778,0.017051445
+nvidia-nemotron-3-5-super-vl-120b-a12b-high,Nemotron 3.5 Super VL,High,288,1.52777778,0.043333685
+alibaba-qwen3-8-27b-none,Qwen3.8-27B,None,289,1.52777778,0.058918592916666665
+Gemini 2.0 Flash,Gemini 2.0 Flash,—,290,1.3,0.004
+R1,DeepSeek R1,—,291,1.3,0.08
+inception-mercury-3-preview-instant,Mercury 3 Preview,Instant,292,1.25,0.00351411125
+qwen3-235b-a22b-instruct-2507,Qwen3-235B-A22B Instruct (25/07),—,293,1.25,0.0043805715
+deepseek-v4-1-flash-none,DeepSeek V4.1 Flash,None,294,1.25,0.010176125
+gemini-3-flash-preview-thinking-low,Gemini 3 Flash (Preview),Low,295,1.25,0.024947375
+claude-haiku-4-5-20251001,Claude Haiku 4.5,—,296,1.25,0.0426
+claude-haiku-4-5-20251001-thinking-1k,Claude Haiku 4.5,Thinking 1K,297,1.25,0.047114441666666666
+claude-sonnet-4-20250514,Claude Sonnet 4,—,298,1.25,0.1250834
+codex-mini-latest,Codex Mini (Latest),—,299,1.25,0.23
+claude-opus-4-20250514,Claude Opus 4,—,300,1.25,0.628158875
+o1-preview-2024-09-12,o1-preview,—,301,1.25,2.125498
+deepseek_r1_0528-openrouter,DeepSeek R1 (05/28),—,302,1.11111111,0.052291472
+gpt-5-4-mini-low,GPT-5.4 Mini,Low,303,1.11,0.06
+Claude 3.7 Thinking 8K,Claude Sonnet 3.7,8K,304,0.9,0.36
+nvidia-nemotron-3-5-super-vl-120b-a12b-none,Nemotron 3.5 Super VL,None,305,0.83333333,0.006350055833333333
+openai-gpt-5-6-luna-none-2026-07-30,GPT-5.6 Luna 2026-07-30,None,306,0.83333333,0.00818635
+gpt-5-nano-2025-08-07-medium,GPT-5 Nano,Medium,307,0.83333333,0.012988887916666667
+gemini-3-5-flash-lite-minimal,Gemini 3.5 Flash-Lite,Minimal,308,0.83333333,0.014339924166666669
+gpt-5-mini-2025-08-07-low,GPT-5 Mini,Low,309,0.83333333,0.01891611875
+deepseek-v4-pro-0813-none,DeepSeek V4 Pro 0813,None,310,0.83333333,0.040291977
+gpt-5-2-2025-12-11-thinking-none,GPT-5.2,—,311,0.83333333,0.08180057083333334
+claude-sonnet-4-20250514-thinking-1k,Claude Sonnet 4,Thinking 1K,312,0.83333333,0.14010775
+o1-mini-2024-09-12,o1-mini,—,313,0.83,0.19070520333333332
+Gemini 1.5 Pro,Gemini 1.5 Pro,—,314,0.8,0.04
+gpt-4-5-2025-02-27,GPT-4.5,—,315,0.8,2.1
+Claude 3.7 Thinking 16K,Claude Sonnet 3.7,16K,316,0.7,0.51
+gpt-4-1-2025-04-14,GPT-4.1,—,317,0.42,0.06911236666666666
+grok-3-mini-beta-low-openrouter,Grok 3 Mini,Low,318,0.41666667,0.0130114
+gpt-5-1-2025-11-13-thinking-none,GPT-5.1,None,319,0.41666667,0.058130979166666666
+Claude 3.7 Thinking 1K,Claude Sonnet 3.7,1K,320,0.4,0.14
+gpt-5-nano-2025-08-07-minimal,GPT-5 Nano,Minimal,321,0,0.002436525
+gpt-5-nano-2025-08-07-low,GPT-5 Nano,Low,322,0,0.0032460704166666667
+gpt-4-1-nano-2025-04-14,GPT-4.1 Nano,—,323,0,0.0036044783333333335
+openai-gpt-6-luna-none,GPT-6 Luna,None,324,0,0.003699035
+Llama-4-Scout-17B-16E-Instruct-together,Llama 4 Scout,—,325,0,0.0062399345
+gpt-4o-mini-2024-07-18,GPT-4o Mini,—,326,0,0.01
+thinky-inkling-small-none,Inkling Small,None,327,0,0.010745875
+Llama-4-Maverick-17B-128E-Instruct-FP8-together,Llama 4 Maverick,—,328,0,0.012129976333333334
+gpt-4-1-mini-2025-04-14,GPT-4.1 Mini,—,329,0,0.013882366666666666
+magistral-small-2506,Magistral Small,—,330,0,0.04835635
+gpt-5-2025-08-07-minimal,GPT-5,Minimal,331,0,0.05618628125
+o3-mini-2025-01-31-low,o3-mini,Low,332,0,0.0623
+gpt-4o-2024-11-20,GPT-4o,—,333,0,0.08
+gemini-2-5-pro-2025-06-17-thinking-1k,Gemini 2.5 Pro,Thinking 1K,334,0,0.08853415625
+magistral-medium-2506,Magistral Medium,—,335,0,0.09977936666666666
+magistral-medium-2506-thinking,Magistral Medium (Thinking),—,336,0,0.1147808
+Claude 3.7,Claude Sonnet 3.7,—,337,0,0.12
+grok-3-openrouter,Grok 3,—,338,0,0.14209675
+claude-opus-4-20250514-thinking-1k,Claude Opus 4,Thinking 1K,339,0,0.7315285

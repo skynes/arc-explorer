@@ -25,7 +25,7 @@ MODELS.extend(
     for target in load_config()["targets"]
     for model_id in target["openrouter_ids"]
     if model_id.startswith("anthropic/claude-opus-")
-    or model_id in {"openai/gpt-6.2-sol", "openai/gpt-6.3-astra"}
+    or model_id in {"openai/gpt-6.2-sol", "openai/gpt-6.2-astra", "openai/gpt-6.3-astra"}
     or (target["key"].startswith("deepseek-") and model_id == target["openrouter_ids"][0])
 )
 
